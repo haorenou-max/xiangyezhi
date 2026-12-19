@@ -1,0 +1,12 @@
+# 本地工具与截图（不进仓库）
+.workbuddy/
+.shots/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.DS_Store
+
+# 临时运行产物
+*.tmp
+*.log

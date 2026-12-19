@@ -1,0 +1,770 @@
+{
+"53f9b2ed9ddbadad": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "zijing.com.cn",
+"platform": "zijing.com.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://zijing.com.cn",
+"title": "马国亮：从四组“数据落差”看香港酒店业的发展趋势与机遇 - 紫荆网"
+}
+],
+"at": "2026-12-18 22:41:58"
+},
+"d0cc138662cf59c3": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:01"
+},
+"39bfebc561b4fc89": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:04"
+},
+"b2d66fc9df09d967": {
+"verify": "verified",
+"evidence": [
+{
+"source": "sina.cn",
+"platform": "sina",
+"strong": false,
+"via": "google_news",
+"url": "https://www.sina.cn",
+"title": "从网红“鸟”系咖啡馆里看“湖湾美学” - 手机新浪网"
+}
+],
+"at": "2026-12-18 22:42:09"
+},
+"e3114dc7d32181da": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:12"
+},
+"87b29f83fde4bde7": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:14"
+},
+"9243075e7e298cbc": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:17"
+},
+"eb3cfb2ed43faefd": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:20"
+},
+"cd80434940c4f317": {
+"verify": "verified",
+"evidence": [
+{
+"source": "news.cctv.com",
+"platform": "cctv",
+"strong": true,
+"via": "google_news",
+"url": "https://news.cctv.com",
+"title": "探访2026年“最佳旅游乡村” - 央视网"
+},
+{
+"source": "news.china.com",
+"platform": "news.china.com",
+"strong": false,
+"via": "google_news",
+"url": "https://news.china.com",
+"title": "探访2026年“最佳旅游乡村” - 中华网"
+}
+],
+"at": "2026-12-18 22:42:23"
+},
+"6a0b5bcec5b45e6c": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:26"
+},
+"41799ef78a515bf8": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:29"
+},
+"01c26a30f8a1ad8e": {
+"verify": "verified",
+"evidence": [
+{
+"source": "whlyj.sh.gov.cn",
+"platform": "whlyj.sh.gov.cn",
+"strong": true,
+"via": "google_news",
+"url": "https://whlyj.sh.gov.cn",
+"title": "第三批上海经营性帐篷露营地“白名单”发布 - 上海市文化和旅游局"
+},
+{
+"source": "m.sohu.com",
+"platform": "sohu",
+"strong": false,
+"via": "google_news",
+"url": "https://m.sohu.com",
+"title": "上海今年新增6家A级景区13家帐篷露营地“白名单”发布 - Sohu"
+},
+{
+"source": "sh.people.com.cn",
+"platform": "people",
+"strong": true,
+"via": "google_news",
+"url": "http://sh.people.com.cn",
+"title": "上海发布第二批帐篷露营地\"白名单\" 来看有哪些 - 人民网-上海频道"
+}
+],
+"at": "2026-12-18 22:42:32"
+},
+"b9e6434fecae8cb2": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:35"
+},
+"701b6d93889abd4e": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:38"
+},
+"73828d2052fb74dd": {
+"verify": "verified",
+"evidence": [
+{
+"source": "thepaper.cn",
+"platform": "thepaper",
+"strong": true,
+"via": "google_news",
+"url": "https://www.thepaper.cn",
+"title": "文旅融合“心引力指数”报告发布：文旅竞争从“拼资源禀赋”转向“拼用户留存” - ThePaper.cn"
+},
+{
+"source": "jfdaily.com",
+"platform": "jfdaily.com",
+"strong": false,
+"via": "google_news",
+"url": "https://www.jfdaily.com",
+"title": "从比拼资源转向用户留存，文旅地标“心引力”靠什么？ - 上观新闻"
+}
+],
+"at": "2026-12-18 22:42:41"
+},
+"7eee250fd4d88580": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "jx.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://jx.ifeng.com",
+"title": "2026年“德润赣鄱·红土地上好村晚”第四场省级观摩展演系列活动(南昌·安义专场)侧记 - 凤凰网江西"
+}
+],
+"at": "2026-12-18 22:42:44"
+},
+"c7650ac040fd37cc": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "xxsb.gz-cmc.com",
+"platform": "xxsb.gz-cmc.com",
+"strong": false,
+"via": "google_news",
+"url": "https://xxsb.gz-cmc.com",
+"title": "“民星上村晚”2026东莞市“四季村晚”总村晚精彩上演 - xxsb.gz-cmc.com"
+}
+],
+"at": "2026-12-18 22:42:47"
+},
+"0418feed4652720f": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:50"
+},
+"1e31bcbc3e4e1c84": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:42:54"
+},
+"44c7ab0f3c72a5e2": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "jsw.com.cn",
+"platform": "jsw.com.cn",
+"strong": false,
+"via": "toutiao",
+"url": "http://www.jsw.com.cn/2026/1104/1972794.shtml",
+"title": "乡野 主理人 | 一方 扎染 焕新 乡村 ， 织就 家门口 的 “ 蓝色 新生活 ”"
+}
+],
+"at": "2026-12-18 22:42:57"
+},
+"165550f014e1d58d": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:43:00"
+},
+"00959fbf203364c1": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:43:03"
+},
+"d4bf4325c17c64d5": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:43:05"
+},
+"72cd178f8eba32bb": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:43:09"
+},
+"359d6ad3d02857a3": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:49:06"
+},
+"849520d2a4b65fac": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:49:09"
+},
+"b15526c8f93ec088": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:49:12"
+},
+"4166cc10d1555d7a": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:49:15"
+},
+"f4f74b40c89c5c2b": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 22:52:12"
+},
+"06aff24fab8597cf": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:37:51"
+},
+"da212f36af9d98d8": {
+"verify": "verified",
+"evidence": [
+{
+"source": "emwap.eastmoney.com",
+"platform": "emwap.eastmoney.com",
+"strong": false,
+"via": "google_news",
+"url": "https://emwap.eastmoney.com",
+"title": "南航正式复航广州—济州直飞航线 - 东方财富"
+},
+{
+"source": "thepaper.cn",
+"platform": "thepaper",
+"strong": true,
+"via": "google_news",
+"url": "https://www.thepaper.cn",
+"title": "南航复航广州—济州，韩国通航点达3个 - ThePaper.cn"
+},
+{
+"source": "ttgchina.com",
+"platform": "ttgchina.com",
+"strong": false,
+"via": "google_news",
+"url": "https://ttgchina.com",
+"title": "南航12月17日复航广州—济州直飞航线 - TTG China"
+},
+{
+"source": "moomoo.com",
+"platform": "moomoo.com",
+"strong": false,
+"via": "google_news",
+"url": "https://www.moomoo.com",
+"title": "南航正式复航广州—济州直飞航线 - Moomoo"
+},
+{
+"source": "mrjjxw.com",
+"platform": "mrjjxw.com",
+"strong": false,
+"via": "google_news",
+"url": "https://www.mrjjxw.com",
+"title": "南航正式复航广州—济州直飞航线 - www.mrjjxw.com"
+},
+{
+"source": "163.com",
+"platform": "163",
+"strong": false,
+"via": "google_news",
+"url": "https://www.163.com",
+"title": "南航正式复航广州—济州直飞航线 - 手机网易网"
+}
+],
+"at": "2026-12-18 23:37:54"
+},
+"6b91a33bfe1451dc": {
+"verify": "verified",
+"evidence": [
+{
+"source": "caacnews.com.cn",
+"platform": "caacnews.com.cn",
+"strong": false,
+"via": "google_news",
+"url": "http://www.caacnews.com.cn",
+"title": "助力航旅融合促消费，同程旅行联合多地机场上线“目的地权益卡” - 中国民航网"
+},
+{
+"source": "tech.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://tech.ifeng.com",
+"title": "助力航旅融合促消费，同程旅行联合多地机场上线目的地权益卡 - 凤凰网科技"
+},
+{
+"source": "finance.sina.com.cn",
+"platform": "sina",
+"strong": false,
+"via": "google_news",
+"url": "https://finance.sina.com.cn",
+"title": "同程旅行联合成都天府国际机场推出目的地权益卡，落地即领文旅和美食优惠券 - 新浪财经"
+},
+{
+"source": "traveldaily.cn",
+"platform": "traveldaily.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.traveldaily.cn",
+"title": "同程旅行联合广东等目的地发放中秋国庆消费券 - 环球旅讯"
+}
+],
+"at": "2026-12-18 23:37:57"
+},
+"0d581efc8a5578ad": {
+"verify": "verified",
+"evidence": [
+{
+"source": "travel.china.com.cn",
+"platform": "travel.china.com.cn",
+"strong": true,
+"via": "google_news",
+"url": "http://travel.china.com.cn",
+"title": "高舜礼：烟台苹果主题街区的“现实意蕴” - 中国网"
+}
+],
+"at": "2026-12-18 23:38:00"
+},
+"8897c35785ead5fb": {
+"verify": "verified",
+"evidence": [
+{
+"source": "chinanews.com.cn",
+"platform": "chinanews",
+"strong": true,
+"via": "google_news",
+"url": "https://www.chinanews.com.cn",
+"title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘” - 中国新闻网"
+},
+{
+"source": "br-cn.com",
+"platform": "br-cn.com",
+"strong": false,
+"via": "google_news",
+"url": "https://www.br-cn.com",
+"title": "哈尔滨冰雪大世界开园 各国“艾莎公主”打卡“冰雪奇缘” - 南美侨报网"
+},
+{
+"source": "worldjournal.com",
+"platform": "worldjournal.com",
+"strong": false,
+"via": "google_news",
+"url": "https://www.worldjournal.com",
+"title": "哈爾濱冰雪大世界開園 首度聯名「冰雪奇緣」 各國艾莎公主搶打卡 - 世界新聞網"
+},
+{
+"source": "news.china.com",
+"platform": "news.china.com",
+"strong": false,
+"via": "google_news",
+"url": "https://news.china.com",
+"title": "哈尔滨冰雪奇缘来了海量艾莎公主 各国游客沉浸式体验 - 中华网"
+},
+{
+"source": "molihua.org",
+"platform": "molihua.org",
+"strong": false,
+"via": "google_news",
+"url": "https://molihua.org",
+"title": "哈尔滨冰雪大世界开园 首度携手迪士尼打造冰雪奇缘区 - 茉莉花新闻网"
+},
+{
+"source": "c.m.163.com",
+"platform": "163",
+"strong": false,
+"via": "google_news",
+"url": "https://c.m.163.com",
+"title": "哈尔滨冰雪大世界开园前夕，冰雕师傅精心打磨“艾莎公主”冰雕 - 网易新闻客户端"
+}
+],
+"at": "2026-12-18 23:38:03"
+},
+"15d713193910c0eb": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:38:11"
+},
+"2964f6efe8a14da0": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "ctnews.com.cn",
+"platform": "ctnews.com.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.ctnews.com.cn",
+"title": "美食旅游加速锚定产业“新坐标” - 中国旅游新闻网"
+}
+],
+"at": "2026-12-18 23:38:15"
+},
+"09286be2525136e5": {
+"verify": "verified",
+"evidence": [
+{
+"source": "travel.china.com.cn",
+"platform": "travel.china.com.cn",
+"strong": true,
+"via": "google_news",
+"url": "http://travel.china.com.cn",
+"title": "来华游持续升温 外籍游客如何办理电话卡？ - 中国网"
+}
+],
+"at": "2026-12-18 23:38:18"
+},
+"6b6de7e46bf81ce9": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "user.guancha.cn",
+"platform": "user.guancha.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://user.guancha.cn",
+"title": "这十个热词，承包了2026年的文旅圈 - 风闻"
+}
+],
+"at": "2026-12-18 23:38:21"
+},
+"6f7355f79ccae111": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "m.36kr.com",
+"platform": "m.36kr.com",
+"strong": false,
+"via": "google_news",
+"url": "https://m.36kr.com",
+"title": "53亿人次出门，文旅老板却在卖楼还债？ - 36氪"
+}
+],
+"at": "2026-12-18 23:38:24"
+},
+"083b210968304fad": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "user.guancha.cn",
+"platform": "user.guancha.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://user.guancha.cn",
+"title": "华住把酒店，开到了300米高空 - 风闻"
+}
+],
+"at": "2026-12-18 23:38:27"
+},
+"9fee891b8248cab1": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:38:30"
+},
+"63e0b81fb2726c65": {
+"verify": "verified",
+"evidence": [
+{
+"source": "cn.chinadaily.com.cn",
+"platform": "chinadaily",
+"strong": true,
+"via": "google_news",
+"url": "https://cn.chinadaily.com.cn",
+"title": "2023酒店评论人才发展论坛圆满落幕 - 中国日报网"
+}
+],
+"at": "2026-12-18 23:38:34"
+},
+"0a63a59e98d9d041": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:38:44"
+},
+"3b330fa0f5f71929": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "news.sina.com.cn",
+"platform": "sina",
+"strong": false,
+"via": "google_news",
+"url": "https://news.sina.com.cn",
+"title": "华为浏览器《暖风过南洋》上线，鲸鸿动能携马来西亚旅游局邀你过暖冬 - 新浪新闻_手机新浪网"
+}
+],
+"at": "2026-12-18 23:38:50"
+},
+"41a9b8a098407059": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "user.guancha.cn",
+"platform": "user.guancha.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://user.guancha.cn",
+"title": "千年正定何以常红——从一座古城看河北文旅高质量发展的县域答卷 - 风闻"
+}
+],
+"at": "2026-12-18 23:38:55"
+},
+"bdfce9dbbffe93d6": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:39:00"
+},
+"dc64e684bc03ebf6": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "cntour.cn",
+"platform": "cntour.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.cntour.cn",
+"title": "从看数据到找方向，美团既白AI如何帮助酒店商家应对淡季经营 - 中国旅游网"
+}
+],
+"at": "2026-12-18 23:39:10"
+},
+"8a742c071f8e774d": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "cntour.cn",
+"platform": "cntour.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.cntour.cn",
+"title": "10亿城投文旅项目爆雷！网红不夜城，正在走进死胡同 - 中国旅游网"
+}
+],
+"at": "2026-12-18 23:39:18"
+},
+"db0b48bf560ca139": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "cntour.cn",
+"platform": "cntour.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.cntour.cn",
+"title": "国资退场城投接盘，德州文旅集团如何算平10亿资产账？ - 中国旅游网"
+}
+],
+"at": "2026-12-18 23:39:22"
+},
+"4f05b3e45249ba08": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "cntour.cn",
+"platform": "cntour.cn",
+"strong": false,
+"via": "google_news",
+"url": "http://www.cntour.cn",
+"title": "国际买家实地“验货”，重估江西入境游的世界级底色 - 中国旅游网"
+}
+],
+"at": "2026-12-18 23:39:29"
+},
+"4f7687c684458ab4": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:39:34"
+},
+"4ce9875088f04df0": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "cntour.cn",
+"platform": "cntour.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.cntour.cn",
+"title": "只河文旅成立，30亿买下的顶流IP换了一种算法 - 中国旅游网"
+}
+],
+"at": "2026-12-18 23:39:39"
+},
+"a4b9afc85dd9bbd4": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "m.36kr.com",
+"platform": "m.36kr.com",
+"strong": false,
+"via": "google_news",
+"url": "https://m.36kr.com",
+"title": "人均70元的“日式火锅”，加速杀入商场？ - 36氪"
+}
+],
+"at": "2026-12-18 23:39:45"
+},
+"e9e55fd955e12deb": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "m.cyzone.cn",
+"platform": "m.cyzone.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://m.cyzone.cn",
+"title": "负15亿，从资本宠儿到资不抵债，“北美传奇咖啡”啃不动中国市场？ - 创业邦"
+}
+],
+"at": "2026-12-18 23:39:51"
+},
+"8cbfa545f0708ff5": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:39:57"
+},
+"038c59e00b706079": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:02"
+},
+"1d83f5b5d8b5f72e": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:08"
+},
+"3787c4d91831c7f7": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:12"
+},
+"67d6cc49a9ae9bd8": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:19"
+},
+"54972c184af4d4fd": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:30"
+},
+"a3d679042c19f9cd": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:35"
+},
+"dbaeb9f3aa8abf22": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "workercn.cn",
+"platform": "workercn",
+"strong": true,
+"via": "google_news",
+"url": "https://www.workercn.cn",
+"title": "跻身全国民宿入住热榜前三 重庆特色民宿群热度极具攀升- 文旅 - 中工网"
+}
+],
+"at": "2026-12-18 23:40:41"
+},
+"f1335c9e4fbb0047": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:46"
+},
+"a8dd87071458cf98": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-18 23:40:50"
+},
+"c90f81169c36285e": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:02"
+},
+"fbb13d2f1bd3eee9": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:05"
+},
+"f0c9e6d96dae7be2": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:08"
+},
+"fbadab06391e2807": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:11"
+},
+"5f7f4ffbe8559a92": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:15"
+},
+"ccfe32d6cae9cb2c": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:17"
+},
+"494dbe147e6052bf": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:22"
+},
+"8dd4459a3edaf014": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:25"
+},
+"53d7f4111fcae3c0": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:27"
+},
+"a32b58ff92a3f795": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:30"
+},
+"f6dd42a13ab5040f": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:34"
+},
+"cc1a68a1ed745d2d": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 00:18:37"
+}
+}
