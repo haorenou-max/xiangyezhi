@@ -1,9 +1,186 @@
 {
- "updatedAt": "2026-12-19 05:05:41",
+ "updatedAt": "2026-12-19 16:07:35",
  "date": "2026-12-19",
- "count": 44,
- "archiveCount": 134,
+ "count": 48,
+ "archiveCount": 140,
  "items": [
+  {
+   "id": "n05b40b140d",
+   "cat": "shouzuo",
+   "src": "中新网文化",
+   "time": "16:07",
+   "date": "12-19",
+   "score": 57,
+   "pick": false,
+   "title": "广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
+   "sum": "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751667.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-19",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751667.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-19 16:07:35",
+   "published": true
+  },
+  {
+   "id": "nc454a4f1ac",
+   "cat": "canyin",
+   "src": "江门市人民政府",
+   "time": "16:07",
+   "date": "12-19",
+   "score": 64,
+   "pick": false,
+   "title": "恩平牛栏咖啡：旧牛棚变身咖啡馆 稻田边升起烟火气",
+   "sum": "村民、回乡乡亲、游客都愿意到牛栏咖啡坐一坐，一边品尝咖啡，一边欣赏稻田风光。 开在恩平市牛江镇昌梅村村口的牛栏咖啡，谁都不曾想到它能持续经营如此长时间，至今依然颇具人气。 有的顾客喜欢这里的景色，在稻田边看晚霞映照着金黄的稻浪；有的顾客喜欢这里的出品，各式“私家货”咖啡豆口味多样；还有顾客喜欢这里的…",
+   "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
+   "quote": "村民、回乡乡亲、游客都愿意到牛栏咖啡坐一坐，一边品尝咖啡，一边欣赏稻田风光。",
+   "tags": [
+    "场景营造"
+   ],
+   "body": [
+    "村民、回乡乡亲、游客都愿意到牛栏咖啡坐一坐，一边品尝咖啡，一边欣赏稻田风光。",
+    "开在恩平市牛江镇昌梅村村口的牛栏咖啡，谁都不曾想到它能持续经营如此长时间，至今依然颇具人气。",
+    "有的顾客喜欢这里的景色，在稻田边看晚霞映照着金黄的稻浪；有的顾客喜欢这里的出品，各式“私家货”咖啡豆口味多样；还有顾客喜欢这里的宁静，可以让人放空一阵子……牛栏咖啡常常"
+   ],
+   "url": "https://www.jiangmen.gov.cn/newzjqx/lyzy/lyzx/content/post_3601935.html",
+   "source_id": "search_cunka",
+   "tier": "official",
+   "sdate": "2026-12-14",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "jiangmen.gov.cn",
+     "platform": "jiangmen.gov.cn",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SVWFRWGNMVndkYUMtWGFDSDVZOHIxLUhIZ0JOR3M2LXdQbzlfZzR3NG5JS2JlT0RrcTBiQW8tWk5TcmY4WW9DcDY3UWRWc3FmcDVFdG0wX2tKd19DVDc3RDcyQjFiN3dhSVd4UjVaWTNkTHJweGc?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-19 16:07:35",
+   "published": true
+  },
+  {
+   "id": "n0dd10f09b0",
+   "cat": "canyin",
+   "src": "紫牛新闻",
+   "time": "16:07",
+   "date": "12-19",
+   "score": 99,
+   "pick": true,
+   "title": "一杯咖啡为开端：村企携手绘就农旅共富图景",
+   "sum": "近日，在潍坊市临朐县的青山深处，一股咖啡香正悄然改变着乡村的模样。在五井镇隐士村，一座老院子经过改造后，变身为一间雅致又接地气的咖啡店。这家建有通透玻璃小屋的“村咖”，与一旁的青山绿水相互映衬，形成自然与现代交融的和谐景致。 近年来，临朐县率先在五井镇探索“村咖+”模式，以乡村咖啡馆为支点，盘活乡村…",
+   "why": "【优先看】和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
+   "quote": "近日，在潍坊市临朐县的青山深处，一股咖啡香正悄然改变着乡村的模样。",
+   "tags": [
+    "场景营造"
+   ],
+   "body": [
+    "近日，在潍坊市临朐县的青山深处，一股咖啡香正悄然改变着乡村的模样。",
+    "在五井镇隐士村，一座老院子经过改造后，变身为一间雅致又接地气的咖啡店。",
+    "这家建有通透玻璃小屋的“村咖”，与一旁的青山绿水相互映衬，形成自然与现代交融的和谐景致。",
+    "近年来，临朐县率先在五井镇探索“村咖+”模式，以乡村咖啡馆为支点，盘活乡村闲置资源，激活农业、文旅、民宿、文创等全"
+   ],
+   "url": "https://m.thepaper.cn/newsDetail_forward_33363307",
+   "source_id": "search_cunka",
+   "tier": "search",
+   "sdate": "2026-11-29",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "wap.yzwb.net",
+     "platform": "wap.yzwb.net",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nWE1HN3hRZEMwaERjWDdWUWVsZDJnWS11bC1zT2VtdGRPNTQ1aGROc09UTXRzT2ZUcE1WT2JOUGRpLWZaeVVZMjF5SUl1WWFfWmVkVg?oc=5"
+    },
+    {
+     "source": "yzwb.net",
+     "platform": "yzwb.net",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://www.yzwb.net",
+     "title": "一杯咖啡为开端：村企携手绘就农旅共富图景 - 紫牛新闻"
+    },
+    {
+     "source": "feng.ifeng.com",
+     "platform": "ifeng",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://feng.ifeng.com",
+     "title": "一杯咖啡为开端：村企携手绘就农旅共富图景 - 凤凰网"
+    },
+    {
+     "source": "cixi.gov.cn",
+     "platform": "cixi.gov.cn",
+     "strong": true,
+     "via": "toutiao",
+     "url": "http://www.cixi.gov.cn/art/2025/11/26/art_1229036208_59196376.html",
+     "title": "横河 荀岙 匠心 绘就 乡村 文旅 共富 新 图景"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-19 16:07:35",
+   "published": true
+  },
+  {
+   "id": "nff51888e28",
+   "cat": "shouzuo",
+   "src": "中国经济网",
+   "time": "16:07",
+   "date": "12-19",
+   "score": 87,
+   "pick": true,
+   "title": "非遗体验满溢消费活力",
+   "sum": "非遗体验满溢消费活力",
+   "why": "【优先看】手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "非遗体验满溢消费活力",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "非遗体验满溢消费活力"
+   ],
+   "url": "http://www.gzns.gov.cn/gznswglt/gkmlpt/mindex",
+   "source_id": "search_feiyi",
+   "tier": "official",
+   "sdate": "2026-12-06",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "paper.ce.cn",
+     "platform": "ce",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aM205Y19rbmwya0ZMUkdORU91Q0hPWWpleC1XRHZJcmtYN082ME9Zdi1pbEhJNVJneEVEVXhVc2hhbU9tTnExdTdpTU1ydHVpem1oZDRUZGJhSmp0LXlZeHZLbmZqZ185Rjdn?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-19 16:07:35",
+   "published": true
+  },
   {
    "id": "nf4bfad1649",
    "cat": "wenhua",
@@ -1715,6 +1892,78 @@
  ],
  "index": [
   {
+   "id": "n05b40b140d",
+   "t": "广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
+   "s": "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
+   "src": "中新网文化",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-19 16:07:35",
+   "h": "广西百色粤剧传承人：一个观众也要演 一米舞台也要唱 中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱 中新网文化 非遗 chinanews.com.cn"
+  },
+  {
+   "id": "nc454a4f1ac",
+   "t": "恩平牛栏咖啡：旧牛棚变身咖啡馆 稻田边升起烟火气",
+   "s": "村民、回乡乡亲、游客都愿意到牛栏咖啡坐一坐，一边品尝咖啡，一边欣赏稻田风光。 开在恩平市牛江镇昌梅村村口的牛栏咖啡，谁都不曾想到它能持续经营如此长时间，至今依然颇具人气。 有的顾客喜欢这里的景色，在稻田边看晚霞映照着金黄的稻浪；有的顾客喜欢这里的出品，各式“私家货”咖啡豆口味多样；还有顾客喜欢这里的…",
+   "src": "江门市人民政府",
+   "cat": "canyin",
+   "pub": 1,
+   "v": "official",
+   "sc": 64,
+   "date": "2026-12-19 16:07:35",
+   "h": "恩平牛栏咖啡：旧牛棚变身咖啡馆 稻田边升起烟火气 村民、回乡乡亲、游客都愿意到牛栏咖啡坐一坐，一边品尝咖啡，一边欣赏稻田风光。 开在恩平市牛江镇昌梅村村口的牛栏咖啡，谁都不曾想到它能持续经营如此长时间，至今依然颇具人气。 有的顾客喜欢这里的景色，在稻田边看晚霞映照着金黄的稻浪；有的顾客喜欢这里的出品，各式“私家货”咖啡豆口味多样；还有顾客喜欢这里的… 江门市人民政府 场景营造 jiangmen.gov.cn"
+  },
+  {
+   "id": "n0dd10f09b0",
+   "t": "一杯咖啡为开端：村企携手绘就农旅共富图景",
+   "s": "近日，在潍坊市临朐县的青山深处，一股咖啡香正悄然改变着乡村的模样。在五井镇隐士村，一座老院子经过改造后，变身为一间雅致又接地气的咖啡店。这家建有通透玻璃小屋的“村咖”，与一旁的青山绿水相互映衬，形成自然与现代交融的和谐景致。 近年来，临朐县率先在五井镇探索“村咖+”模式，以乡村咖啡馆为支点，盘活乡村…",
+   "src": "紫牛新闻",
+   "cat": "canyin",
+   "pub": 1,
+   "v": "verified",
+   "sc": 99,
+   "date": "2026-12-19 16:07:35",
+   "h": "一杯咖啡为开端：村企携手绘就农旅共富图景 近日，在潍坊市临朐县的青山深处，一股咖啡香正悄然改变着乡村的模样。在五井镇隐士村，一座老院子经过改造后，变身为一间雅致又接地气的咖啡店。这家建有通透玻璃小屋的“村咖”，与一旁的青山绿水相互映衬，形成自然与现代交融的和谐景致。 近年来，临朐县率先在五井镇探索“村咖+”模式，以乡村咖啡馆为支点，盘活乡村… 紫牛新闻 场景营造 wap.yzwb.net yzwb.net feng.ifeng.com cixi.gov.cn"
+  },
+  {
+   "id": "nff51888e28",
+   "t": "非遗体验满溢消费活力",
+   "s": "非遗体验满溢消费活力",
+   "src": "中国经济网",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 87,
+   "date": "2026-12-19 16:07:35",
+   "h": "非遗体验满溢消费活力 非遗体验满溢消费活力 中国经济网 非遗 paper.ce.cn"
+  },
+  {
+   "id": "n468a6a9415",
+   "t": "2026年美团民宿房东带你玩三大体验分类筛选攻略",
+   "s": "2026年美团民宿房东带你玩三大体验分类筛选攻略",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-19 16:07:35",
+   "h": "2026年美团民宿房东带你玩三大体验分类筛选攻略 2026年美团民宿房东带你玩三大体验分类筛选攻略 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "n7c02f28a19",
+   "t": "抖音非遗年终大赏来了",
+   "s": "抖音非遗年终大赏来了",
+   "src": "抖音热榜",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-19 16:07:35",
+   "h": "抖音非遗年终大赏来了 抖音非遗年终大赏来了 抖音热榜 非遗 douyin.com"
+  },
+  {
    "id": "n5386365485",
    "t": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
    "s": "新华社北京12月18日电 题：2027年“三农”工作怎么干 中央农村工作会议划出重点新华社记者中央农村工作会议12月17日至18日在北京召开。习近平总书记对做好“三农”工作作出重要指示，要求持续筑牢农业农村发展基础，扎实推进乡村全面振兴。会议就学习贯彻习近平总书记重要指示，抓好明年“三农”工作作出部…",
@@ -3324,7 +3573,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-19 05:05:41",
+  "at": "2026-12-19 16:07:35",
   "date": "2026-12-19",
   "sources": [
    {
@@ -3429,7 +3678,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_minsu",
@@ -3444,8 +3693,8 @@
     "name": "农家乐",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 1
+    "status": "empty",
+    "count": 0
    },
    {
     "id": "search_banshouli",
@@ -3453,7 +3702,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_feiyi",
@@ -3468,8 +3717,8 @@
     "name": "乡村研学",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 5
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "search_luying",
@@ -3720,24 +3969,25 @@
     "count": 40
    }
   ],
-  "rawAll": 414,
-  "rawNew": 166,
-  "analyzed": 10,
-  "duplicates": 156,
-  "published": 1,
-  "held": 9,
-  "added": 10,
-  "verifyCalls": 8,
+  "rawAll": 408,
+  "rawNew": 171,
+  "analyzed": 6,
+  "duplicates": 165,
+  "published": 4,
+  "held": 2,
+  "added": 6,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 2,
-   "single_source": 8
+   "official": 3,
+   "verified": 1,
+   "single_source": 2
   },
   "byTier": {
-   "official": 2,
-   "search": 4,
-   "social": 4
+   "official": 3,
+   "search": 1,
+   "social": 2
   },
-  "seconds": 452.1
+  "seconds": 615.2
  }
 }

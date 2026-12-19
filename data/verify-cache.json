@@ -824,5 +824,45 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-19 05:05:41"
+},
+"0dd10f09b09e9a2e": {
+"verify": "verified",
+"evidence": [
+{
+"source": "yzwb.net",
+"platform": "yzwb.net",
+"strong": false,
+"via": "google_news",
+"url": "https://www.yzwb.net",
+"title": "一杯咖啡为开端：村企携手绘就农旅共富图景 - 紫牛新闻"
+},
+{
+"source": "feng.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://feng.ifeng.com",
+"title": "一杯咖啡为开端：村企携手绘就农旅共富图景 - 凤凰网"
+},
+{
+"source": "cixi.gov.cn",
+"platform": "cixi.gov.cn",
+"strong": true,
+"via": "toutiao",
+"url": "http://www.cixi.gov.cn/art/2025/11/26/art_1229036208_59196376.html",
+"title": "横河 荀岙 匠心 绘就 乡村 文旅 共富 新 图景"
+}
+],
+"at": "2026-12-19 16:07:27"
+},
+"468a6a9415a62ba9": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 16:07:31"
+},
+"7c02f28a19bb5f36": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 16:07:35"
 }
 }
