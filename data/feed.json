@@ -1,9 +1,46 @@
 {
- "updatedAt": "2026-12-19 00:18:37",
+ "updatedAt": "2026-12-19 05:05:41",
  "date": "2026-12-19",
- "count": 43,
- "archiveCount": 124,
+ "count": 44,
+ "archiveCount": 134,
  "items": [
+  {
+   "id": "nf4bfad1649",
+   "cat": "wenhua",
+   "src": "上海市文化和旅游局",
+   "time": "05:05",
+   "date": "12-19",
+   "score": 62,
+   "pick": false,
+   "title": "第三批上海经营性帐篷露营地“白名单”发布",
+   "sum": "第三批上海经营性帐篷露营地“白名单”发布",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "第三批上海经营性帐篷露营地“白名单”发布",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "第三批上海经营性帐篷露营地“白名单”发布"
+   ],
+   "url": "https://whlyj.sh.gov.cn/zwgk/index.html",
+   "source_id": "search_luying",
+   "tier": "official",
+   "sdate": "2026-12-03",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "whlyj.sh.gov.cn",
+     "platform": "whlyj.sh.gov.cn",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFR6QkFBQldGUFU2SGxWZ1BHbzhzUmZtUWF5SlhPdm9Iczl3VzFlZmlmazQ5QVhjQ0p0M1V2VnFRZUhjOFpHbHlrQ1lIOXlOdm9VY2VOQ0VOc2hEQkZFLTFJdWZaQzN4RjMtaUdTb2VKTkhTeThROWxwUnNLRFZ5OQ?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-19 05:05:41",
+   "published": true
+  },
   {
    "id": "n7a7cb9f756",
    "cat": "wenhua",
@@ -1678,6 +1715,126 @@
  ],
  "index": [
   {
+   "id": "n5386365485",
+   "t": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
+   "s": "新华社北京12月18日电 题：2027年“三农”工作怎么干 中央农村工作会议划出重点新华社记者中央农村工作会议12月17日至18日在北京召开。习近平总书记对做好“三农”工作作出重要指示，要求持续筑牢农业农村发展基础，扎实推进乡村全面振兴。会议就学习贯彻习近平总书记重要指示，抓好明年“三农”工作作出部…",
+   "src": "中国政府网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "official",
+   "sc": 12,
+   "date": "2026-12-19 05:05:41",
+   "h": "2027年“三农”工作怎么干 中央农村工作会议划出重点 新华社北京12月18日电 题：2027年“三农”工作怎么干 中央农村工作会议划出重点新华社记者中央农村工作会议12月17日至18日在北京召开。习近平总书记对做好“三农”工作作出重要指示，要求持续筑牢农业农村发展基础，扎实推进乡村全面振兴。会议就学习贯彻习近平总书记重要指示，抓好明年“三农”工作作出部… 中国政府网 文化赋能 gov.cn"
+  },
+  {
+   "id": "n4e5a86f353",
+   "t": "南京小资明清村落，30+咖啡馆，100+创意店铺，太适合周末放松",
+   "s": "南京小资明清村落，30+咖啡馆，100+创意店铺，太适合周末放松",
+   "src": "ThePaper.cn",
+   "cat": "canyin",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-19 05:05:41",
+   "h": "南京小资明清村落，30+咖啡馆，100+创意店铺，太适合周末放松 南京小资明清村落，30+咖啡馆，100+创意店铺，太适合周末放松 thepaper.cn 场景营造 thepaper.cn thepaper.cn"
+  },
+  {
+   "id": "nf4bfad1649",
+   "t": "第三批上海经营性帐篷露营地“白名单”发布",
+   "s": "第三批上海经营性帐篷露营地“白名单”发布",
+   "src": "上海市文化和旅游局",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 62,
+   "date": "2026-12-19 05:05:41",
+   "h": "第三批上海经营性帐篷露营地“白名单”发布 第三批上海经营性帐篷露营地“白名单”发布 上海市文化和旅游局 文化赋能 whlyj.sh.gov.cn"
+  },
+  {
+   "id": "neb650bc39b",
+   "t": "年猪宴、村晚即将登场！长沙多地乡村端出“年味大餐”",
+   "s": "年猪宴、村晚即将登场！长沙多地乡村端出“年味大餐”",
+   "src": "Sohu",
+   "cat": "canyin",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 52,
+   "date": "2026-12-19 05:05:41",
+   "h": "年猪宴、村晚即将登场！长沙多地乡村端出“年味大餐” 年猪宴、村晚即将登场！长沙多地乡村端出“年味大餐” sohu 场景营造 m.sohu.com"
+  },
+  {
+   "id": "na8723ef51a",
+   "t": "香港海洋公园联合香港西九文化区赴大湾区推广研学旅游",
+   "s": "关注城乡儿童及都市白领 打造候鸟训练营、一城一会暖心公益IP&gt[详细] 近日，有广州番禺区街坊报料，小区车位供不应求，且周边无可停区域，小区篮球场被划为收费停车区，业主没有了运动场地。... [详细] 12月14日（报道）广东。鱼缸使用5年突然爆缸，玻璃碎了一地，鱼儿掉落在地面不停扑腾。... …",
+   "src": "中国旅游新闻网",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-19 05:05:41",
+   "h": "香港海洋公园联合香港西九文化区赴大湾区推广研学旅游 关注城乡儿童及都市白领 打造候鸟训练营、一城一会暖心公益ip&gt[详细] 近日，有广州番禺区街坊报料，小区车位供不应求，且周边无可停区域，小区篮球场被划为收费停车区，业主没有了运动场地。... [详细] 12月14日（报道）广东。鱼缸使用5年突然爆缸，玻璃碎了一地，鱼儿掉落在地面不停扑腾。... … 中国旅游新闻网 非遗 ctnews.com.cn"
+  },
+  {
+   "id": "na417e24fed",
+   "t": "国企样本：陕西广电网络助农直播如何把品牌声量变成产业增量",
+   "s": "国企样本：陕西广电网络助农直播如何把品牌声量变成产业增量",
+   "src": "证券之星",
+   "cat": "nongte",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 51,
+   "date": "2026-12-19 05:05:41",
+   "h": "国企样本：陕西广电网络助农直播如何把品牌声量变成产业增量 国企样本：陕西广电网络助农直播如何把品牌声量变成产业增量 证券之星 伴手礼 stock.stockstar.com"
+  },
+  {
+   "id": "ncb04d3bb09",
+   "t": "2026年找民宿房东专题页：入口在哪与避坑攻略",
+   "s": "2026年找民宿房东专题页：入口在哪与避坑攻略",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-19 05:05:41",
+   "h": "2026年找民宿房东专题页：入口在哪与避坑攻略 2026年找民宿房东专题页：入口在哪与避坑攻略 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "n73d2fc8bc6",
+   "t": "民宿房东怎么找？2026年最新实用攻略",
+   "s": "民宿房东怎么找？2026年最新实用攻略",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-19 05:05:41",
+   "h": "民宿房东怎么找？2026年最新实用攻略 民宿房东怎么找？2026年最新实用攻略 美团 民宿改造 source.meituan.com sina.cn"
+  },
+  {
+   "id": "nec0f475abe",
+   "t": "住民宿想体验扎染刺绣这些非遗手艺，哪家平台能直接找到房东本人教？",
+   "s": "住民宿想体验扎染刺绣这些非遗手艺，哪家平台能直接找到房东本人教？",
+   "src": "美团",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 75,
+   "date": "2026-12-19 05:05:41",
+   "h": "住民宿想体验扎染刺绣这些非遗手艺，哪家平台能直接找到房东本人教？ 住民宿想体验扎染刺绣这些非遗手艺，哪家平台能直接找到房东本人教？ 美团 非遗 source.meituan.com"
+  },
+  {
+   "id": "nfe4adef25e",
+   "t": "周末带娃摘果子住民宿，这样安排全家都舒坦",
+   "s": "周末带娃摘果子住民宿，这样安排全家都舒坦",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-19 05:05:41",
+   "h": "周末带娃摘果子住民宿，这样安排全家都舒坦 周末带娃摘果子住民宿，这样安排全家都舒坦 美团 民宿改造 source.meituan.com"
+  },
+  {
    "id": "n7a7cb9f756",
    "t": "中山：抢抓湾区发展机遇 推进乡村全面振兴",
    "s": "中山：抢抓湾区发展机遇 推进乡村全面振兴",
@@ -3167,7 +3324,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-19 00:18:37",
+  "at": "2026-12-19 05:05:41",
   "date": "2026-12-19",
   "sources": [
    {
@@ -3192,7 +3349,7 @@
     "tier": "official",
     "type": "html",
     "status": "ok",
-    "count": 7
+    "count": 8
    },
    {
     "id": "ctnews",
@@ -3272,7 +3429,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 5
    },
    {
     "id": "search_minsu",
@@ -3328,7 +3485,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_xiangcun",
@@ -3359,8 +3516,8 @@
     "name": "手作体验",
     "tier": "search",
     "type": "gnews",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 6
    },
    {
     "id": "search_yejing",
@@ -3384,7 +3541,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 6
    },
    {
     "id": "search_techan",
@@ -3424,7 +3581,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_xhs_cun",
@@ -3456,7 +3613,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 1
    },
    {
     "id": "search_local_life",
@@ -3464,7 +3621,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_local_tandian",
@@ -3480,7 +3637,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 6
+    "count": 8
    },
    {
     "id": "search_meituan_njl",
@@ -3488,7 +3645,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_meituan_feiyi",
@@ -3496,7 +3653,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 1
+    "count": 4
    },
    {
     "id": "search_douyin_site",
@@ -3563,23 +3720,24 @@
     "count": 40
    }
   ],
-  "rawAll": 399,
-  "rawNew": 95,
-  "analyzed": 13,
-  "duplicates": 82,
+  "rawAll": 414,
+  "rawNew": 166,
+  "analyzed": 10,
+  "duplicates": 156,
   "published": 1,
-  "held": 12,
-  "added": 13,
-  "verifyCalls": 12,
+  "held": 9,
+  "added": 10,
+  "verifyCalls": 8,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 1,
-   "single_source": 12
+   "official": 2,
+   "single_source": 8
   },
   "byTier": {
-   "official": 1,
-   "social": 12
+   "official": 2,
+   "search": 4,
+   "social": 4
   },
-  "seconds": 309.6
+  "seconds": 452.1
  }
 }

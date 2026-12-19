@@ -766,5 +766,63 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-19 00:18:37"
+},
+"4e5a86f353edd573": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "thepaper.cn",
+"platform": "thepaper",
+"strong": true,
+"via": "google_news",
+"url": "https://www.thepaper.cn",
+"title": "南京小资明清村落，30+咖啡馆，100+创意店铺，太适合周末放松 - ThePaper.cn"
+}
+],
+"at": "2026-12-19 05:05:18"
+},
+"eb650bc39b6e7527": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 05:05:21"
+},
+"a8723ef51a57e3e2": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 05:05:25"
+},
+"a417e24fed263731": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 05:05:28"
+},
+"cb04d3bb09f3150c": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 05:05:32"
+},
+"73d2fc8bc60a1bfd": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "sina.cn",
+"platform": "sina",
+"strong": false,
+"via": "google_news",
+"url": "https://www.sina.cn",
+"title": "迪士尼周边住宿怎么选？3大维度拆解官方/星级/民宿，2026最新攻略+FAQ - 手机新浪网"
+}
+],
+"at": "2026-12-19 05:05:35"
+},
+"ec0f475abe670186": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 05:05:38"
+},
+"fe4adef25eacf021": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-19 05:05:41"
 }
 }
