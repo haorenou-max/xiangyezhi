@@ -1,9 +1,157 @@
 {
- "updatedAt": "2026-12-20 10:30:29",
+ "updatedAt": "2026-12-20 16:23:34",
  "date": "2026-12-20",
- "count": 58,
- "archiveCount": 155,
+ "count": 62,
+ "archiveCount": 162,
  "items": [
+  {
+   "id": "nc4bc26fc60",
+   "cat": "wenhua",
+   "src": "中国旅游报",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 64,
+   "pick": false,
+   "title": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "sum": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "湖南部分地区大到暴雪 多家旅游景区临时闭园"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/20/content_195828.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-20",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/20/content_195828.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
+  {
+   "id": "n6451203929",
+   "cat": "wenhua",
+   "src": "中新网",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 75,
+   "pick": false,
+   "title": "6G工业场景技术试验在湖北武汉启动",
+   "sum": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。"
+   ],
+   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
+   "source_id": "chinanews",
+   "tier": "official",
+   "sdate": "2026-12-20",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
+  {
+   "id": "n7043c134c6",
+   "cat": "wenhua",
+   "src": "中新网文化",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 57,
+   "pick": false,
+   "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
+   "sum": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-20",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
+  {
+   "id": "n0f55683918",
+   "cat": "wenhua",
+   "src": "人民日报",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 57,
+   "pick": false,
+   "title": "“拼布手艺”带火乡村",
+   "sum": "“拼布手艺”带火乡村",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "“拼布手艺”带火乡村",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "“拼布手艺”带火乡村"
+   ],
+   "url": "https://www.tx.gov.cn/art/2024/4/11/art_1631361_59180399.html",
+   "source_id": "search_feiyi",
+   "tier": "official",
+   "sdate": "2026-12-03",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "paper.people.com.cn",
+     "platform": "people",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQ0dVLXZYZEwzZThKZFdXeGg3OFc3TjFCSktzZlU4Nm9EQXh6MDRhdFo4b3Y2dnJKQ18tWDBhSTNIZWQ2THhFanQ5Q0FtUTdyQUp0MVVpc2h4Wll5dkJ3aHFPb056aGp1NmZYdkZiaVh3MzdjNjA1ZkQ1bGNPX2s?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
   {
    "id": "nd1170256e4",
    "cat": "wenhua",
@@ -2284,6 +2432,90 @@
  ],
  "index": [
   {
+   "id": "nc4bc26fc60",
+   "t": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "s": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "src": "中国旅游报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 64,
+   "date": "2026-12-20 16:23:34",
+   "h": "湖南部分地区大到暴雪 多家旅游景区临时闭园 湖南部分地区大到暴雪 多家旅游景区临时闭园 中国旅游报 文化赋能 ctnews.com.cn"
+  },
+  {
+   "id": "n6451203929",
+   "t": "6G工业场景技术试验在湖北武汉启动",
+   "s": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向",
+   "src": "中新网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 75,
+   "date": "2026-12-20 16:23:34",
+   "h": "6g工业场景技术试验在湖北武汉启动 近日，按照工业和信息化部6g创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6g工业场景技术试验，探索新一代通信网在工业领域的应用方向 中新网 文化赋能 chinanews.com.cn"
+  },
+  {
+   "id": "n7043c134c6",
+   "t": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
+   "s": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出",
+   "src": "中新网文化",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-20 16:23:34",
+   "h": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌 中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出 中新网文化 文化赋能 chinanews.com.cn"
+  },
+  {
+   "id": "n0f55683918",
+   "t": "“拼布手艺”带火乡村",
+   "s": "“拼布手艺”带火乡村",
+   "src": "人民日报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-20 16:23:34",
+   "h": "“拼布手艺”带火乡村 “拼布手艺”带火乡村 人民日报 文化赋能 paper.people.com.cn"
+  },
+  {
+   "id": "nb1245197ba",
+   "t": "赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡",
+   "s": "赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡",
+   "src": "东南网",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-20 16:23:34",
+   "h": "赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡 赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡 东南网 民宿改造 fjnews.fjsen.com"
+  },
+  {
+   "id": "nbf4b096a23",
+   "t": "2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑",
+   "s": "2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑",
+   "src": "电子工程专辑EE Times China",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 59,
+   "date": "2026-12-20 16:23:34",
+   "h": "2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑 2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑 电子工程专辑ee times china 民宿改造 eet-china.com docin.com"
+  },
+  {
+   "id": "n903479897e",
+   "t": "厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧",
+   "s": "厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧",
+   "src": "抖音",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 42,
+   "date": "2026-12-20 16:23:34",
+   "h": "厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧 厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧 抖音 民宿改造 douyin.com"
+  },
+  {
    "id": "nd1170256e4",
    "t": "越南广宁—中国广西艺术家同台献艺 促两地文化交流互鉴",
    "s": "中新网南宁12月20日电(林洁琪 张广权)广西壮族自治区文化和旅游厅20日介绍，以“广宁—广西：齐聚一堂 共放异彩”为主题的2026年越南广宁—中国广西文艺晚会近日在越南广宁市规划会展中心举行",
@@ -4145,7 +4377,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-20 10:30:29",
+  "at": "2026-12-20 16:23:34",
   "date": "2026-12-20",
   "sources": [
    {
@@ -4274,7 +4506,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_feiyi",
@@ -4306,7 +4538,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_xiangcun",
@@ -4402,7 +4634,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_xhs_cun",
@@ -4442,7 +4674,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 5
    },
    {
     "id": "search_local_tandian",
@@ -4506,7 +4738,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 2
    },
    {
     "id": "baidu_hot",
@@ -4541,24 +4773,24 @@
     "count": 40
    }
   ],
-  "rawAll": 407,
-  "rawNew": 158,
-  "analyzed": 10,
-  "duplicates": 148,
-  "published": 9,
-  "held": 1,
-  "added": 10,
-  "verifyCalls": 2,
+  "rawAll": 409,
+  "rawNew": 136,
+  "analyzed": 7,
+  "duplicates": 129,
+  "published": 4,
+  "held": 3,
+  "added": 7,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 8,
-   "verified": 2
+   "official": 4,
+   "single_source": 3
   },
   "byTier": {
-   "official": 8,
-   "search": 1,
-   "platform": 1
+   "official": 4,
+   "search": 2,
+   "social": 1
   },
-  "seconds": 876.6
+  "seconds": 520.2
  }
 }

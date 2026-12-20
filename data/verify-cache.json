@@ -954,5 +954,29 @@
 }
 ],
 "at": "2026-12-20 10:30:29"
+},
+"b1245197bacf3010": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-20 16:23:25"
+},
+"bf4b096a23d5b705": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "docin.com",
+"platform": "docin.com",
+"strong": false,
+"via": "toutiao",
+"url": "https://www.docin.com/touch_new/preview_new.do?id=4970806553",
+"title": "2026 年 中国 房车 旅游 行业 发展 现状 与 市场 占有率 及 排名 研究 分析 报告 - 豆丁网"
+}
+],
+"at": "2026-12-20 16:23:30"
+},
+"903479897e2b9733": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-20 16:23:34"
 }
 }

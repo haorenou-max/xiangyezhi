@@ -1,7 +1,274 @@
 {
  "version": 1,
- "updatedAt": "2026-12-20 10:30:29",
+ "updatedAt": "2026-12-20 16:23:34",
  "items": [
+  {
+   "id": "nc4bc26fc60",
+   "cat": "wenhua",
+   "src": "中国旅游报",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 64,
+   "pick": false,
+   "title": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "sum": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "湖南部分地区大到暴雪 多家旅游景区临时闭园"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/20/content_195828.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-20",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/20/content_195828.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
+  {
+   "id": "n6451203929",
+   "cat": "wenhua",
+   "src": "中新网",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 75,
+   "pick": false,
+   "title": "6G工业场景技术试验在湖北武汉启动",
+   "sum": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。"
+   ],
+   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
+   "source_id": "chinanews",
+   "tier": "official",
+   "sdate": "2026-12-20",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
+  {
+   "id": "n7043c134c6",
+   "cat": "wenhua",
+   "src": "中新网文化",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 57,
+   "pick": false,
+   "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
+   "sum": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-20",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
+  {
+   "id": "n0f55683918",
+   "cat": "wenhua",
+   "src": "人民日报",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 57,
+   "pick": false,
+   "title": "“拼布手艺”带火乡村",
+   "sum": "“拼布手艺”带火乡村",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "“拼布手艺”带火乡村",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "“拼布手艺”带火乡村"
+   ],
+   "url": "https://www.tx.gov.cn/art/2024/4/11/art_1631361_59180399.html",
+   "source_id": "search_feiyi",
+   "tier": "official",
+   "sdate": "2026-12-03",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "paper.people.com.cn",
+     "platform": "people",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQ0dVLXZYZEwzZThKZFdXeGg3OFc3TjFCSktzZlU4Nm9EQXh6MDRhdFo4b3Y2dnJKQ18tWDBhSTNIZWQ2THhFanQ5Q0FtUTdyQUp0MVVpc2h4Wll5dkJ3aHFPb056aGp1NmZYdkZiaVh3MzdjNjA1ZkQ1bGNPX2s?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": true
+  },
+  {
+   "id": "nb1245197ba",
+   "cat": "minsu",
+   "src": "东南网",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 48,
+   "pick": false,
+   "title": "赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡",
+   "sum": "赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "赋能“山海旅居”新业态 阳光学院“乡村旅居管家”首期培训项目落地屏南寿山乡"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGRFIxUHFLaHFVeGx5RGRjT05Rb0xrMmFsTnE1RkhaVFZvZHAyN1lKTk1fdjRVMWEwYW1INDVxbEMyQXFWQVB5TWdZc0dISlFMS2hWLTFNbFlHSGsxZWlNY2xQTnFjdWtKaFB2RQ?oc=5",
+   "source_id": "search_kangyang",
+   "tier": "search",
+   "sdate": "2026-12-20",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "fjnews.fjsen.com",
+     "platform": "fjnews.fjsen.com",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGRFIxUHFLaHFVeGx5RGRjT05Rb0xrMmFsTnE1RkhaVFZvZHAyN1lKTk1fdjRVMWEwYW1INDVxbEMyQXFWQVB5TWdZc0dISlFMS2hWLTFNbFlHSGsxZWlNY2xQTnFjdWtKaFB2RQ?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": false
+  },
+  {
+   "id": "nbf4b096a23",
+   "cat": "minsu",
+   "src": "电子工程专辑EE Times China",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 59,
+   "pick": false,
+   "title": "2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑",
+   "sum": "2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "2026中国自驾车、房车与露营旅游发展报告：自驾旅居正在重构中国文旅底层逻辑"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04STFMaXVzUkUyc0Ita2VscUdwR0RxMlE0SDNZcjM2andiNmx2bUl1SjJsQVphaGJxYkthMmQycU80bXZnOHdIbGpxU19DU1ZBX25V?oc=5",
+   "source_id": "search_xhs_topic",
+   "tier": "search",
+   "sdate": "2026-12-13",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "eet-china.com",
+     "platform": "eet-china.com",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04STFMaXVzUkUyc0Ita2VscUdwR0RxMlE0SDNZcjM2andiNmx2bUl1SjJsQVphaGJxYkthMmQycU80bXZnOHdIbGpxU19DU1ZBX25V?oc=5"
+    },
+    {
+     "source": "docin.com",
+     "platform": "docin.com",
+     "strong": false,
+     "via": "toutiao",
+     "url": "https://www.docin.com/touch_new/preview_new.do?id=4970806553",
+     "title": "2026 年 中国 房车 旅游 行业 发展 现状 与 市场 占有率 及 排名 研究 分析 报告 - 豆丁网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": false
+  },
+  {
+   "id": "n903479897e",
+   "cat": "minsu",
+   "src": "抖音",
+   "time": "16:23",
+   "date": "12-20",
+   "score": 42,
+   "pick": false,
+   "title": "厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧",
+   "sum": "厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "厦门集美的俊马星空休闲山庄放福利：带筋牛腩/鲜羊肉二选一，铜锅配十种鲜涮菜，人均不到百吃到撑，交通方便好打卡，4.6分宝藏地，左下角囤券冲！#公司团建活动#土耳其烤肉特色#抖音民宿季#户外烧烤好去处#来顿野炊烤肉迎接春天吧"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sMFp4c0NtVm9yZGx4X20zLUVuV2VqeDBITnNGakRpWG9rY1EtdTFOWG44Tm4xMjNEc1NYZ0pNT1daMm4wNWZYNnZ6dDRsZHZwQVJWVWFiOVk4bEpM?oc=5",
+   "source_id": "search_douyin_site",
+   "tier": "social",
+   "sdate": "2026-09-26",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "douyin.com",
+     "platform": "抖音",
+     "strong": false,
+     "tier": "social",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sMFp4c0NtVm9yZGx4X20zLUVuV2VqeDBITnNGakRpWG9rY1EtdTFOWG44Tm4xMjNEc1NYZ0pNT1daMm4wNWZYNnZ6dDRsZHZwQVJWVWFiOVk4bEpM?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-20 16:23:34",
+   "published": false
+  },
   {
    "id": "nd1170256e4",
    "cat": "wenhua",
@@ -9284,6 +9551,423 @@
     "platform": 1
    },
    "seconds": 876.6
+  },
+  {
+   "at": "2026-12-20 16:23:34",
+   "date": "2026-12-20",
+   "sources": [
+    {
+     "id": "mct_yw",
+     "name": "文化和旅游部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "moa_zwdt",
+     "name": "农业农村部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "gov_yaowen",
+     "name": "中国政府网",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "ctnews",
+     "name": "中国旅游报",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "xinhua_travel",
+     "name": "新华网旅游",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "chinanews",
+     "name": "中新网",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "chinanews_culture",
+     "name": "中新网文化",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "traveldaily",
+     "name": "旅业网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "pinchain",
+     "name": "品橙旅游",
+     "tier": "industry",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "wenlvpai",
+     "name": "闻旅派",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "tripvivid",
+     "name": "执惠",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 7
+    },
+    {
+     "id": "canyin88",
+     "name": "红餐网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_cunka",
+     "name": "村咖 主理人",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_minsu",
+     "name": "民宿经营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_nongjia",
+     "name": "农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_banshouli",
+     "name": "伴手礼",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_feiyi",
+     "name": "非遗工坊",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_yanxue",
+     "name": "乡村研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_luying",
+     "name": "乡村露营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_xiaoyuan",
+     "name": "小院经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_xiangcun",
+     "name": "乡村文旅案例",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_cunji",
+     "name": "村集村晚",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_cunwei",
+     "name": "村味美食",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_shouyi",
+     "name": "手作体验",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_yejing",
+     "name": "乡村夜经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_laowu",
+     "name": "老屋改造",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_zhuli",
+     "name": "返乡创业",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_techan",
+     "name": "农特电商",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_jieqing",
+     "name": "乡村节庆",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_qinzi",
+     "name": "亲子研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 1
+    },
+    {
+     "id": "search_kangyang",
+     "name": "乡村康养",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping",
+     "name": "乡村小店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_xhs_cun",
+     "name": "小红书·乡村种草",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_xhs_topic",
+     "name": "小红书·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_douyin_life",
+     "name": "抖音·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_douyin_tg",
+     "name": "抖音·团购探店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 1
+    },
+    {
+     "id": "search_local_life",
+     "name": "本地生活·美团民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_local_tandian",
+     "name": "本地生活·点评榜单",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_meituan_site",
+     "name": "美团·民宿攻略",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_meituan_njl",
+     "name": "美团·农家乐采摘",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_meituan_feiyi",
+     "name": "美团·非遗民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_douyin_site",
+     "name": "抖音·民宿打卡",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_njc",
+     "name": "抖音·农家菜",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_ly",
+     "name": "抖音·露营地",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping_site",
+     "name": "点评·农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 2
+    },
+    {
+     "id": "baidu_hot",
+     "name": "百度热搜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 30
+    },
+    {
+     "id": "toutiao_hot",
+     "name": "头条热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    },
+    {
+     "id": "douyin_hot",
+     "name": "抖音热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 50
+    },
+    {
+     "id": "kuaishou_hot",
+     "name": "快手热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    }
+   ],
+   "rawAll": 409,
+   "rawNew": 136,
+   "analyzed": 7,
+   "duplicates": 129,
+   "published": 4,
+   "held": 3,
+   "added": 7,
+   "verifyCalls": 3,
+   "verifyCacheHits": 0,
+   "byVerify": {
+    "official": 4,
+    "single_source": 3
+   },
+   "byTier": {
+    "official": 4,
+    "search": 2,
+    "social": 1
+   },
+   "seconds": 520.2
   }
  ]
 }
