@@ -902,5 +902,57 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-20 02:14:54"
+},
+"c1215344522e0ef6": {
+"verify": "verified",
+"evidence": [
+{
+"source": "jfdaily.com",
+"platform": "jfdaily.com",
+"strong": false,
+"via": "google_news",
+"url": "https://www.jfdaily.com",
+"title": "冬天来了，上海哪里最好玩？19条乡村旅游精品线路，带您感受地道年味 - 上观新闻"
+},
+{
+"source": "weibo.com",
+"platform": "sina",
+"strong": false,
+"via": "google_news",
+"url": "https://weibo.com",
+"title": "上海推出19条冬季乡村旅游精品线路 覆盖9区适配春节元旦出行 - 微博"
+}
+],
+"at": "2026-12-20 10:30:24"
+},
+"6e3b7841b2e90889": {
+"verify": "verified",
+"evidence": [
+{
+"source": "m.sohu.com",
+"platform": "sohu",
+"strong": false,
+"via": "google_news",
+"url": "https://m.sohu.com",
+"title": "全球媒体聚焦｜全球农产品出口商青睐中国大市场 - Sohu"
+},
+{
+"source": "news.china.com",
+"platform": "news.china.com",
+"strong": false,
+"via": "google_news",
+"url": "https://news.china.com",
+"title": "全球农产品出口商青睐中国大市场 共享开放红利 - 中华网"
+},
+{
+"source": "legaldaily.com.cn",
+"platform": "legaldaily.com.cn",
+"strong": false,
+"via": "toutiao",
+"url": "http://www.legaldaily.com.cn/Village_ruled_by_law/content/2022-07/01/content_8744822.htm",
+"title": "巴西 农产品 看好 中国 市场 新 需求 - - 法治 网"
+}
+],
+"at": "2026-12-20 10:30:29"
 }
 }
