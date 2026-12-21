@@ -1069,5 +1069,156 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-21 02:30:17"
+},
+"78c00975097b1eaf": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 12:10:01"
+},
+"2e95c50ca7d5e414": {
+"verify": "verified",
+"evidence": [
+{
+"source": "beijing.gov.cn",
+"platform": "beijing.gov.cn",
+"strong": true,
+"via": "google_news",
+"url": "https://www.beijing.gov.cn",
+"title": "2026首届北京旅游攻略超级大赛成果揭晓 - 北京市人民政府门户网站"
+},
+{
+"source": "feng.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://feng.ifeng.com",
+"title": "北京旅游百点攻略数字成果与“光影记忆”文创产品勾勒“Walk-in北京”新图景2026首届北京旅游攻略超级大赛成果揭晓 - 凤凰网"
+}
+],
+"at": "2026-12-21 12:10:06"
+},
+"83df97cdc79f0aae": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 12:10:09"
+},
+"5dadb363e89f4199": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "finance.sina.com.cn",
+"platform": "sina",
+"strong": false,
+"via": "google_news",
+"url": "https://finance.sina.com.cn",
+"title": "元旦假期北京预订量位居国内城市前列，跨年客流呈“南北两头热” - 新浪财经"
+}
+],
+"at": "2026-12-21 12:10:13"
+},
+"5168e9316b5a9851": {
+"verify": "verified",
+"evidence": [
+{
+"source": "chinanews.com.cn",
+"platform": "chinanews",
+"strong": true,
+"via": "google_news",
+"url": "https://www.chinanews.com.cn",
+"title": "广东择优培育315个文旅消费新业态热门场景 - 中国新闻网"
+},
+{
+"source": "m.21jingji.com",
+"platform": "m.21jingji.com",
+"strong": false,
+"via": "google_news",
+"url": "https://m.21jingji.com",
+"title": "2026广东文旅消费新业态品牌交流会在广州举办 - 21财经"
+},
+{
+"source": "news.qq.com",
+"platform": "qq",
+"strong": false,
+"via": "google_news",
+"url": "https://news.qq.com",
+"title": "广东择优培育315个文旅消费新业态热门场景 - 腾讯新闻"
+},
+{
+"source": "xkb.com.cn",
+"platform": "xkb.com.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.xkb.com.cn",
+"title": "2026广东文旅消费新业态品牌交流会举办__新快网 - 新快网"
+}
+],
+"at": "2026-12-21 12:10:17"
+},
+"a53a32cd6fe1b7bd": {
+"verify": "verified",
+"evidence": [
+{
+"source": "chinanews.com.cn",
+"platform": "chinanews",
+"strong": true,
+"via": "google_news",
+"url": "https://www.chinanews.com.cn",
+"title": "评论：厦金共用一座机场，何乐不为？ - 中国新闻网"
+}
+],
+"at": "2026-12-21 12:10:22"
+},
+"fb6feba992122c75": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 12:10:26"
+},
+"c970df6c8d4d7b0e": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "sohu.com",
+"platform": "sohu",
+"strong": false,
+"via": "google_news",
+"url": "https://www.sohu.com",
+"title": "同程旅行上线“同程好住”，优化六大特色主题住宿供给 - 搜狐网"
+}
+],
+"at": "2026-12-21 12:10:33"
+},
+"b8fc29554109451d": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 12:10:38"
+},
+"9b213f824d9780f5": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "m.sohu.com",
+"platform": "sohu",
+"strong": false,
+"via": "google_news",
+"url": "https://m.sohu.com",
+"title": "《2026茶饮新品白皮书》：新品竞争的下半场，比的不是上新快而是记得住 - 搜狐网"
+}
+],
+"at": "2026-12-21 12:10:42"
+},
+"38cb6dfb77b18b0e": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 12:10:46"
+},
+"fee9c8e9a0daeb9c": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 12:10:50"
+},
+"f28efa20a62bb928": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 12:10:53"
 }
 }

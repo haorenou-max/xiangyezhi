@@ -1,9 +1,387 @@
 {
- "updatedAt": "2026-12-21 02:30:17",
+ "updatedAt": "2026-12-21 12:10:53",
  "date": "2026-12-21",
- "count": 66,
- "archiveCount": 172,
+ "count": 75,
+ "archiveCount": 192,
  "items": [
+  {
+   "id": "nbbd7f19225",
+   "cat": "wenhua",
+   "src": "中国旅游报",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 57,
+   "pick": false,
+   "title": "新疆阿克苏邀游客“天山脚下过大年”",
+   "sum": "新疆阿克苏邀游客“天山脚下过大年”",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "新疆阿克苏邀游客“天山脚下过大年”",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "新疆阿克苏邀游客“天山脚下过大年”"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195864.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-21",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195864.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "nd97f780574",
+   "cat": "wenhua",
+   "src": "中国旅游报",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 64,
+   "pick": false,
+   "title": "“深圳·陕西大集”暨旅游推介系列活动收官",
+   "sum": "“深圳·陕西大集”暨旅游推介系列活动收官",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "“深圳·陕西大集”暨旅游推介系列活动收官",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "“深圳·陕西大集”暨旅游推介系列活动收官"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195857.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-21",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195857.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "n3d53059805",
+   "cat": "wenhua",
+   "src": "中国旅游报",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 49,
+   "pick": false,
+   "title": "海南旅游志愿交流活动在文昌举办",
+   "sum": "海南旅游志愿交流活动在文昌举办",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "海南旅游志愿交流活动在文昌举办",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "海南旅游志愿交流活动在文昌举办"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195856.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-21",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195856.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "n284098df63",
+   "cat": "shouzuo",
+   "src": "中新网文化",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 74,
+   "pick": false,
+   "title": "西藏拉萨：公益沃土育新人 唐卡薪火传高原",
+   "sum": "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。西藏非遗领域专家、艺术从业者齐聚现场，共同见证新一代唐卡传承人的学成时刻",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。",
+    "西藏非遗领域专家、艺术从业者齐聚现场，共同见证新一代唐卡传承人的学成时刻。"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752487.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-21",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752487.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "n5168e9316b",
+   "cat": "wenhua",
+   "src": "品橙旅游",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 87,
+   "pick": true,
+   "title": "广东择优培育315个文旅消费新业态热门场景",
+   "sum": "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。活动围绕“粤式新潮流”品牌培育工作，交流推广全省文旅消费新业态发展经验",
+   "why": "【优先看】在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。",
+    "活动围绕“粤式新潮流”品牌培育工作，交流推广全省文旅消费新业态发展经验。"
+   ],
+   "url": "https://www.pinchain.com/article/354319",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2026-12-21",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354319"
+    },
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "via": "google_news",
+     "url": "https://www.chinanews.com.cn",
+     "title": "广东择优培育315个文旅消费新业态热门场景 - 中国新闻网"
+    },
+    {
+     "source": "m.21jingji.com",
+     "platform": "m.21jingji.com",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://m.21jingji.com",
+     "title": "2026广东文旅消费新业态品牌交流会在广州举办 - 21财经"
+    },
+    {
+     "source": "news.qq.com",
+     "platform": "qq",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://news.qq.com",
+     "title": "广东择优培育315个文旅消费新业态热门场景 - 腾讯新闻"
+    },
+    {
+     "source": "xkb.com.cn",
+     "platform": "xkb.com.cn",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://www.xkb.com.cn",
+     "title": "2026广东文旅消费新业态品牌交流会举办__新快网 - 新快网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "na53a32cd6f",
+   "cat": "wenhua",
+   "src": "品橙旅游",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 66,
+   "pick": false,
+   "title": "评论：厦金共用一座机场，何乐不为？",
+   "sum": "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启，金门乡亲有期待，更多旅客也将因之受益",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。",
+    "“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启，金门乡亲有期待，更多旅客也将因之受益。"
+   ],
+   "url": "https://www.pinchain.com/article/354321",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2026-12-21",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354321"
+    },
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "via": "google_news",
+     "url": "https://www.chinanews.com.cn",
+     "title": "评论：厦金共用一座机场，何乐不为？ - 中国新闻网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "nbb5fa03d34",
+   "cat": "wenhua",
+   "src": "人民日报",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 57,
+   "pick": false,
+   "title": "企业公益助力乡村全面振兴的实践探索",
+   "sum": "企业公益助力乡村全面振兴的实践探索",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "企业公益助力乡村全面振兴的实践探索",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "企业公益助力乡村全面振兴的实践探索"
+   ],
+   "url": "https://www.chinania.org.cn/html/hangyexinwen/guoneixinwen/2026/0324/60686.html",
+   "source_id": "search_minsu",
+   "tier": "official",
+   "sdate": "2026-11-30",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "paper.people.com.cn",
+     "platform": "people",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1jS1hiamZ0am9OM180YmtNNmJxZFdUWWxyWDNPWEJYdklLelFuRDhlVDkzcm9HM2oxZ3hPeTZhTEZYcUdMQmdqZ1pXMUtwNlRaQVhsYXQ2eEhoa1hIQnQ4d3FzcVplV3JtNXFxQ2pWRFZtOFlnV3NpRVlFTFZFZEE?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "n8272486779",
+   "cat": "wenhua",
+   "src": "上海市文化和旅游局",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 52,
+   "pick": false,
+   "title": "34家！上海公布第二批“社区景点”名单",
+   "sum": "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。近年来，按照上海市委、市政府要求，以大力弘扬“红色文化”为指引，上海红色旅游各项建设与发展取得了令人瞩目的成就。 2018年，上海在全市层面制定了《上海市红色旅游发展三年行动计划（2018——2020）》，要求进一步提升红色旅游景区（点）基…",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。",
+    "近年来，按照上海市委、市政府要求，以大力弘扬“红色文化”为指引，上海红色旅游各项建设与发展取得了令人瞩目的成就。",
+    "2018年，上海在全市层面制定了《上海市红色旅游发展三年行动计划（2018——2020）》，要求进一步提升红色旅游景区（点）基础设施条件和公共服务设施水平，加强红色旅"
+   ],
+   "url": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/sh/202010/t20201029_889536.html",
+   "source_id": "search_feiyi",
+   "tier": "official",
+   "sdate": "2026-12-17",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "whlyj.sh.gov.cn",
+     "platform": "whlyj.sh.gov.cn",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQblJvUGU3WHVEQ1F1NUxTWThxUkd6aHJhMGlVWUJGNXZDd0tRb1VjUXBVOWFXeHRFVFQzQWlHRFJpdUk2TVkwbEw2c2NzbUdiaHdwcEZMczdtRG9SeFE3Q3laLWJqQ0JYQlIxZHdMOHBWNHlLS0tVZkpUdW5TMjNGOA?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
+  {
+   "id": "n515eed2fa9",
+   "cat": "wenhua",
+   "src": "央广网",
+   "time": "12:10",
+   "date": "12-21",
+   "score": 53,
+   "pick": false,
+   "title": "“大地欢歌·乡约四季”全国冬季村晚在大足举办",
+   "sum": "“大地欢歌·乡约四季”全国冬季村晚在大足举办",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "“大地欢歌·乡约四季”全国冬季村晚在大足举办",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "“大地欢歌·乡约四季”全国冬季村晚在大足举办"
+   ],
+   "url": "https://www.cqqyg.cn/",
+   "source_id": "search_cunji",
+   "tier": "official",
+   "sdate": "2026-12-16",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "cq.cnr.cn",
+     "platform": "cnr",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TG1ORVdjZU1HYnN6SXJCV2ZlemN0QlMwTVd2UjRIZ09VdXZHbWdsc3ZxWmxZYjlQa0dDTEZjMmdhVk96X1VPLWZHMkdFRWdQQ2pZWjhGa2N2REhETXN2ZXg3bjlzZw?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 12:10:53",
+   "published": true
+  },
   {
    "id": "n20da708616",
    "cat": "wenhua",
@@ -2584,6 +2962,246 @@
  ],
  "index": [
   {
+   "id": "nbbd7f19225",
+   "t": "新疆阿克苏邀游客“天山脚下过大年”",
+   "s": "新疆阿克苏邀游客“天山脚下过大年”",
+   "src": "中国旅游报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-21 12:10:53",
+   "h": "新疆阿克苏邀游客“天山脚下过大年” 新疆阿克苏邀游客“天山脚下过大年” 中国旅游报 文化赋能 ctnews.com.cn"
+  },
+  {
+   "id": "nd97f780574",
+   "t": "“深圳·陕西大集”暨旅游推介系列活动收官",
+   "s": "“深圳·陕西大集”暨旅游推介系列活动收官",
+   "src": "中国旅游报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 64,
+   "date": "2026-12-21 12:10:53",
+   "h": "“深圳·陕西大集”暨旅游推介系列活动收官 “深圳·陕西大集”暨旅游推介系列活动收官 中国旅游报 文化赋能 ctnews.com.cn"
+  },
+  {
+   "id": "n3d53059805",
+   "t": "海南旅游志愿交流活动在文昌举办",
+   "s": "海南旅游志愿交流活动在文昌举办",
+   "src": "中国旅游报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 49,
+   "date": "2026-12-21 12:10:53",
+   "h": "海南旅游志愿交流活动在文昌举办 海南旅游志愿交流活动在文昌举办 中国旅游报 文化赋能 ctnews.com.cn"
+  },
+  {
+   "id": "n284098df63",
+   "t": "西藏拉萨：公益沃土育新人 唐卡薪火传高原",
+   "s": "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。西藏非遗领域专家、艺术从业者齐聚现场，共同见证新一代唐卡传承人的学成时刻",
+   "src": "中新网文化",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 74,
+   "date": "2026-12-21 12:10:53",
+   "h": "西藏拉萨：公益沃土育新人 唐卡薪火传高原 中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。西藏非遗领域专家、艺术从业者齐聚现场，共同见证新一代唐卡传承人的学成时刻 中新网文化 非遗 chinanews.com.cn"
+  },
+  {
+   "id": "n78c0097509",
+   "t": "品橙旅游：2026年第52周在线旅游精品解读",
+   "s": "旅游产业链的新视角，旅游资讯新媒体。品橙旅游编辑团队阅读数千条海内外中英文旅游行业和相关领域资讯，从“旅游产业链的新视角”出发，挑选、梳理、编辑上百条有新鲜VC的文章，在品橙旅游和媒体矩阵中发布",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 49,
+   "date": "2026-12-21 12:10:53",
+   "h": "品橙旅游：2026年第52周在线旅游精品解读 旅游产业链的新视角，旅游资讯新媒体。品橙旅游编辑团队阅读数千条海内外中英文旅游行业和相关领域资讯，从“旅游产业链的新视角”出发，挑选、梳理、编辑上百条有新鲜vc的文章，在品橙旅游和媒体矩阵中发布 品橙旅游 文化赋能 pinchain.com"
+  },
+  {
+   "id": "n2e95c50ca7",
+   "t": "2026首届北京旅游攻略超级大赛成果公布",
+   "s": "12月18日，由北京市文化和旅游局主办的2026首届北京旅游攻略超级大赛成果公布",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "verified",
+   "sc": 54,
+   "date": "2026-12-21 12:10:53",
+   "h": "2026首届北京旅游攻略超级大赛成果公布 12月18日，由北京市文化和旅游局主办的2026首届北京旅游攻略超级大赛成果公布 品橙旅游 文化赋能 pinchain.com beijing.gov.cn feng.ifeng.com"
+  },
+  {
+   "id": "n83df97cdc7",
+   "t": "智选假日酒店大中华区开业及筹建酒店达646家",
+   "s": "12月18日，洲际酒店集团宣布，旗下智选假日酒店继续拓展大中华区市场。截至2026年第三季度，该品牌在大中华区开业及筹建酒店总数为646家",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 42,
+   "date": "2026-12-21 12:10:53",
+   "h": "智选假日酒店大中华区开业及筹建酒店达646家 12月18日，洲际酒店集团宣布，旗下智选假日酒店继续拓展大中华区市场。截至2026年第三季度，该品牌在大中华区开业及筹建酒店总数为646家 品橙旅游 文化赋能 pinchain.com"
+  },
+  {
+   "id": "n5dadb363e8",
+   "t": "元旦假期北京预订量位居国内城市前列",
+   "s": "今年元旦假期，跨城跨省迎接新年成为不少游客的选择，长线出行与演唱会、主题乐园等跨年活动叠加，带动旅游预订整体走高。北京旅游预订量位居国内城市前列",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 56,
+   "date": "2026-12-21 12:10:53",
+   "h": "元旦假期北京预订量位居国内城市前列 今年元旦假期，跨城跨省迎接新年成为不少游客的选择，长线出行与演唱会、主题乐园等跨年活动叠加，带动旅游预订整体走高。北京旅游预订量位居国内城市前列 品橙旅游 文化赋能 pinchain.com finance.sina.com.cn"
+  },
+  {
+   "id": "n5168e9316b",
+   "t": "广东择优培育315个文旅消费新业态热门场景",
+   "s": "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。活动围绕“粤式新潮流”品牌培育工作，交流推广全省文旅消费新业态发展经验",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 87,
+   "date": "2026-12-21 12:10:53",
+   "h": "广东择优培育315个文旅消费新业态热门场景 2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。活动围绕“粤式新潮流”品牌培育工作，交流推广全省文旅消费新业态发展经验 品橙旅游 文化赋能 pinchain.com chinanews.com.cn m.21jingji.com news.qq.com xkb.com.cn"
+  },
+  {
+   "id": "na53a32cd6f",
+   "t": "评论：厦金共用一座机场，何乐不为？",
+   "s": "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启，金门乡亲有期待，更多旅客也将因之受益",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 66,
+   "date": "2026-12-21 12:10:53",
+   "h": "评论：厦金共用一座机场，何乐不为？ 与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启，金门乡亲有期待，更多旅客也将因之受益 品橙旅游 文化赋能 pinchain.com chinanews.com.cn"
+  },
+  {
+   "id": "nfb6feba992",
+   "t": "雅高品睿进驻河南开封，与雅高瑞享落子同商圈",
+   "s": "开封汴西湖的傍晚是这样的：环湖步道上散步的本地人、西湖里街区端着咖啡的年轻人，还有清明上河园夜游散场后不愿连夜赶路的游客，共享着同一片水面。过去，商圈里能接住这类轻度假客群的住宿产品只有一种——五星级的开封西湖雅高瑞享酒店。 这种局面正在改变。2026年10月，greet by Accor雅高品睿正…",
+   "src": "闻旅派",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 49,
+   "date": "2026-12-21 12:10:53",
+   "h": "雅高品睿进驻河南开封，与雅高瑞享落子同商圈 开封汴西湖的傍晚是这样的：环湖步道上散步的本地人、西湖里街区端着咖啡的年轻人，还有清明上河园夜游散场后不愿连夜赶路的游客，共享着同一片水面。过去，商圈里能接住这类轻度假客群的住宿产品只有一种——五星级的开封西湖雅高瑞享酒店。 这种局面正在改变。2026年10月，greet by accor雅高品睿正… 闻旅派 民宿改造 wenlvpai.com"
+  },
+  {
+   "id": "nc970df6c8d",
+   "t": "同程旅行上线“同程好住”，优化六大特色主题住宿供给",
+   "s": "随着文旅消费持续升级，旅客住宿需求已经从基础的 “有地方住” 转向 “住得贴合需求、住得有品质”。为了进一步优化住宿供给，日前，同程旅行推出以房型体验为核心的新一代品质住宿IP“同程好住”，以轻改造、低门槛的升级思路，联动酒店商户打造一批场景化、特色化房型，更好满足用户日益多元化和个性化的住宿需求…",
+   "src": "闻旅派",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 85,
+   "date": "2026-12-21 12:10:53",
+   "h": "同程旅行上线“同程好住”，优化六大特色主题住宿供给 随着文旅消费持续升级，旅客住宿需求已经从基础的 “有地方住” 转向 “住得贴合需求、住得有品质”。为了进一步优化住宿供给，日前，同程旅行推出以房型体验为核心的新一代品质住宿ip“同程好住”，以轻改造、低门槛的升级思路，联动酒店商户打造一批场景化、特色化房型，更好满足用户日益多元化和个性化的住宿需求… 闻旅派 民宿改造 wenlvpai.com sohu.com"
+  },
+  {
+   "id": "nb8fc295541",
+   "t": "皇家加勒比发布2027“年度臻选”航次，以创新体验开启海上度假新玩法",
+   "s": "12月21日，皇家加勒比游轮（以下简称“皇家加勒比”）宣布，从“海洋光谱号”（Spectrum of the Seas）2027-2028上海母港航季中精选七个航次，推出“年度臻选”系列（Signature Edition Sailings）。作为新航季率先揭晓的亮点之一，“年度臻选”将通过更鲜明的…",
+   "src": "闻旅派",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 54,
+   "date": "2026-12-21 12:10:53",
+   "h": "皇家加勒比发布2027“年度臻选”航次，以创新体验开启海上度假新玩法 12月21日，皇家加勒比游轮（以下简称“皇家加勒比”）宣布，从“海洋光谱号”（spectrum of the seas）2027-2028上海母港航季中精选七个航次，推出“年度臻选”系列（signature edition sailings）。作为新航季率先揭晓的亮点之一，“年度臻选”将通过更鲜明的… 闻旅派 文化赋能 wenlvpai.com pinchain.com"
+  },
+  {
+   "id": "n9b213f824d",
+   "t": "《2026茶饮新品白皮书》：新品竞争的下半场，比的不是上新快而是记得住",
+   "s": "红餐产业研究院 · 2026-12-21 10:02:43 来源：红餐网 742 为探索现制茶饮最新的发展趋势，红餐产业研究院联合抖音生活服务发布了《2026茶饮新品白皮书》。 2026年，奶茶进入“大挖掘时代”，固体杨枝甘露、奶皮子冰牛奶、木薯桃胶炖奶轮番出圈；杯子一边越做越大，一边越做越小；从早…",
+   "src": "红餐网",
+   "cat": "canyin",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 49,
+   "date": "2026-12-21 12:10:53",
+   "h": "《2026茶饮新品白皮书》：新品竞争的下半场，比的不是上新快而是记得住 红餐产业研究院 · 2026-12-21 10:02:43 来源：红餐网 742 为探索现制茶饮最新的发展趋势，红餐产业研究院联合抖音生活服务发布了《2026茶饮新品白皮书》。 2026年，奶茶进入“大挖掘时代”，固体杨枝甘露、奶皮子冰牛奶、木薯桃胶炖奶轮番出圈；杯子一边越做越大，一边越做越小；从早… 红餐网 场景营造 canyin88.com m.sohu.com"
+  },
+  {
+   "id": "n38cb6dfb77",
+   "t": "抖音AI下馆子",
+   "s": "红餐编辑部 · 2026-12-21 10:27:42 来源：红餐网 697 当一家小面馆也用上了AI，餐饮老板终于可以把更多心思放回餐桌上。 过去几年，本地生活平台为餐饮商家拓宽了获客渠道，也让不少餐饮老板多了一份工作：内容运营。 在贵阳经营几家面馆的温老板，曾经花钱请人拍摄抖音短视频。他也一直想…",
+   "src": "红餐网",
+   "cat": "canyin",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 67,
+   "date": "2026-12-21 12:10:53",
+   "h": "抖音ai下馆子 红餐编辑部 · 2026-12-21 10:27:42 来源：红餐网 697 当一家小面馆也用上了ai，餐饮老板终于可以把更多心思放回餐桌上。 过去几年，本地生活平台为餐饮商家拓宽了获客渠道，也让不少餐饮老板多了一份工作：内容运营。 在贵阳经营几家面馆的温老板，曾经花钱请人拍摄抖音短视频。他也一直想… 红餐网 短视频 canyin88.com"
+  },
+  {
+   "id": "nbb5fa03d34",
+   "t": "企业公益助力乡村全面振兴的实践探索",
+   "s": "企业公益助力乡村全面振兴的实践探索",
+   "src": "人民日报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-21 12:10:53",
+   "h": "企业公益助力乡村全面振兴的实践探索 企业公益助力乡村全面振兴的实践探索 人民日报 文化赋能 paper.people.com.cn"
+  },
+  {
+   "id": "nfee9c8e9a0",
+   "t": "【祁连山下是我家】民乐：深耕特色“土特产”铺就乡村“振兴路”",
+   "s": "此次足球赛事与农畜产品展销完美结合，不仅为海北州搭建了一个展示自我、交流合作的平台，还为来自四面八方的宾客提供了一次深入了解海北的机会。活动当天，海北州34家农牧企业参展，其中有国家级龙头企业2家，省级龙头企业4家，州级龙头企业7家。产品种类共74种356个产品，文创5大类17种，非遗项目8大类。 …",
+   "src": "中国甘肃网",
+   "cat": "nongte",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 82,
+   "date": "2026-12-21 12:10:53",
+   "h": "【祁连山下是我家】民乐：深耕特色“土特产”铺就乡村“振兴路” 此次足球赛事与农畜产品展销完美结合，不仅为海北州搭建了一个展示自我、交流合作的平台，还为来自四面八方的宾客提供了一次深入了解海北的机会。活动当天，海北州34家农牧企业参展，其中有国家级龙头企业2家，省级龙头企业4家，州级龙头企业7家。产品种类共74种356个产品，文创5大类17种，非遗项目8大类。 … 中国甘肃网 非遗 gansu.gscn.com.cn"
+  },
+  {
+   "id": "n8272486779",
+   "t": "34家！上海公布第二批“社区景点”名单",
+   "s": "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。近年来，按照上海市委、市政府要求，以大力弘扬“红色文化”为指引，上海红色旅游各项建设与发展取得了令人瞩目的成就。 2018年，上海在全市层面制定了《上海市红色旅游发展三年行动计划（2018——2020）》，要求进一步提升红色旅游景区（点）基…",
+   "src": "上海市文化和旅游局",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 52,
+   "date": "2026-12-21 12:10:53",
+   "h": "34家！上海公布第二批“社区景点”名单 上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。近年来，按照上海市委、市政府要求，以大力弘扬“红色文化”为指引，上海红色旅游各项建设与发展取得了令人瞩目的成就。 2018年，上海在全市层面制定了《上海市红色旅游发展三年行动计划（2018——2020）》，要求进一步提升红色旅游景区（点）基… 上海市文化和旅游局 文化赋能 whlyj.sh.gov.cn"
+  },
+  {
+   "id": "n515eed2fa9",
+   "t": "“大地欢歌·乡约四季”全国冬季村晚在大足举办",
+   "s": "“大地欢歌·乡约四季”全国冬季村晚在大足举办",
+   "src": "央广网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 53,
+   "date": "2026-12-21 12:10:53",
+   "h": "“大地欢歌·乡约四季”全国冬季村晚在大足举办 “大地欢歌·乡约四季”全国冬季村晚在大足举办 央广网 文化赋能 cq.cnr.cn"
+  },
+  {
+   "id": "nf28efa20a6",
+   "t": "这一口非遗是冬至的仪式感",
+   "s": "这一口非遗是冬至的仪式感",
+   "src": "抖音热榜",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-21 12:10:53",
+   "h": "这一口非遗是冬至的仪式感 这一口非遗是冬至的仪式感 抖音热榜 非遗 douyin.com"
+  },
+  {
    "id": "n1478fd1572",
    "t": "凝聚文旅力量 助力乡村全面振兴",
    "s": "凝聚文旅力量 助力乡村全面振兴 ——习近平总书记对做好“三农”工作作出的重要指示指明方向、催人奋进",
@@ -4649,7 +5267,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-21 02:30:17",
+  "at": "2026-12-21 12:10:53",
   "date": "2026-12-21",
   "sources": [
    {
@@ -4665,8 +5283,8 @@
     "name": "农业农村部",
     "tier": "official",
     "type": "html",
-    "status": "ok",
-    "count": 12
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "gov_yaowen",
@@ -4674,7 +5292,7 @@
     "tier": "official",
     "type": "html",
     "status": "ok",
-    "count": 8
+    "count": 7
    },
    {
     "id": "ctnews",
@@ -4746,7 +5364,7 @@
     "tier": "industry",
     "type": "html",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_cunka",
@@ -4754,7 +5372,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_minsu",
@@ -4778,7 +5396,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_feiyi",
@@ -4810,7 +5428,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_xiangcun",
@@ -4906,7 +5524,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_xhs_cun",
@@ -4954,7 +5572,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_meituan_site",
@@ -5045,26 +5663,26 @@
     "count": 40
    }
   ],
-  "rawAll": 408,
-  "rawNew": 164,
-  "analyzed": 10,
-  "duplicates": 154,
-  "published": 4,
-  "held": 6,
-  "added": 10,
-  "verifyCalls": 5,
+  "rawAll": 397,
+  "rawNew": 191,
+  "analyzed": 20,
+  "duplicates": 171,
+  "published": 9,
+  "held": 11,
+  "added": 20,
+  "verifyCalls": 13,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 5,
-   "verified": 1,
-   "single_source": 4
+   "official": 7,
+   "single_source": 10,
+   "verified": 3
   },
   "byTier": {
-   "official": 5,
-   "industry": 1,
-   "search": 3,
+   "official": 7,
+   "industry": 11,
+   "search": 1,
    "social": 1
   },
-  "seconds": 601.2
+  "seconds": 555.8
  }
 }
