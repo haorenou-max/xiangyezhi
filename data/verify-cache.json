@@ -1220,5 +1220,38 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-21 12:10:53"
+},
+"d2ac928aa609af59": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "user.guancha.cn",
+"platform": "user.guancha.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://user.guancha.cn",
+"title": "都2026年了，康养旅居怎么还在爆雷？ - 风闻"
+}
+],
+"at": "2026-12-21 20:29:54"
+},
+"7b4fce202d28ec7e": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "thepaper.cn",
+"platform": "thepaper",
+"strong": true,
+"via": "google_news",
+"url": "https://www.thepaper.cn",
+"title": "生意遇冷不坐等！四川这家民宿老板从卖房间到卖一程山水，靠近5000微信好友把复购率做到80% - ThePaper.cn"
+}
+],
+"at": "2026-12-21 20:29:57"
+},
+"89fdcb7c5b4677ac": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 20:30:02"
 }
 }

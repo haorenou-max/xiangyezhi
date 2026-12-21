@@ -1,9 +1,121 @@
 {
- "updatedAt": "2026-12-21 12:10:53",
+ "updatedAt": "2026-12-21 20:30:02",
  "date": "2026-12-21",
- "count": 75,
- "archiveCount": 192,
+ "count": 78,
+ "archiveCount": 198,
  "items": [
+  {
+   "id": "ndb01b76e5d",
+   "cat": "shouzuo",
+   "src": "西部网",
+   "time": "20:30",
+   "date": "12-21",
+   "score": 81,
+   "pick": true,
+   "title": "非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴",
+   "sum": "非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴",
+   "tags": [
+    "非遗",
+    "文化赋能"
+   ],
+   "body": [
+    "非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zT2NQbnB2bEEwWUxTOWIzNVE5M3pkSDgxZUwtdE5vczN0UDM5MmRNVmxXejdVcmtvZWptNklEZmZmZUEzSDlVanBWNkVqeE0tRjBFMTJ1ajJjWEt0UVZwU1pCS0U?oc=5",
+   "source_id": "search_feiyi",
+   "tier": "official",
+   "sdate": "2026-12-10",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "news.cnwest.com",
+     "platform": "news.cnwest.com",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zT2NQbnB2bEEwWUxTOWIzNVE5M3pkSDgxZUwtdE5vczN0UDM5MmRNVmxXejdVcmtvZWptNklEZmZmZUEzSDlVanBWNkVqeE0tRjBFMTJ1ajJjWEt0UVZwU1pCS0U?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 20:30:02",
+   "published": true
+  },
+  {
+   "id": "n2f4adeab25",
+   "cat": "wenhua",
+   "src": "新华网",
+   "time": "20:30",
+   "date": "12-21",
+   "score": 68,
+   "pick": false,
+   "title": "广东河源打造乡村文化盛会“四季村晚”",
+   "sum": "广东河源打造乡村文化盛会“四季村晚”",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "广东河源打造乡村文化盛会“四季村晚”",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "广东河源打造乡村文化盛会“四季村晚”"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0Y1dFNQRktPZlBGSkR1Q0NJODg1Q0JDOFJRZ19IUnUtY19UcUFOM0kxcExRZzhGWllTSmptY1J1cHpaQzc5aUVSckxOc0xGcHJFeWtuVE53OU9NZDBvYWd4SUtuaWpmcEF2TE1JaDVpX1FycVZic3dMWnZ1VXNPZk53?oc=5",
+   "source_id": "search_cunji",
+   "tier": "official",
+   "sdate": "2026-12-21",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "gd.xinhuanet.com",
+     "platform": "xinhua",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPR0Y1dFNQRktPZlBGSkR1Q0NJODg1Q0JDOFJRZ19IUnUtY19UcUFOM0kxcExRZzhGWllTSmptY1J1cHpaQzc5aUVSckxOc0xGcHJFeWtuVE53OU9NZDBvYWd4SUtuaWpmcEF2TE1JaDVpX1FycVZic3dMWnZ1VXNPZk53?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 20:30:02",
+   "published": true
+  },
+  {
+   "id": "n2491d03081",
+   "cat": "shouzuo",
+   "src": "光明网",
+   "time": "20:30",
+   "date": "12-21",
+   "score": 80,
+   "pick": true,
+   "title": "赴一座城 学一门艺：走，来一场非遗手作体验游",
+   "sum": "赴一座城 学一门艺：走，来一场非遗手作体验游",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "赴一座城 学一门艺：走，来一场非遗手作体验游",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "赴一座城 学一门艺：走，来一场非遗手作体验游"
+   ],
+   "url": "https://www.bhwh.gov.cn/home/content/detail/id/35092.html",
+   "source_id": "search_shouyi",
+   "tier": "official",
+   "sdate": "2026-12-21",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "news.gmw.cn",
+     "platform": "gmw",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UUGlLUVUwVDRDVHVQUFFLN05QS2llTjhndHB4V28tQVkwUFVMZ2xsaFJSdlJ4UnZBZW01ODRiMDllY0lFb1YxMGd3QU5TR21sN0N4NGtzblRzMmpSWk1KZg?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-21 20:30:02",
+   "published": true
+  },
   {
    "id": "nbbd7f19225",
    "cat": "wenhua",
@@ -2962,6 +3074,78 @@
  ],
  "index": [
   {
+   "id": "nd2ac928aa6",
+   "t": "都2026年了，康养旅居怎么还在爆雷？",
+   "s": "近日，广州美登旅居服务有限公司（下称“美登旅居”）停摆的消息引发关注。老板跳楼，老人被赶，多地停业。一些老人原本安排好的旅居生活突然中断，卡内余额既无法继续消费，也难以退回。 冬天去温暖的地方住上一阵，天气热了再换个城市，有人做饭、有人接待，还能结识几个一起出游的朋友。 这样的退休生活，听起来很理想…",
+   "src": "闻旅派",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 46,
+   "date": "2026-12-21 20:30:02",
+   "h": "都2026年了，康养旅居怎么还在爆雷？ 近日，广州美登旅居服务有限公司（下称“美登旅居”）停摆的消息引发关注。老板跳楼，老人被赶，多地停业。一些老人原本安排好的旅居生活突然中断，卡内余额既无法继续消费，也难以退回。 冬天去温暖的地方住上一阵，天气热了再换个城市，有人做饭、有人接待，还能结识几个一起出游的朋友。 这样的退休生活，听起来很理想… 闻旅派 民宿改造 wenlvpai.com user.guancha.cn"
+  },
+  {
+   "id": "ndb01b76e5d",
+   "t": "非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴",
+   "s": "非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴",
+   "src": "西部网",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 81,
+   "date": "2026-12-21 20:30:02",
+   "h": "非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴 非遗进景区 民俗引客来 安康岚皋县文化赋能乡村全面振兴 西部网 非遗 文化赋能 news.cnwest.com"
+  },
+  {
+   "id": "n2f4adeab25",
+   "t": "广东河源打造乡村文化盛会“四季村晚”",
+   "s": "广东河源打造乡村文化盛会“四季村晚”",
+   "src": "新华网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 68,
+   "date": "2026-12-21 20:30:02",
+   "h": "广东河源打造乡村文化盛会“四季村晚” 广东河源打造乡村文化盛会“四季村晚” 新华网 文化赋能 gd.xinhuanet.com"
+  },
+  {
+   "id": "n2491d03081",
+   "t": "赴一座城 学一门艺：走，来一场非遗手作体验游",
+   "s": "赴一座城 学一门艺：走，来一场非遗手作体验游",
+   "src": "光明网",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 80,
+   "date": "2026-12-21 20:30:02",
+   "h": "赴一座城 学一门艺：走，来一场非遗手作体验游 赴一座城 学一门艺：走，来一场非遗手作体验游 光明网 非遗 news.gmw.cn"
+  },
+  {
+   "id": "n7b4fce202d",
+   "t": "生意遇冷不坐等！四川这家民宿老板从卖房间到卖一程山水，靠近5000微信好友把复购率做到80%",
+   "s": "生意遇冷不坐等！四川这家民宿老板从卖房间到卖一程山水，靠近5000微信好友把复购率做到80%",
+   "src": "ThePaper.cn",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 57,
+   "date": "2026-12-21 20:30:02",
+   "h": "生意遇冷不坐等！四川这家民宿老板从卖房间到卖一程山水，靠近5000微信好友把复购率做到80% 生意遇冷不坐等！四川这家民宿老板从卖房间到卖一程山水，靠近5000微信好友把复购率做到80% thepaper.cn 民宿改造 thepaper.cn thepaper.cn"
+  },
+  {
+   "id": "n89fdcb7c5b",
+   "t": "飞行营地#真实生活分享计划#露营 #飞行 #飞行营地建设",
+   "s": "飞行营地#真实生活分享计划#露营 #飞行 #飞行营地建设",
+   "src": "抖音",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-21 20:30:02",
+   "h": "飞行营地#真实生活分享计划#露营 #飞行 #飞行营地建设 飞行营地#真实生活分享计划#露营 #飞行 #飞行营地建设 抖音 文化赋能 m.douyin.com"
+  },
+  {
    "id": "nbbd7f19225",
    "t": "新疆阿克苏邀游客“天山脚下过大年”",
    "s": "新疆阿克苏邀游客“天山脚下过大年”",
@@ -5267,7 +5451,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-21 12:10:53",
+  "at": "2026-12-21 20:30:02",
   "date": "2026-12-21",
   "sources": [
    {
@@ -5283,8 +5467,8 @@
     "name": "农业农村部",
     "tier": "official",
     "type": "html",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 12
    },
    {
     "id": "gov_yaowen",
@@ -5436,7 +5620,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_cunji",
@@ -5524,7 +5708,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_xhs_cun",
@@ -5659,30 +5843,29 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "ok",
-    "count": 40
+    "status": "http_error",
+    "count": 0
    }
   ],
-  "rawAll": 397,
-  "rawNew": 191,
-  "analyzed": 20,
-  "duplicates": 171,
-  "published": 9,
-  "held": 11,
-  "added": 20,
-  "verifyCalls": 13,
+  "rawAll": 369,
+  "rawNew": 103,
+  "analyzed": 6,
+  "duplicates": 97,
+  "published": 3,
+  "held": 3,
+  "added": 6,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 7,
-   "single_source": 10,
-   "verified": 3
+   "single_source": 3,
+   "official": 3
   },
   "byTier": {
-   "official": 7,
-   "industry": 11,
+   "industry": 1,
+   "official": 3,
    "search": 1,
    "social": 1
   },
-  "seconds": 555.8
+  "seconds": 570.7
  }
 }
