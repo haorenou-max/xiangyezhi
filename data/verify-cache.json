@@ -978,5 +978,96 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-20 16:23:34"
+},
+"64123fd5aee5f26f": {
+"verify": "verified",
+"evidence": [
+{
+"source": "shyp.gov.cn",
+"platform": "shyp.gov.cn",
+"strong": true,
+"via": "google_news",
+"url": "https://www.shyp.gov.cn",
+"title": "第四批上海市级旅游休闲街区名单公布，杨浦大学路街区榜上有名 - 杨浦区人民政府"
+},
+{
+"source": "wuhan.gov.cn",
+"platform": "wuhan.gov.cn",
+"strong": true,
+"via": "google_news",
+"url": "https://www.wuhan.gov.cn",
+"title": "武汉新增4家国家4A级旅游景区 - 武汉市人民政府"
+},
+{
+"source": "sh.people.com.cn",
+"platform": "people",
+"strong": true,
+"via": "google_news",
+"url": "http://sh.people.com.cn",
+"title": "新一批公布！6家上海市级旅游休闲街区邀您打卡 - 人民网-上海频道"
+},
+{
+"source": "shobserver.cn",
+"platform": "shobserver.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.shobserver.cn",
+"title": "青浦蟠龙天地入选国家级旅游休闲街区 - 上观新闻"
+},
+{
+"source": "news.qingdaonews.com",
+"platform": "news.qingdaonews.com",
+"strong": false,
+"via": "google_news",
+"url": "https://news.qingdaonews.com",
+"title": "【青视点】青岛首个国家级旅游休闲街区 为什么是这里？ - 青岛新闻网"
+},
+{
+"source": "wap.yzwb.net",
+"platform": "wap.yzwb.net",
+"strong": false,
+"via": "google_news",
+"url": "https://wap.yzwb.net",
+"title": "苏州甪直古镇上榜省级旅游休闲街区 - 紫牛新闻"
+},
+{
+"source": "news.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://news.ifeng.com",
+"title": "上海青浦蟠龙天地获评国家级旅游休闲街区 - 凤凰网"
+}
+],
+"at": "2026-12-21 02:30:02"
+},
+"63fbe81152c33baa": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "m.jstv.com",
+"platform": "m.jstv.com",
+"strong": false,
+"via": "google_news",
+"url": "https://m.jstv.com",
+"title": "乡野主理人|古村长出咖啡业态 乡土与流量双向共生 - Jstv.com"
+}
+],
+"at": "2026-12-21 02:30:06"
+},
+"1940f16acf75edfe": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 02:30:10"
+},
+"c423ee9e5adea0bd": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 02:30:13"
+},
+"b9b62abb9e186422": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-21 02:30:17"
 }
 }
