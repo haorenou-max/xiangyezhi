@@ -1253,5 +1253,52 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-21 20:30:02"
+},
+"d47b63ec8fa3e565": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-22 04:06:35"
+},
+"021a43a12cf43114": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-22 04:06:38"
+},
+"9ecba980ad9da2d4": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-22 04:06:43"
+},
+"8c74545e23b0a09d": {
+"verify": "verified",
+"evidence": [
+{
+"source": "m.sohu.com",
+"platform": "sohu",
+"strong": false,
+"via": "google_news",
+"url": "https://m.sohu.com",
+"title": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景 - Sohu"
+},
+{
+"source": "m.bilibili.com",
+"platform": "m.bilibili.com",
+"strong": false,
+"via": "toutiao",
+"url": "https://m.bilibili.com/video/BV1WP411t71u",
+"title": "上海人 为什么 这么 喜欢 喝咖啡 _ 哔哩 哔哩 _ bilibili"
+}
+],
+"at": "2026-12-22 04:06:46"
+},
+"65c5f7a5734b2ac0": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-22 04:06:49"
+},
+"c531cd682de9ef07": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-22 04:06:53"
 }
 }
