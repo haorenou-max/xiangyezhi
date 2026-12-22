@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-22 11:56:23",
+ "updatedAt": "2026-12-22 18:13:07",
  "date": "2026-12-22",
  "count": 32,
- "archiveCount": 212,
+ "archiveCount": 215,
  "items": [
   {
    "id": "n8c74545e23",
@@ -1326,6 +1326,42 @@
    "sc": 44,
    "date": "2026-12-22 18:23:20",
    "h": "高州古丁镇开展助农电商直播培训 把山里货卖向全国 高州古丁镇开展助农电商直播培训 把山里货卖向全国 茂名网 伴手礼 mm111.net"
+  },
+  {
+   "id": "n11585d3bff",
+   "t": "冬季来河池，开启属于你的康养与非遗之旅吧",
+   "s": "冬季来河池，开启属于你的康养与非遗之旅吧",
+   "src": "凤凰网",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 55,
+   "date": "2026-12-22 18:13:07",
+   "h": "冬季来河池，开启属于你的康养与非遗之旅吧 冬季来河池，开启属于你的康养与非遗之旅吧 凤凰网 非遗 feng.ifeng.com"
+  },
+  {
+   "id": "ne420977d4d",
+   "t": "周末带孩子去农家乐采摘，住哪里民宿合适？挑带“采摘体验”标签的，",
+   "s": "周末带孩子去农家乐采摘，住哪里民宿合适？挑带“采摘体验”标签的，",
+   "src": "美团",
+   "cat": "nongte",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 76,
+   "date": "2026-12-22 18:13:07",
+   "h": "周末带孩子去农家乐采摘，住哪里民宿合适？挑带“采摘体验”标签的， 周末带孩子去农家乐采摘，住哪里民宿合适？挑带“采摘体验”标签的， 美团 伴手礼 source.meituan.com 历史库"
+  },
+  {
+   "id": "n1f279cd0bd",
+   "t": "吾方·WUFANG雪山观景民宿 #吾方·WUFANG雪山观景民宿",
+   "s": "吾方·WUFANG雪山观景民宿 #吾方·WUFANG雪山观景民宿",
+   "src": "抖音",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 42,
+   "date": "2026-12-22 18:13:07",
+   "h": "吾方·wufang雪山观景民宿 #吾方·wufang雪山观景民宿 吾方·wufang雪山观景民宿 #吾方·wufang雪山观景民宿 抖音 民宿改造 douyin.com"
   },
   {
    "id": "n909be7f73a",
@@ -3837,7 +3873,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-22 11:56:23",
+  "at": "2026-12-22 18:13:07",
   "date": "2026-12-22",
   "sources": [
    {
@@ -3942,7 +3978,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_minsu",
@@ -4142,7 +4178,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_meituan_site",
@@ -4229,21 +4265,26 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 40
    }
   ],
-  "rawAll": 364,
-  "rawNew": 70,
-  "analyzed": 0,
-  "duplicates": 70,
+  "rawAll": 404,
+  "rawNew": 135,
+  "analyzed": 3,
+  "duplicates": 132,
   "published": 0,
-  "held": 0,
-  "added": 0,
-  "verifyCalls": 0,
+  "held": 3,
+  "added": 3,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
-  "byVerify": {},
-  "byTier": {},
-  "seconds": 379.4
+  "byVerify": {
+   "single_source": 3
+  },
+  "byTier": {
+   "search": 1,
+   "social": 2
+  },
+  "seconds": 596.4
  }
 }
