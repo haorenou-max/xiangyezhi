@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22 18:23:20",
+ "updatedAt": "2026-12-22 11:56:23",
  "date": "2026-12-22",
  "count": 32,
  "archiveCount": 212,
@@ -3837,7 +3837,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-22 18:23:20",
+  "at": "2026-12-22 11:56:23",
   "date": "2026-12-22",
   "sources": [
    {
@@ -3942,7 +3942,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_minsu",
@@ -4142,7 +4142,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_meituan_site",
@@ -4198,7 +4198,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "baidu_hot",
@@ -4229,26 +4229,21 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "ok",
-    "count": 40
+    "status": "http_error",
+    "count": 0
    }
   ],
-  "rawAll": 405,
-  "rawNew": 154,
-  "analyzed": 3,
-  "duplicates": 151,
+  "rawAll": 364,
+  "rawNew": 70,
+  "analyzed": 0,
+  "duplicates": 70,
   "published": 0,
-  "held": 3,
-  "added": 3,
-  "verifyCalls": 3,
+  "held": 0,
+  "added": 0,
+  "verifyCalls": 0,
   "verifyCacheHits": 0,
-  "byVerify": {
-   "single_source": 3
-  },
-  "byTier": {
-   "industry": 1,
-   "search": 2
-  },
-  "seconds": 222.4
+  "byVerify": {},
+  "byTier": {},
+  "seconds": 379.4
  }
 }
