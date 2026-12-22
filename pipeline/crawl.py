@@ -72,6 +72,22 @@ def http_get(url, timeout=15, retries=2, backoff=2.0):
     return None
 
 
+# 前端模板占位符：Vue/Handlebars 等未渲染的 {{x}}、${x}、<%= x %>（抓到说明页面是 JS 渲染的空壳）
+_TPL_RE = re.compile(r"\{\{[^{}]{1,40}\}\}|\$\{[^{}]{1,40}\}|<%=[^%]{1,40}%>")
+# 页面 chrome（版权/分享栏/编辑信息/纠错按钮），不属于正文
+_CHROME_RE = re.compile(
+    r"(【原创】)?未经正式授权严禁转载.*$|侵权必究|收藏\s*微信\s*微博\s*QQ空间|分享到[:：].*$"
+    r"|责任编辑[:：][^\s]*|编辑邮箱[:：][^\s]*|【纠错】|点击进入专题|扫码关注|长按识别")
+
+
+def _looks_like_template(txt):
+    """正文是否其实是未渲染的模板：出现 ≥2 个占位符，或 1 个占位符且整体很短。"""
+    if not txt:
+        return False
+    n = len(_TPL_RE.findall(txt))
+    return n >= 2 or (n >= 1 and len(txt) < 90)
+
+
 def clean_text(s):
     if not s:
         return ""
@@ -226,8 +242,12 @@ def fetch_article_snippet(url, maxlen=170):
         body = " ".join(ps[:6]) if ps else ""
     txt = clean_text(body)
     txt = re.sub(r"(分享到|扫一扫|【返回顶部】|【打印本页】|【关闭窗口】).*$", "", txt).strip()
-    txt = re.sub(r"\s+", " ", txt)
+    txt = _CHROME_RE.sub(" ", txt)
+    txt = re.sub(r"\s+", " ", txt).strip()
     if len(txt) < 24:
+        return ""
+    # 抓到模板占位符（如上观新闻的 {{customattr}} {{detail}}）→ 视为没抓到正文
+    if _looks_like_template(txt):
         return ""
     return txt[:maxlen]
 
@@ -299,9 +319,42 @@ def fetch_baidu_hot(src):
     return out, "ok"
 
 
+def _same_site(media_host, landing_host):
+    """媒体域名与落地页域名是否属于同一站点（含二级域，如 people.com.cn / paper.people.com.cn）。"""
+    a = re.sub(r"^www\.", "", (media_host or "").lower())
+    b = re.sub(r"^www\.", "", (landing_host or "").lower())
+    if not a or not b:
+        return False
+    if a == b or a.endswith("." + b) or b.endswith("." + a):
+        return True
+    # 取可注册主域（com.cn / gov.cn / org.cn 等两段式后缀）
+    def root(h):
+        parts = h.split(".")
+        return ".".join(parts[-3:]) if len(parts) >= 3 and parts[-2] in ("com", "gov", "org", "edu", "net") else ".".join(parts[-2:])
+    return root(a) == root(b)
+
+
+def _stale_url_year(url, keep_years=2):
+    """URL 里带日期路径且年份过旧（超过 keep_years 年）→ 视为旧文，空壳/无日期返回 False。"""
+    m = re.search(r"/((?:19|20)\d{2})[/-](\d{1,2})(?:[/-](\d{1,2}))?(?:[/_.-]|$)", url or "")
+    if not m:
+        return False
+    y = int(m.group(1))
+    try:
+        mm = int(m.group(2))
+    except Exception:  # noqa: BLE001
+        mm = 1
+    if mm < 1 or mm > 12:
+        return False
+    return y < datetime.now().year - keep_years + 1 and y <= datetime.now().year - 2
+
+
 def _clean_gnews_title(raw, media):
     """清洗 Google News 标题：去尾部「- 媒体名」、去「_上观新闻」类站点后缀、去栏目尾巴。"""
     t = clean_text(raw).replace("&amp;", "&")
+    # 0) 未渲染模板的标题（含 {{...}} / ${...}）直接丢弃，交给上层过滤
+    if _TPL_RE.search(t):
+        return ""
     # 1) 尾部 " - 媒体名"
     if media and t.endswith(media):
         t = t[: -len(media)].rstrip(" -—").strip()
@@ -378,14 +431,17 @@ def fetch_gnews_source(src):
         for it in out[:int(src.get("snippet_limit", 4))]:
             try:
                 from_tt = _toutiao_first_landing(it["title"])
-                if from_tt:
-                    it["landing_url"] = from_tt
-                    # Google News 的 link 是跳转页，落地页更接近可点开的原文
-                    s = fetch_article_snippet(from_tt)
-                    if s:
-                        it["snippet"] = s
+                # 只接受「与 Google News 标注的媒体同站」的落地页：
+                # 头条搜索常把旧文/他站转载排前面（如 2024 年桐乡政府页冒充人民日报），
+                # 直接拿它当落地页会导致来源名与链接对不上、摘要也不是本文的。
+                if from_tt and _same_site(it.get("media_host"), urllib.parse.urlparse(from_tt).hostname or ""):
+                    if not _stale_url_year(from_tt):
+                        it["landing_url"] = from_tt
+                        s = fetch_article_snippet(from_tt)
+                        if s:
+                            it["snippet"] = s
                 else:
-                    # 没有头条落地页时，直接试着抓 Google News 链接（多数是跳转，失败即忽略）
+                    # 没有同站落地页时，直接试着抓 Google News 链接（多数是跳转，失败即忽略）
                     s = fetch_article_snippet(it["url"])
                     if s:
                         it["snippet"] = s

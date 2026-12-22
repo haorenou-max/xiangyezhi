@@ -74,7 +74,22 @@ python3 pipeline/run.py --show     # 终端列出可发布 / 未发布条目
 判定：`≥2 独立平台且含强来源` 或 `≥3 独立平台` → `verified`；仅 1 个 → `single_source`；没查到 → `unconfirmed`。
 结果按 `sig` 缓存在 `data/verify-cache.json`，重跑不重复请求。
 
+**相关性门槛**（`analyze.relevance_ok`，对所有信源生效）：标题必须命中「乡村小店主理人」主体词
+（乡村/村晚/民宿/小院/露营/非遗/手作/农特/采摘/主理人…，见 `CORE_SUBJECT`）；标题没有主体词时，
+摘要里必须同时有 ≥2 个强业态词且 ≥4 个经营信号。官方号里的 6G、舞团、文学奖、颐和园修缮、
+欢乐谷之类「文旅边缘」稿不再因为「有一个泛词」被收录。
+
+**摘要清洗**（`crawl._looks_like_template` / `analyze._clean_snippet`）：抓到未渲染模板占位符
+（`{{customattr}}`、`${x}`、`<%= x %>`，如上观新闻的前端空壳）视为未抓到正文；版权/分享栏/
+「【纠错】」等页面 chrome 一律剥掉，清洗后不足 24 字则摘要回退标题。
+
+**落地页校验**：Google News 的落地页必须与 `<source>` 标注的媒体同站（`crawl._same_site`），
+否则不用它、退回搜索跳转链接；URL 日期路径年份超过 2 年（如 2024 年政府页）判 `stale_source`
+不入库。
+
 **发布门槛**：官方 `verify ∈ {official, verified}` 且分 ≥45；非官方 `verify == verified` 且分 ≥55。
+此外每轮开跑时 `run.sanitize_archive` 会用同一套规则复核历史归档：模板摘要清洗、
+已发布里不再符合相关性/旧文规则的条目自动撤下（`published=false`，`unpub` 记原因，仍留档可搜）。
 不达标 → 仅归档（`published:false`），仍可被站内搜索查到。
 
 ## 归档与检索

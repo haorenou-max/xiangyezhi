@@ -74,6 +74,63 @@ def save_state(st):
     save_json(STATE, st)
 
 
+# ---------------- 归档复核（清理历史脏数据） ----------------
+def sanitize_archive(arch, cfg):
+    """按当前分析规则复核已归档条目，修掉旧版本漏进来的东西：
+      1) 摘要 / 正文是未渲染模板（{{customattr}} 之类）→ 清掉模板与页面 chrome；
+         清完不足 24 字的，摘要回退标题、正文清空；
+      2) 已发布条目的主题与「乡村小店主理人」无关（旧门槛只要求 1 个泛词命中）
+         → 撤下（published=False），仅留档可被搜索；
+      3) 已发布条目的链接是过旧年份的旧文（如 2024 年政府页冒充 2024 报纸文）→ 撤下。
+    只改 published / sum / body / quote / score，不动 id 与 sig，前端的收藏、检索索引不受影响。
+    返回 {unpublished: [...], fixed: [...]}。
+    """
+    fixed, unpub = [], []
+    for r in arch.get("items", []):
+        # 1) 摘要清理
+        sum_ = r.get("sum") or ""
+        body_ = r.get("body") or []
+        quote_ = r.get("quote") or ""
+        joined = " ".join([sum_, quote_] + [b for b in body_ if isinstance(b, str)])
+        if "{{" in joined or "${" in joined or "<%=" in joined:
+            new_body = []
+            for b in body_:
+                cb = A._clean_snippet(b)
+                if cb:
+                    new_body.append(cb)
+            new_sum = A.make_summary(r.get("title", ""), " ".join(new_body) if new_body else sum_)
+            if "{{" in new_sum:
+                new_sum = r.get("title", "")
+            r["sum"] = new_sum
+            r["body"] = new_body if new_body else [new_sum]
+            r["quote"] = new_body[0] if new_body else new_sum
+            if r.get("published"):
+                try:
+                    r["score"] = A.operator_score(r.get("title", ""), " ".join(new_body),
+                                                  cfg.get("keywords") or [], r.get("tier"), r.get("verify"))
+                except Exception:  # noqa: BLE001
+                    pass
+            fixed.append(r.get("title", ""))
+            sum_ = r["sum"]
+        if not r.get("published"):
+            continue
+        # 2) 相关性复核（标题无主体词时看摘要）
+        snip = "" if sum_ == r.get("title") else sum_
+        ok_rel, _ = A.relevance_ok(r.get("title", ""), snip)
+        if not ok_rel:
+            r["published"] = False
+            r["unpub"] = "irrelevant"
+            unpub.append(r.get("title", ""))
+            continue
+        # 3) 旧文链接复核
+        if A._stale_url(r.get("url", "")):
+            r["published"] = False
+            r["unpub"] = "stale_source"
+            unpub.append(r.get("title", ""))
+            continue
+    return {"unpublished": unpub, "fixed": fixed}
+
+
 # ---------------- 主流程 ----------------
 def run(dry=False, do_verify=True, verbose=True, full=False):
     cfg = C.load_config()
@@ -81,6 +138,11 @@ def run(dry=False, do_verify=True, verbose=True, full=False):
     os.makedirs(DATA_DIR, exist_ok=True)
     arch = load_archive()
     state = load_state()
+    # 清理历史脏数据（模板摘要 / 与主理人无关的旧发布 / 旧文链接）——幂等，每轮都顺手做
+    san = sanitize_archive(arch, cfg)
+    if verbose and (san["unpublished"] or san["fixed"]):
+        print("⓪ 复核归档：撤下 %d 条已发布脏条目，修复 %d 条模板摘要" % (
+            len(san["unpublished"]), len(san["fixed"])))
 
     hist_urls = {x["url"] for x in arch["items"] if x.get("url")}
     hist_titles = [x["title"] for x in arch["items"]]

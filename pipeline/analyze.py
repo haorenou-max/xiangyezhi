@@ -11,6 +11,7 @@
 import hashlib
 import json
 import re
+import urllib.parse
 from difflib import SequenceMatcher
 
 CATS = [
@@ -37,6 +38,114 @@ OPERATOR_SIGNALS = [
     ("农家", 0.4), ("民宿主", 0.6), ("民宿经济", 0.6), ("农文旅", 0.6), ("研学旅行", 0.5),
     ("乡村旅游", 0.6), ("旅游消费", 0.35), ("节假日", 0.25), ("假期", 0.2), ("旅游", 0.25),
 ]
+
+# ---------------------------------------------------------------------------
+# 主体相关性：站点只服务「乡村小店主理人」（民宿 / 餐饮 / 农特 / 手作 / 在地文化），
+# 官方号与文旅行业稿里大量内容是「城市景区 / 演出展览 / 会议通稿」，虽有「乡村/文旅」
+# 边缘信号但不是主理人能用的东西。判定分两层：
+#   1) 标题必须出现「乡村 / 小店经营」的主体词 → 直接通过；
+#   2) 标题没有主体词时，摘要里必须有 ≥2 个强业态词且 ≥4 个经营信号 → 才通过（防止
+#      「6G 工业场景」「探戈舞团」「文学双年榜」「颐和园修缮」凭 1 个泛词混进来）。
+# ---------------------------------------------------------------------------
+CORE_SUBJECT = (
+    "乡村", "农村", "村里", "村民", "村口", "村晚", "村咖", "村集", "村播", "村BA", "村超",
+    "村宴", "村歌", "村史", "村企", "村游", "村舍", "村宿", "村医", "村小", "驻村", "名村",
+    "古村", "村落", "村庄", "老村", "空心村", "农家", "农庄", "农场", "民宿", "客栈", "美宿",
+    "小院", "院子", "院落", "露营", "营地", "帐篷", "采摘", "果园", "菜园", "稻田", "田园",
+    "梯田", "茶山", "茶园", "土特产", "特产", "山货", "伴手礼", "工坊", "研学", "市集",
+    "赶集", "大集", "老屋", "乡野", "乡土", "乡愁", "助农", "共富", "强村", "主理人",
+    "返乡", "新农人", "庭院经济", "一村一品", "手作", "手艺人", "非遗", "农家乐", "农耕",
+    "农事", "春耕", "秋收", "丰收节", "年猪", "土灶", "柴火", "山居", "乡居", "田埂",
+    "圩日", "乡村旅游", "农文旅", "农旅", "文旅融合", "古村落", "老院子", "老宅", "民宿主",
+    "村味", "村景", "村房", "农房", "农货", "农家菜", "土菜", "陶艺", "扎染", "蓝染", "竹编",
+    "木作", "剪纸", "刺绣", "草编", "漆器", "银饰", "制茶", "酿酒", "编织", "染布", "蓝印花布",
+    "陶窑", "古窑", "腊味", "腊肉", "米酒", "蜂蜜", "茶农", "果农", "菜农",
+    "花农", "菇农", "蜂农", "采摘园", "渔村", "渔家", "豆腐", "年糕", "笋干",
+    "土鸡", "土鸭", "土猪",
+)
+
+
+def has_core_subject(title):
+    t = title or ""
+    return [w for w in CORE_SUBJECT if w in t]
+
+
+def strong_operator_hits(text):
+    t = text or ""
+    return [w for w in ("民宿", "农家乐", "餐饮", "小吃", "伴手礼", "农产品", "土特产", "非遗",
+                        "研学", "工坊", "村咖", "小院", "院子", "露营", "采摘", "农庄", "田园",
+                        "主理人", "民宿主", "民宿经济", "农文旅", "农家", "咖啡", "体验课",
+                        "营地", "市集", "赶集", "大集", "手作") if w in t]
+
+
+def relevance_ok(title, snippet):
+    """是否属于本站该收的「乡村小店经营」内容。返回 (bool, 命中的主体词/信号)。"""
+    hits = has_core_subject(title)
+    if hits:
+        return True, hits[:4]
+    text = (title or "") + " " + (snippet or "")
+    so = strong_operator_hits(text)
+    rel = sum(1 for w, _ in OPERATOR_SIGNALS if w in text)
+    if len(so) >= 2 and rel >= 4:
+        return True, so[:4]
+    return False, []
+
+
+# 未渲染的前端模板占位符（Vue/Handlebars 等）
+_TPL_RE = re.compile(r"\{\{[^{}]{1,40}\}\}|\$\{[^{}]{1,40}\}|<%=[^%]{1,40}%>")
+
+
+def _same_site_host(a, b):
+    """两个域名是否同站/同集团主域（含二级域）。"""
+    a = re.sub(r"^www\.", "", (a or "").lower())
+    b = re.sub(r"^www\.", "", (b or "").lower())
+    if not a or not b:
+        return False
+    if a == b or a.endswith("." + b) or b.endswith("." + a):
+        return True
+
+    def root(h):
+        parts = h.split(".")
+        return ".".join(parts[-3:]) if len(parts) >= 3 and parts[-2] in ("com", "gov", "org", "edu", "net") else ".".join(parts[-2:])
+    return root(a) == root(b)
+
+
+def _stale_url(url, keep_years=2):
+    """URL 日期路径里的年份过旧（超过 keep_years 年）→ 旧文。无日期返回 False。"""
+    m = re.search(r"/((?:19|20)\d{2})[/-](\d{1,2})(?:[/-]\d{1,2})?(?:[/_.-]|$)", url or "")
+    if not m:
+        return False
+    y = int(m.group(1))
+    try:
+        mm = int(m.group(2))
+    except Exception:  # noqa: BLE001
+        mm = 1
+    if mm < 1 or mm > 12:
+        return False
+    from datetime import datetime as _dt
+    return y <= _dt.now().year - keep_years
+# 页面版权/分享栏 chrome
+_CHROME_RE = re.compile(
+    r"(【原创】)?未经正式授权严禁转载.*$|侵权必究|收藏\s*微信\s*微博\s*QQ空间|分享到[:：].*$"
+    r"|责任编辑[:：][^\s]*|编辑邮箱[:：][^\s]*|【纠错】|点击进入专题|扫码关注|长按识别")
+
+
+def _clean_snippet(s):
+    """去掉模板占位符与页面 chrome；清洗后过短返回空串。"""
+    s = re.sub(r"\s+", " ", s or "").strip()
+    if not s:
+        return ""
+    if _TPL_RE.search(s):
+        # 占位符说明抓到的不是正文；把占位符相关片段整段去掉，剩余仍够长才用
+        s = re.sub(r"\S*\{\{[^{}]{1,40}\}\}\S*", " ", s)
+        s = re.sub(r"\S*\$\{[^{}]{1,40}\}\S*", " ", s)
+        s = _CHROME_RE.sub(" ", s)
+        s = re.sub(r"\s+", " ", s).strip()
+        if len(s) < 24:
+            return ""
+    s = _CHROME_RE.sub(" ", s).strip()
+    return s
+
 
 NOISE_SIGNALS = [
     ("习近平", -70), ("李强", -50), ("会见", -35), ("外交", -35), ("外交部", -35),
@@ -152,7 +261,7 @@ def operator_score(title, snippet, keywords, tier=None, verify=None):
 
 
 def make_summary(title, snippet):
-    s = re.sub(r"\s+", " ", snippet or "").strip()
+    s = _clean_snippet(snippet)
     # 摘要与标题几乎相同（或只是标题的截断）→ 视为没有摘要，用标题兜底
     if not s or len(s) < 24 or normalize_title(s)[:24] == normalize_title(title)[:24]:
         return title
@@ -350,21 +459,38 @@ def analyze(candidates, existing_titles=None, keywords=None, cross=None):
                          "merged_into": dup_of["title"]})
             continue
         seen.add(sig)
-        text = title + " " + (c.get("snippet") or "")
+        clean_snip = _clean_snippet(c.get("snippet") or "")
+        c["snippet"] = clean_snip
+        text = title + " " + clean_snip
         cat, cat_score = guess_cat(text)
         # 落地域名是政府/机构/央媒 → 按官方信源处理（政府、机构号优先）
         eff_tier = tier_by_host(c.get("media_host") or _ev_host(c), c.get("tier"))
         c["tier"] = eff_tier
         status, evidence = cross_check(c, pool)
-        score = operator_score(title, c.get("snippet", ""), keywords, c.get("tier"), status)
-        # 相关性门槛：没有任何乡村/文旅/小店经营信号，且不属于已标注的搜索发现类，直接判为无关
+        score = operator_score(title, clean_snip, keywords, c.get("tier"), status)
+        # 相关性门槛（两层）：
+        #   1) 标题要有「乡村/小店经营」主体词；没有的话摘要里要有 ≥2 个强业态词 + ≥4 个经营信号；
+        #   2) 平台热榜另算，进库前还要再看关键词/分数（见函数末尾）。
+        # 原先只看「有没有 1 个泛信号」，导致 6G / 探戈舞团 / 文学双年榜 / 颐和园 等官方稿混进发布。
         rel_hits = sum(1 for w, _ in OPERATOR_SIGNALS if w in text)
-        # 所有信源（含 search 发现）都必须有乡村/文旅/小店经营信号才进库
-        if rel_hits == 0 and c.get("tier") == "platform":
-            dups.append({"title": title, "reason": "irrelevant_hot", "source": c["source_name"]})
+        ok_rel, _ = relevance_ok(title, clean_snip)
+        if not ok_rel:
+            dups.append({"title": title, "reason": "irrelevant_hot" if c.get("tier") == "platform"
+                         else "irrelevant", "source": c["source_name"]})
             continue
-        if rel_hits == 0:
-            dups.append({"title": title, "reason": "irrelevant", "source": c["source_name"]})
+        # 旧文/他站落地页：URL 日期路径年份过旧（权威媒体转载的 2024 旧文、政府旧页）不入库发布
+        u = c.get("landing_url") or c.get("url") or ""
+        if _stale_url(u):
+            dups.append({"title": title, "reason": "stale_source", "source": c["source_name"]})
+            continue
+        # 搜索发现的落地页必须与 Google News 标注的媒体同站（已由 crawl._same_site 把关，这里兜底）
+        if c.get("tier") == "search" and c.get("media_host") and c.get("landing_url"):
+            lh = urllib.parse.urlparse(c["landing_url"]).hostname or ""
+            if not _same_site_host(c["media_host"], lh):
+                c["landing_url"] = ""
+        # 平台热榜另算：没有任何经营信号的热榜条目不进库
+        if c.get("tier") == "platform" and rel_hits == 0:
+            dups.append({"title": title, "reason": "irrelevant_hot", "source": c["source_name"]})
             continue
         # 平台 UGC 噪声：账号主页、问答型碎片、小说剧情号 —— 即使带信号词也不是可读内容
         if c.get("tier") == "social":

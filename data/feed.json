@@ -1,219 +1,26 @@
 {
- "updatedAt": "2026-12-22 04:06:53",
+ "updatedAt": "2026-12-22 18:23:20",
  "date": "2026-12-22",
- "count": 84,
- "archiveCount": 209,
+ "count": 32,
+ "archiveCount": 212,
  "items": [
-  {
-   "id": "n909be7f73a",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "04:06",
-   "date": "12-22",
-   "score": 51,
-   "pick": false,
-   "title": "让展台有看点 让合作有落点——访海南省旅游投资集团有限公司副总经理聂晶",
-   "sum": "聚焦2026中国国际旅游交易会 让展台有看点 让合作有落点——访海南省旅游投资集团有限公司副总经理聂晶",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "聚焦2026中国国际旅游交易会 让展台有看点 让合作有落点——访海南省旅游投资集团有限公司副总经理聂晶",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "聚焦2026中国国际旅游交易会 让展台有看点 让合作有落点——访海南省旅游投资集团有限公司副总经理聂晶"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/22/content_195885.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "sdate": "2026-12-22",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/22/content_195885.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
-  },
-  {
-   "id": "neca66cad23",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "04:06",
-   "date": "12-22",
-   "score": 57,
-   "pick": false,
-   "title": "从“被动应答”到“主动贴心”——喀什古城以细节暖巷陌",
-   "sum": "“强基焕新”让景区更美好·管理服务 从“被动应答”到“主动贴心”——喀什古城以细节暖巷陌",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "“强基焕新”让景区更美好·管理服务 从“被动应答”到“主动贴心”——喀什古城以细节暖巷陌",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "“强基焕新”让景区更美好·管理服务 从“被动应答”到“主动贴心”——喀什古城以细节暖巷陌"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/22/content_195872.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "sdate": "2026-12-22",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/22/content_195872.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
-  },
-  {
-   "id": "ndf79adbb6e",
-   "cat": "shouzuo",
-   "src": "新华网旅游",
-   "time": "04:06",
-   "date": "12-22",
-   "score": 88,
-   "pick": true,
-   "title": "北京欢乐谷欢禧节启幕，以“文旅+科技”奏响迎新交响曲",
-   "sum": "12月19日，北京欢乐谷闪耀欢禧节正式启幕，并将持续至2027年2月21日，历时65天。本次主题节庆将三类内容汇聚于同一座乐园之中：《喜羊羊与灰太狼》化为可游可玩的“羊村”，曾在科技展台上亮相的机器人成为与游客同台互动的“新员工”，盛唐灯火与南北非遗百戏铺成一条可以漫步的新春长街。 在北京加快建设全…",
-   "why": "【优先看】手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
-   "quote": "12月19日，北京欢乐谷闪耀欢禧节正式启幕，并将持续至2027年2月21日，历时65天。",
-   "tags": [
-    "非遗"
-   ],
-   "body": [
-    "12月19日，北京欢乐谷闪耀欢禧节正式启幕，并将持续至2027年2月21日，历时65天。",
-    "本次主题节庆将三类内容汇聚于同一座乐园之中：《喜羊羊与灰太狼》化为可游可玩的“羊村”，曾在科技展台上亮相的机器人成为与游客同台互动的“新员工”，盛唐灯火与南北非遗百戏铺成一条可以漫步的新春长街。",
-    "在北京加快建设全国文化中心、国际科技创新中心和国际消费中"
-   ],
-   "url": "http://www.news.cn/travel/20261222/4250759e998d4ca1b306cb3496228719/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "sdate": "2026-12-22",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261222/4250759e998d4ca1b306cb3496228719/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
-  },
-  {
-   "id": "n124f360b56",
-   "cat": "minsu",
-   "src": "新华网旅游",
-   "time": "04:06",
-   "date": "12-22",
-   "score": 57,
-   "pick": false,
-   "title": "记者手记｜从“中国游”到“中国购”——韩国人的消费新选项",
-   "sum": "新华社首尔12月21日电 记者手记｜从“中国游”到“中国购”——韩国人的消费新选项 新华社记者张粲 杨畅 每次赴华旅行前，韩国旅行博主张寿锡都会在中国电商平台挑选衣服，寄到即将入住的酒店，抵达后便能取货。“这样旅行时就不用专门腾出时间购物。”他说。 近来，“周五下班去中国”成为韩国社交媒体热议的一种…",
-   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
-   "quote": "新华社首尔12月21日电 记者手记｜从“中国游”到“中国购”——韩国人的消费新选项 新华社记者张粲 杨畅 每次赴华旅行前，韩国旅行博主张寿锡都会在中国电商平台挑选衣服，寄到即将入住的酒店，抵达后便能取货。",
-   "tags": [
-    "政策"
-   ],
-   "body": [
-    "新华社首尔12月21日电 记者手记｜从“中国游”到“中国购”——韩国人的消费新选项 新华社记者张粲 杨畅 每次赴华旅行前，韩国旅行博主张寿锡都会在中国电商平台挑选衣服，寄到即将入住的酒店，抵达后便能取货。",
-    "“这样旅行时就不用专门腾出时间购物。",
-    "”他说。",
-    "近来，“周五下班去中国”成为韩国社交媒体热议的一种旅行方式。",
-    "随着中国对韩国公民实施免签政策"
-   ],
-   "url": "http://www.news.cn/travel/20261222/de70f8e3b6254f979ce4f479ad2aca70/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "sdate": "2026-12-22",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261222/de70f8e3b6254f979ce4f479ad2aca70/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
-  },
-  {
-   "id": "n911ee6b146",
-   "cat": "wenhua",
-   "src": "中新网",
-   "time": "04:06",
-   "date": "12-22",
-   "score": 63,
-   "pick": false,
-   "title": "世界看雄安·看见未来",
-   "sum": "用AI作弊被当场抓包是什么体验？澳大利亚纪录片导演在雄安替你试了。和数据大模型比做题、走进会“预判”的智慧楼宇、打卡智慧密集型科创园区，跟随他的脚步，一起看见未来之城的模样！",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "用AI作弊被当场抓包是什么体验？",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "用AI作弊被当场抓包是什么体验？",
-    "澳大利亚纪录片导演在雄安替你试了。",
-    "和数据大模型比做题、走进会“预判”的智慧楼宇、打卡智慧密集型科创园区，跟随他的脚步，一起看见未来之城的模样！"
-   ],
-   "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752768.shtml",
-   "source_id": "chinanews",
-   "tier": "official",
-   "sdate": "2026-12-22",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752768.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
-  },
   {
    "id": "n8c74545e23",
    "cat": "canyin",
    "src": "上观",
    "time": "04:06",
    "date": "12-22",
-   "score": 60,
+   "score": 68,
    "pick": false,
    "title": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
-   "sum": "{{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praiseText}} 收藏 微信 微博 QQ空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}}",
+   "sum": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
    "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
-   "quote": "{{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praiseText}} 收藏 微信 微博 QQ空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}}",
+   "quote": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
    "tags": [
     "场景营造"
    ],
    "body": [
-    "{{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praiseText}} 收藏 微信 微博 QQ空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}}"
+    "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景"
    ],
    "url": "https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1230433&sid=200",
    "source_id": "search_cunka",
@@ -363,43 +170,6 @@
    "published": true
   },
   {
-   "id": "nbbd7f19225",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "12:10",
-   "date": "12-21",
-   "score": 57,
-   "pick": false,
-   "title": "新疆阿克苏邀游客“天山脚下过大年”",
-   "sum": "新疆阿克苏邀游客“天山脚下过大年”",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "新疆阿克苏邀游客“天山脚下过大年”",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "新疆阿克苏邀游客“天山脚下过大年”"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195864.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "sdate": "2026-12-21",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195864.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
-  },
-  {
    "id": "nd97f780574",
    "cat": "wenhua",
    "src": "中国旅游报",
@@ -430,197 +200,6 @@
      "tier": "official",
      "via": "direct",
      "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195857.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
-  },
-  {
-   "id": "n3d53059805",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "12:10",
-   "date": "12-21",
-   "score": 49,
-   "pick": false,
-   "title": "海南旅游志愿交流活动在文昌举办",
-   "sum": "海南旅游志愿交流活动在文昌举办",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "海南旅游志愿交流活动在文昌举办",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "海南旅游志愿交流活动在文昌举办"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195856.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "sdate": "2026-12-21",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195856.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
-  },
-  {
-   "id": "n284098df63",
-   "cat": "shouzuo",
-   "src": "中新网文化",
-   "time": "12:10",
-   "date": "12-21",
-   "score": 74,
-   "pick": false,
-   "title": "西藏拉萨：公益沃土育新人 唐卡薪火传高原",
-   "sum": "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。西藏非遗领域专家、艺术从业者齐聚现场，共同见证新一代唐卡传承人的学成时刻",
-   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
-   "quote": "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。",
-   "tags": [
-    "非遗"
-   ],
-   "body": [
-    "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。",
-    "西藏非遗领域专家、艺术从业者齐聚现场，共同见证新一代唐卡传承人的学成时刻。"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752487.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-21",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-21/10752487.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
-  },
-  {
-   "id": "n5168e9316b",
-   "cat": "wenhua",
-   "src": "品橙旅游",
-   "time": "12:10",
-   "date": "12-21",
-   "score": 87,
-   "pick": true,
-   "title": "广东择优培育315个文旅消费新业态热门场景",
-   "sum": "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。活动围绕“粤式新潮流”品牌培育工作，交流推广全省文旅消费新业态发展经验",
-   "why": "【优先看】在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。",
-    "活动围绕“粤式新潮流”品牌培育工作，交流推广全省文旅消费新业态发展经验。"
-   ],
-   "url": "https://www.pinchain.com/article/354319",
-   "source_id": "pinchain",
-   "tier": "industry",
-   "sdate": "2026-12-21",
-   "verify": "verified",
-   "evidence": [
-    {
-     "source": "pinchain.com",
-     "platform": "pinchain.com",
-     "strong": false,
-     "tier": "industry",
-     "via": "direct",
-     "url": "https://www.pinchain.com/article/354319"
-    },
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "via": "google_news",
-     "url": "https://www.chinanews.com.cn",
-     "title": "广东择优培育315个文旅消费新业态热门场景 - 中国新闻网"
-    },
-    {
-     "source": "m.21jingji.com",
-     "platform": "m.21jingji.com",
-     "strong": false,
-     "via": "google_news",
-     "url": "https://m.21jingji.com",
-     "title": "2026广东文旅消费新业态品牌交流会在广州举办 - 21财经"
-    },
-    {
-     "source": "news.qq.com",
-     "platform": "qq",
-     "strong": false,
-     "via": "google_news",
-     "url": "https://news.qq.com",
-     "title": "广东择优培育315个文旅消费新业态热门场景 - 腾讯新闻"
-    },
-    {
-     "source": "xkb.com.cn",
-     "platform": "xkb.com.cn",
-     "strong": false,
-     "via": "google_news",
-     "url": "https://www.xkb.com.cn",
-     "title": "2026广东文旅消费新业态品牌交流会举办__新快网 - 新快网"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
-  },
-  {
-   "id": "na53a32cd6f",
-   "cat": "wenhua",
-   "src": "品橙旅游",
-   "time": "12:10",
-   "date": "12-21",
-   "score": 66,
-   "pick": false,
-   "title": "评论：厦金共用一座机场，何乐不为？",
-   "sum": "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启，金门乡亲有期待，更多旅客也将因之受益",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。",
-    "“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启，金门乡亲有期待，更多旅客也将因之受益。"
-   ],
-   "url": "https://www.pinchain.com/article/354321",
-   "source_id": "pinchain",
-   "tier": "industry",
-   "sdate": "2026-12-21",
-   "verify": "verified",
-   "evidence": [
-    {
-     "source": "pinchain.com",
-     "platform": "pinchain.com",
-     "strong": false,
-     "tier": "industry",
-     "via": "direct",
-     "url": "https://www.pinchain.com/article/354321"
-    },
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "via": "google_news",
-     "url": "https://www.chinanews.com.cn",
-     "title": "评论：厦金共用一座机场，何乐不为？ - 中国新闻网"
     }
    ],
    "heat": "",
@@ -665,45 +244,6 @@
    "published": true
   },
   {
-   "id": "n8272486779",
-   "cat": "wenhua",
-   "src": "上海市文化和旅游局",
-   "time": "12:10",
-   "date": "12-21",
-   "score": 52,
-   "pick": false,
-   "title": "34家！上海公布第二批“社区景点”名单",
-   "sum": "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。近年来，按照上海市委、市政府要求，以大力弘扬“红色文化”为指引，上海红色旅游各项建设与发展取得了令人瞩目的成就。 2018年，上海在全市层面制定了《上海市红色旅游发展三年行动计划（2018——2020）》，要求进一步提升红色旅游景区（点）基…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。",
-    "近年来，按照上海市委、市政府要求，以大力弘扬“红色文化”为指引，上海红色旅游各项建设与发展取得了令人瞩目的成就。",
-    "2018年，上海在全市层面制定了《上海市红色旅游发展三年行动计划（2018——2020）》，要求进一步提升红色旅游景区（点）基础设施条件和公共服务设施水平，加强红色旅"
-   ],
-   "url": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/sh/202010/t20201029_889536.html",
-   "source_id": "search_feiyi",
-   "tier": "official",
-   "sdate": "2026-12-17",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "whlyj.sh.gov.cn",
-     "platform": "whlyj.sh.gov.cn",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQblJvUGU3WHVEQ1F1NUxTWThxUkd6aHJhMGlVWUJGNXZDd0tRb1VjUXBVOWFXeHRFVFQzQWlHRFJpdUk2TVkwbEw2c2NzbUdiaHdwcEZMczdtRG9SeFE3Q3laLWJqQ0JYQlIxZHdMOHBWNHlLS0tVZkpUdW5TMjNGOA?oc=5"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
-  },
-  {
    "id": "n515eed2fa9",
    "cat": "wenhua",
    "src": "央广网",
@@ -738,532 +278,6 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
-  },
-  {
-   "id": "n20da708616",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "02:30",
-   "date": "12-21",
-   "score": 57,
-   "pick": false,
-   "title": "天津推动建设特色鲜明的文旅目的地",
-   "sum": "天津推动建设特色鲜明的文旅目的地",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "天津推动建设特色鲜明的文旅目的地",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "天津推动建设特色鲜明的文旅目的地"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195839.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "sdate": "2026-12-21",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/21/content_195839.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
-  },
-  {
-   "id": "na94f44ddbd",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "02:30",
-   "date": "12-21",
-   "score": 64,
-   "pick": false,
-   "title": "冰雪运动点燃黄土高原文旅新热潮",
-   "sum": "新华社太原12月20日电 题：冰雪运动点燃黄土高原文旅新热潮 新华社记者刘扬涛 一场冬雪降临山阴县，将古长城装点得银装素裹。一旁的广武国际滑雪场里人声鼎沸，海拔1000多米的雪道上，滑雪爱好者们尽情驰骋，享受从长城脚下俯冲而下的快意。 位于山西省朔州市山阴县的广武国际滑雪场背靠明长城广武段、面朝桑干…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "新华社太原12月20日电 题：冰雪运动点燃黄土高原文旅新热潮 新华社记者刘扬涛 一场冬雪降临山阴县，将古长城装点得银装素裹。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "新华社太原12月20日电 题：冰雪运动点燃黄土高原文旅新热潮 新华社记者刘扬涛 一场冬雪降临山阴县，将古长城装点得银装素裹。",
-    "一旁的广武国际滑雪场里人声鼎沸，海拔1000多米的雪道上，滑雪爱好者们尽情驰骋，享受从长城脚下俯冲而下的快意。",
-    "位于山西省朔州市山阴县的广武国际滑雪场背靠明长城广武段、面朝桑干河，游客从高级道飞驰而下时，可以远眺蜿蜒"
-   ],
-   "url": "http://www.news.cn/travel/20261221/9b1c1e708d3849b2a8581a813139aa82/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "sdate": "2026-12-21",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261221/9b1c1e708d3849b2a8581a813139aa82/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
-  },
-  {
-   "id": "n9a3d82e333",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "02:30",
-   "date": "12-21",
-   "score": 57,
-   "pick": false,
-   "title": "文旅新探｜世遗焕彩 一园千面——颐和园保护性修缮续文脉",
-   "sum": "新华社北京12月20日电 题：世遗焕彩 一园千面——颐和园保护性修缮续文脉 新华社记者陈芳、王君璐、杨淑君 冬日的颐和园，苏州街焕新开街了。 从北宫门进园，登上三孔石桥往两侧望，后溪河穿街而过，两岸建筑灰瓦朱红。历经765天保护性修缮，这条始建于清乾隆年间的皇家宫市以“一水两街”的经典格局焕新登场—…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "新华社北京12月20日电 题：世遗焕彩 一园千面——颐和园保护性修缮续文脉 新华社记者陈芳、王君璐、杨淑君 冬日的颐和园，苏州街焕新开街了。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "新华社北京12月20日电 题：世遗焕彩 一园千面——颐和园保护性修缮续文脉 新华社记者陈芳、王君璐、杨淑君 冬日的颐和园，苏州街焕新开街了。",
-    "从北宫门进园，登上三孔石桥往两侧望，后溪河穿街而过，两岸建筑灰瓦朱红。",
-    "历经765天保护性修缮，这条始建于清乾隆年间的皇家宫市以“一水两街”的经典格局焕新登场——这是1990年复建完成以来，苏州街首次"
-   ],
-   "url": "http://www.news.cn/travel/20261221/1ef170b124834409affbe0b42d9274f1/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "sdate": "2026-12-21",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261221/1ef170b124834409affbe0b42d9274f1/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
-  },
-  {
-   "id": "n63f3f4b907",
-   "cat": "wenhua",
-   "src": "威海新闻网",
-   "time": "02:30",
-   "date": "12-21",
-   "score": 68,
-   "pick": false,
-   "title": "“千里山海 自在威海”康养旅游对接会暨“最威海是环翠”冬游主题活动举行——百余名旅行商齐聚威海 共拓康养文旅新蓝海",
-   "sum": "“千里山海 自在威海”康养旅游对接会暨“最威海是环翠”冬游主题活动举行——百余名旅行商齐聚威海 共拓康养文旅新蓝海",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "“千里山海 自在威海”康养旅游对接会暨“最威海是环翠”冬游主题活动举行——百余名旅行商齐聚威海 共拓康养文旅新蓝海",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "“千里山海 自在威海”康养旅游对接会暨“最威海是环翠”冬游主题活动举行——百余名旅行商齐聚威海 共拓康养文旅新蓝海"
-   ],
-   "url": "https://www.whnews.cn/",
-   "source_id": "search_kangyang",
-   "tier": "official",
-   "sdate": "2026-12-21",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "whnews.cn",
-     "platform": "whnews.cn",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44Q0tDa3Vhcm0wLWxjU0dhUjVZVlVwanplbVlpbWdoUHhETEpRcUo4VU5PVXIwRnYteWRSYThDUVFxWmpLZ25nNm1ZdHlwbHpJeUtTa25RMGk4Q0pfbHZ0RzBvbUlkSzB6STRKNHNQQQ?oc=5"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
-  },
-  {
-   "id": "nc4bc26fc60",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "16:23",
-   "date": "12-20",
-   "score": 64,
-   "pick": false,
-   "title": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
-   "sum": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "湖南部分地区大到暴雪 多家旅游景区临时闭园"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/20/content_195828.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/20/content_195828.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
-  },
-  {
-   "id": "n6451203929",
-   "cat": "wenhua",
-   "src": "中新网",
-   "time": "16:23",
-   "date": "12-20",
-   "score": 75,
-   "pick": false,
-   "title": "6G工业场景技术试验在湖北武汉启动",
-   "sum": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向。"
-   ],
-   "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml",
-   "source_id": "chinanews",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752057.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
-  },
-  {
-   "id": "n7043c134c6",
-   "cat": "wenhua",
-   "src": "中新网文化",
-   "time": "16:23",
-   "date": "12-20",
-   "score": 57,
-   "pick": false,
-   "title": "《莲成一家》巡演音乐会走进横琴 擦亮琴澳文化交流品牌",
-   "sum": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出。"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752115.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
-  },
-  {
-   "id": "n0f55683918",
-   "cat": "wenhua",
-   "src": "人民日报",
-   "time": "16:23",
-   "date": "12-20",
-   "score": 57,
-   "pick": false,
-   "title": "“拼布手艺”带火乡村",
-   "sum": "“拼布手艺”带火乡村",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "“拼布手艺”带火乡村",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "“拼布手艺”带火乡村"
-   ],
-   "url": "https://www.tx.gov.cn/art/2024/4/11/art_1631361_59180399.html",
-   "source_id": "search_feiyi",
-   "tier": "official",
-   "sdate": "2026-12-03",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "paper.people.com.cn",
-     "platform": "people",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEQ0dVLXZYZEwzZThKZFdXeGg3OFc3TjFCSktzZlU4Nm9EQXh6MDRhdFo4b3Y2dnJKQ18tWDBhSTNIZWQ2THhFanQ5Q0FtUTdyQUp0MVVpc2h4Wll5dkJ3aHFPb056aGp1NmZYdkZiaVh3MzdjNjA1ZkQ1bGNPX2s?oc=5"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
-  },
-  {
-   "id": "nd1170256e4",
-   "cat": "wenhua",
-   "src": "中新网文化",
-   "time": "10:30",
-   "date": "12-20",
-   "score": 51,
-   "pick": false,
-   "title": "越南广宁—中国广西艺术家同台献艺 促两地文化交流互鉴",
-   "sum": "中新网南宁12月20日电(林洁琪 张广权)广西壮族自治区文化和旅游厅20日介绍，以“广宁—广西：齐聚一堂 共放异彩”为主题的2026年越南广宁—中国广西文艺晚会近日在越南广宁市规划会展中心举行",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "中新网南宁12月20日电(林洁琪 张广权)广西壮族自治区文化和旅游厅20日介绍，以“广宁—广西：齐聚一堂 共放异彩”为主题的2026年越南广宁—中国广西文艺晚会近日在越南广宁市规划会展中心举行。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "中新网南宁12月20日电(林洁琪 张广权)广西壮族自治区文化和旅游厅20日介绍，以“广宁—广西：齐聚一堂 共放异彩”为主题的2026年越南广宁—中国广西文艺晚会近日在越南广宁市规划会展中心举行。"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752005.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10752005.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
-  },
-  {
-   "id": "ne2ccec57f2",
-   "cat": "wenhua",
-   "src": "中新网文化",
-   "time": "10:30",
-   "date": "12-20",
-   "score": 63,
-   "pick": false,
-   "title": "让诗词成“顶流审美” 第二届中华诗词美育大赛在京启动",
-   "sum": "中新网北京12月20日电 (记者 应妮)中华诗教年度成果发布暨第二届中华诗词美育大赛启动仪式19日在京举行。活动以“诗润山河，美启新程”为主题，助力诗教在校园、公益、文旅的场景中持续生长，让更多青少年在诗词中涵养精神底色",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "中新网北京12月20日电 (记者 应妮)中华诗教年度成果发布暨第二届中华诗词美育大赛启动仪式19日在京举行。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "中新网北京12月20日电 (记者 应妮)中华诗教年度成果发布暨第二届中华诗词美育大赛启动仪式19日在京举行。",
-    "活动以“诗润山河，美启新程”为主题，助力诗教在校园、公益、文旅的场景中持续生长，让更多青少年在诗词中涵养精神底色。"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751978.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751978.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
-  },
-  {
-   "id": "n10842a1c9d",
-   "cat": "wenhua",
-   "src": "中新网文化",
-   "time": "10:30",
-   "date": "12-20",
-   "score": 63,
-   "pick": false,
-   "title": "马科斯·阿亚拉舞团携全新舞剧《探戈·魅影暗舞2》在京登台",
-   "sum": "中新网北京12月20日电 (记者 高凯)由爱乐汇运营的阿根廷马科斯·阿亚拉探戈舞团全新舞剧《探戈·魅影暗舞2：布宜诺斯艾利斯》日前在五棵松·爱乐汇艺术空间·都市剧场完成北京首演",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "中新网北京12月20日电 (记者 高凯)由爱乐汇运营的阿根廷马科斯·阿亚拉探戈舞团全新舞剧《探戈·魅影暗舞2：布宜诺斯艾利斯》日前在五棵松·爱乐汇艺术空间·都市剧场完成北京首演。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "中新网北京12月20日电 (记者 高凯)由爱乐汇运营的阿根廷马科斯·阿亚拉探戈舞团全新舞剧《探戈·魅影暗舞2：布宜诺斯艾利斯》日前在五棵松·爱乐汇艺术空间·都市剧场完成北京首演。"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751968.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751968.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
-  },
-  {
-   "id": "ne4e8799961",
-   "cat": "wenhua",
-   "src": "中新网文化",
-   "time": "10:30",
-   "date": "12-20",
-   "score": 57,
-   "pick": false,
-   "title": "第三届芙蓉文学双年榜揭晓 20部作品书写时代变迁与人间冷暖",
-   "sum": "中新网长沙12月20日电 第三届芙蓉文学双年榜·芙蓉文学盛典19日晚在长沙举行。20部上榜作品，从县城到异域，从乡土到都市，内核都直指“人在时代里怎样生活”",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "中新网长沙12月20日电 第三届芙蓉文学双年榜·芙蓉文学盛典19日晚在长沙举行。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "中新网长沙12月20日电 第三届芙蓉文学双年榜·芙蓉文学盛典19日晚在长沙举行。",
-    "20部上榜作品，从县城到异域，从乡土到都市，内核都直指“人在时代里怎样生活”。"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751932.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751932.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
-  },
-  {
-   "id": "n53369d9bd4",
-   "cat": "wenhua",
-   "src": "中新网文化",
-   "time": "10:30",
-   "date": "12-20",
-   "score": 71,
-   "pick": false,
-   "title": "入境游客实现“双破百” 重庆武隆打造世界知名旅游目的地",
-   "sum": "中新网重庆12月20日电(记者 肖江川)19日晚，重庆武隆入境游客“双破百”颁奖签约仪式在重庆市规划展览馆举行。武隆作为重庆市唯一旅游国际化试点区县，持续深耕国际客源市场，入境旅游接待量大幅攀升。截至目前，武隆景区今年接待境外游客突破109万人次，客源国家和地区达133个，吸引力从东南亚地区辐射至全…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "中新网重庆12月20日电(记者 肖江川)19日晚，重庆武隆入境游客“双破百”颁奖签约仪式在重庆市规划展览馆举行。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "中新网重庆12月20日电(记者 肖江川)19日晚，重庆武隆入境游客“双破百”颁奖签约仪式在重庆市规划展览馆举行。",
-    "武隆作为重庆市唯一旅游国际化试点区县，持续深耕国际客源市场，入境旅游接待量大幅攀升。",
-    "截至目前，武隆景区今年接待境外游客突破109万人次，客源国家和地区达133个，吸引力从东南亚地区辐射至全球。"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751910.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-20",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-20/10751910.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
-  },
-  {
-   "id": "n4323fd8600",
-   "cat": "wenhua",
-   "src": "人民日报",
-   "time": "10:30",
-   "date": "12-20",
-   "score": 63,
-   "pick": false,
-   "title": "新疆旅游，玩法更多（新视窗）",
-   "sum": "新疆旅游，玩法更多（新视窗）",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "新疆旅游，玩法更多（新视窗）",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "新疆旅游，玩法更多（新视窗）"
-   ],
-   "url": "https://wlt.xinjiang.gov.cn/wlt/c112547/gglyfwxx.shtml",
-   "source_id": "search_feiyi",
-   "tier": "official",
-   "sdate": "2026-12-02",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "paper.people.com.cn",
-     "platform": "people",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sQzhzRWkyRGpUSUkxNzR5NktJZjV4ajNGTE1waXNQUmZvanpoM0NfQ3dUYTdKN3NQdGhaRzZqcmlaTzF0MG5nUnFHUlVONGMtc01aN1p0TXVPTFFZZWhqcm1vLU4xTHY4RnhhOXowYjJiLUZxbkdfcWVVSlJ2dzQ?oc=5"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-20 10:30:29",
    "published": true
   },
   {
@@ -1430,43 +444,6 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 02:14:54",
-   "published": true
-  },
-  {
-   "id": "n05b40b140d",
-   "cat": "shouzuo",
-   "src": "中新网文化",
-   "time": "16:07",
-   "date": "12-19",
-   "score": 57,
-   "pick": false,
-   "title": "广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
-   "sum": "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
-   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
-   "quote": "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
-   "tags": [
-    "非遗"
-   ],
-   "body": [
-    "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱"
-   ],
-   "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751667.shtml",
-   "source_id": "chinanews_culture",
-   "tier": "official",
-   "sdate": "2026-12-19",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "chinanews.com.cn",
-     "platform": "chinanews",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.chinanews.com.cn/cul/2026/12-19/10751667.shtml"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-19 16:07:35",
    "published": true
   },
   {
@@ -1684,99 +661,6 @@
    "published": true
   },
   {
-   "id": "n0d581efc8a",
-   "cat": "nongte",
-   "src": "品橙旅游",
-   "time": "23:40",
-   "date": "12-18",
-   "score": 79,
-   "pick": true,
-   "title": "高舜礼：烟台苹果主题街区的“现实意蕴”",
-   "sum": "烟台苹果主题特色街区，依托当地传统名优土特产，立足于刺激消费、扩大内需，采取不同于外地城市打造“网红”的手法，在激发城乡互动、农旅融合上发力，也客观地推动了旅游业态焕新和转型发展",
-   "why": "跟农产品变现和伴手礼有关，可参考其定价、包装与销售路径。",
-   "quote": "烟台苹果主题特色街区，依托当地传统名优土特产，立足于刺激消费、扩大内需，采取不同于外地城市打造“网红”的手法，在激发城乡互动、农旅融合上发力，也客观地推动了旅游业态焕新和转型发展。",
-   "tags": [
-    "伴手礼"
-   ],
-   "body": [
-    "烟台苹果主题特色街区，依托当地传统名优土特产，立足于刺激消费、扩大内需，采取不同于外地城市打造“网红”的手法，在激发城乡互动、农旅融合上发力，也客观地推动了旅游业态焕新和转型发展。"
-   ],
-   "url": "https://www.pinchain.com/article/354238",
-   "source_id": "pinchain",
-   "tier": "industry",
-   "sdate": "2026-12-18",
-   "verify": "verified",
-   "evidence": [
-    {
-     "source": "pinchain.com",
-     "platform": "pinchain.com",
-     "strong": false,
-     "tier": "industry",
-     "via": "direct",
-     "url": "https://www.pinchain.com/article/354238"
-    },
-    {
-     "source": "travel.china.com.cn",
-     "platform": "travel.china.com.cn",
-     "strong": true,
-     "via": "google_news",
-     "url": "http://travel.china.com.cn",
-     "title": "高舜礼：烟台苹果主题街区的“现实意蕴” - 中国网"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 23:40:50",
-   "published": true
-  },
-  {
-   "id": "n63e0b81fb2",
-   "cat": "wenhua",
-   "src": "闻旅派",
-   "time": "23:40",
-   "date": "12-18",
-   "score": 60,
-   "pick": false,
-   "title": "2026中国酒店名人堂颁奖典礼在中瑞酒店管理学院圆满落幕！",
-   "sum": "初冬时节，荣耀相聚。2026中国酒店名人堂颁奖典礼在中瑞酒店管理学院举行。300余位行业领袖、酒店高管、院校专家与师生代表齐聚现场，超5000人次线上观众通过学院视频号观看直播，共同见证行业功勋人物入堂。 众望所归，2026年入选名人堂的行业功勋人物有三位：希尔顿集团大中华区及蒙古总裁钱进，中国旅游…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "初冬时节，荣耀相聚。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "初冬时节，荣耀相聚。",
-    "2026中国酒店名人堂颁奖典礼在中瑞酒店管理学院举行。",
-    "300余位行业领袖、酒店高管、院校专家与师生代表齐聚现场，超5000人次线上观众通过学院视频号观看直播，共同见证行业功勋人物入堂。",
-    "众望所归，2026年入选名人堂的行业功勋人物有三位：希尔顿集团大中华区及蒙古总裁钱进，中国旅游饭店业协会秘书长、中瑞总督学辛涛，首旅酒"
-   ],
-   "url": "http://www.wenlvpai.com/84803.html",
-   "source_id": "wenlvpai",
-   "tier": "industry",
-   "sdate": "",
-   "verify": "verified",
-   "evidence": [
-    {
-     "source": "wenlvpai.com",
-     "platform": "wenlvpai.com",
-     "strong": false,
-     "tier": "industry",
-     "via": "direct",
-     "url": "http://www.wenlvpai.com/84803.html"
-    },
-    {
-     "source": "cn.chinadaily.com.cn",
-     "platform": "chinadaily",
-     "strong": true,
-     "via": "google_news",
-     "url": "https://cn.chinadaily.com.cn",
-     "title": "2023酒店评论人才发展论坛圆满落幕 - 中国日报网"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 23:40:50",
-   "published": true
-  },
-  {
    "id": "n71158cdaeb",
    "cat": "minsu",
    "src": "新华网",
@@ -1850,42 +734,6 @@
    "published": true
   },
   {
-   "id": "n7be8ee615d",
-   "cat": "wenhua",
-   "src": "文化和旅游部",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 49,
-   "pick": false,
-   "title": "第五届中国设计大展及公共艺术专题展在杭州开幕",
-   "sum": "展览由文化和旅游部艺术司、浙江省文化广电和旅游厅、杭州市委宣传部、中国美术学院共同承办，将持续至2027年2月",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "展览由文化和旅游部艺术司、浙江省文化广电和旅游厅、杭州市委宣传部、中国美术学院共同承办，将持续至2027年2月。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "展览由文化和旅游部艺术司、浙江省文化广电和旅游厅、杭州市委宣传部、中国美术学院共同承办，将持续至2027年2月。"
-   ],
-   "url": "https://www.mct.gov.cn/whzx/whyw/202612/t20261218_967976.htm",
-   "source_id": "mct_yw",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "mct.gov.cn",
-     "platform": "mct.gov.cn",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.mct.gov.cn/whzx/whyw/202612/t20261218_967976.htm"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
    "id": "n238c876cf5",
    "cat": "wenhua",
    "src": "文化和旅游部",
@@ -1924,119 +772,6 @@
    "published": true
   },
   {
-   "id": "nd03875442d",
-   "cat": "wenhua",
-   "src": "文化和旅游部",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 52,
-   "pick": false,
-   "title": "旅游市场秩序集中整治严重失信主体典型名单（2026年第二批）",
-   "sum": "近期，各地深入推进“纠治旅游行业导游乱象、强制消费等问题”集中整治，严厉打击虚假宣传、强迫购物等严重侵害旅游者权益的违法违规行为，并将有关企业依法依规认定为文化和旅游市场严重失信主体。为加强警示、形成震慑，文化和旅游部选取了部分严重失信主体典型名单，现予以公布。 一、贵州盛世优途旅行社有限公司（统一…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "近期，各地深入推进“纠治旅游行业导游乱象、强制消费等问题”集中整治，严厉打击虚假宣传、强迫购物等严重侵害旅游者权益的违法违规行为，并将有关企业依法依规认定为文化和旅游市场严重失信主体。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "近期，各地深入推进“纠治旅游行业导游乱象、强制消费等问题”集中整治，严厉打击虚假宣传、强迫购物等严重侵害旅游者权益的违法违规行为，并将有关企业依法依规认定为文化和旅游市场严重失信主体。",
-    "为加强警示、形成震慑，文化和旅游部选取了部分严重失信主体典型名单，现予以公布。",
-    "一、贵州盛世优途旅行社有限公司（统一社会信用代码：91520102MA6HH"
-   ],
-   "url": "https://www.mct.gov.cn/whzx/whyw/202611/t20261120_967726.htm",
-   "source_id": "mct_yw",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "mct.gov.cn",
-     "platform": "mct.gov.cn",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.mct.gov.cn/whzx/whyw/202611/t20261120_967726.htm"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n6302fbf0c1",
-   "cat": "wenhua",
-   "src": "文化和旅游部",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 70,
-   "pick": false,
-   "title": "旅游市场强制消费问题典型案例（2026年第七批）",
-   "sum": "2026年3月以来，各地文化和旅游部门、文化市场综合执法机构持续推进“纠治旅游行业导游乱象、强制消费等问题”集中整治工作，从严查处旅游市场强制消费等违法违规行为，进一步规范旅游市场秩序。为发挥典型案件警示震慑作用，文化和旅游部选取了部分典型案例，现予以公布",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "2026年3月以来，各地文化和旅游部门、文化市场综合执法机构持续推进“纠治旅游行业导游乱象、强制消费等问题”集中整治工作，从严查处旅游市场强制消费等违法违规行为，进一步规范旅游市场秩序。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "2026年3月以来，各地文化和旅游部门、文化市场综合执法机构持续推进“纠治旅游行业导游乱象、强制消费等问题”集中整治工作，从严查处旅游市场强制消费等违法违规行为，进一步规范旅游市场秩序。",
-    "为发挥典型案件警示震慑作用，文化和旅游部选取了部分典型案例，现予以公布。"
-   ],
-   "url": "https://www.mct.gov.cn/whzx/whyw/202611/t20261113_967651.htm",
-   "source_id": "mct_yw",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "mct.gov.cn",
-     "platform": "mct.gov.cn",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.mct.gov.cn/whzx/whyw/202611/t20261113_967651.htm"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nf992dbd76f",
-   "cat": "shouzuo",
-   "src": "文化和旅游部",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 69,
-   "pick": false,
-   "title": "第九届中国非物质文化遗产博览会在重庆市开幕",
-   "sum": "11月6日，第九届中国非物质文化遗产博览会在重庆市开幕。文化和旅游部副部长、国家文物局局长饶权，重庆市人民政府市长陈新武、副市长吴树林出席开幕式。 观众在非遗特色演艺汇欣赏金山吹打表演 本届非博会由文化和旅游部主办，以“保护传承非遗 共享美好生活”为主题，汇聚全国各地890余个非遗项目、930余位传…",
-   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
-   "quote": "11月6日，第九届中国非物质文化遗产博览会在重庆市开幕。",
-   "tags": [
-    "非遗"
-   ],
-   "body": [
-    "11月6日，第九届中国非物质文化遗产博览会在重庆市开幕。",
-    "文化和旅游部副部长、国家文物局局长饶权，重庆市人民政府市长陈新武、副市长吴树林出席开幕式。",
-    "观众在非遗特色演艺汇欣赏金山吹打表演 本届非博会由文化和旅游部主办，以“保护传承非遗 共享美好生活”为主题，汇聚全国各地890余个非遗项目、930余位传承人参加，聚焦保护传承，展现文化自信自强"
-   ],
-   "url": "https://www.mct.gov.cn/whzx/whyw/202611/t20261106_967585.htm",
-   "source_id": "mct_yw",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "mct.gov.cn",
-     "platform": "mct.gov.cn",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.mct.gov.cn/whzx/whyw/202611/t20261106_967585.htm"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
    "id": "n275f88e78f",
    "cat": "wenhua",
    "src": "农业农村部",
@@ -2068,733 +803,6 @@
      "tier": "official",
      "via": "direct",
      "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261211_6490197.htm"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n0ee07d8ddc",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 51,
-   "pick": false,
-   "title": "精彩旅交会 多彩中国游",
-   "sum": "聚焦2026中国国际旅游交易会 精彩旅交会 多彩中国游",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "聚焦2026中国国际旅游交易会 精彩旅交会 多彩中国游",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "聚焦2026中国国际旅游交易会 精彩旅交会 多彩中国游"
-   ],
-   "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/14/content_195541.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/14/content_195541.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nccb2932239",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 57,
-   "pick": false,
-   "title": "“铁旅融合·乐游中国”品牌发布",
-   "sum": "“铁旅融合·乐游中国”品牌发布",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "“铁旅融合·乐游中国”品牌发布",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "“铁旅融合·乐游中国”品牌发布"
-   ],
-   "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/17/content_195771.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/17/content_195771.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n940095b8b0",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 51,
-   "pick": false,
-   "title": "《2026中国旅游业发展报告》在武汉发布 全国旅游业迈入质效提升新周期",
-   "sum": "《2026中国旅游业发展报告》在武汉发布 全国旅游业迈入质效提升新周期",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "《2026中国旅游业发展报告》在武汉发布 全国旅游业迈入质效提升新周期",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "《2026中国旅游业发展报告》在武汉发布 全国旅游业迈入质效提升新周期"
-   ],
-   "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/17/content_195716.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/17/content_195716.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n9f90ce023e",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 57,
-   "pick": false,
-   "title": "发挥骨干作用 完善现代旅游业体系",
-   "sum": "发挥骨干作用 完善现代旅游业体系 ——专家学者和旅游集团负责人谈旅游强国建设",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "发挥骨干作用 完善现代旅游业体系 ——专家学者和旅游集团负责人谈旅游强国建设",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "发挥骨干作用 完善现代旅游业体系 ——专家学者和旅游集团负责人谈旅游强国建设"
-   ],
-   "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/15/content_195645.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/15/content_195645.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nf416b11d65",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 71,
-   "pick": false,
-   "title": "全岛封关运作一周年 海南国际旅游消费中心建设加速",
-   "sum": "奋进强国路 阔步新征程 全岛封关运作一周年 海南国际旅游消费中心建设加速",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "奋进强国路 阔步新征程 全岛封关运作一周年 海南国际旅游消费中心建设加速",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "奋进强国路 阔步新征程 全岛封关运作一周年 海南国际旅游消费中心建设加速"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/18/content_195789.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/18/content_195789.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n64ee260ce9",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 57,
-   "pick": false,
-   "title": "内蒙古克什克腾旗整治旅游市场乱象",
-   "sum": "内蒙古克什克腾旗整治旅游市场乱象",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "内蒙古克什克腾旗整治旅游市场乱象",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "内蒙古克什克腾旗整治旅游市场乱象"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/18/content_195824.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/18/content_195824.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nd3ef0ee2ff",
-   "cat": "wenhua",
-   "src": "中国旅游报",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 57,
-   "pick": false,
-   "title": "黑龙江加快建设文化旅游强省",
-   "sum": "黑龙江加快建设文化旅游强省",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "黑龙江加快建设文化旅游强省",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "黑龙江加快建设文化旅游强省"
-   ],
-   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/18/content_195822.html",
-   "source_id": "ctnews",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "ctnews.com.cn",
-     "platform": "ctnews.com.cn",
-     "strong": false,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/18/content_195822.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n402d5b93fa",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 76,
-   "pick": false,
-   "title": "300秒看家乡︱广西壮族自治区玉林市容县：天下奇楼 千姿容州",
-   "sum": "广西壮族自治区玉林市容县人民政府县长李金星走进《300秒看家乡》节目，带领观众沉浸式体验这座岭南古郡、千年侨乡的独特魅力。《300秒看家乡》公益活动通过邀请发展具有新亮点、新成就和新经验的地方领导参与节目录制，推介家乡之美，助推文旅产业高质量发展。 【纠错】",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "广西壮族自治区玉林市容县人民政府县长李金星走进《300秒看家乡》节目，带领观众沉浸式体验这座岭南古郡、千年侨乡的独特魅力。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "广西壮族自治区玉林市容县人民政府县长李金星走进《300秒看家乡》节目，带领观众沉浸式体验这座岭南古郡、千年侨乡的独特魅力。",
-    "《300秒看家乡》公益活动通过邀请发展具有新亮点、新成就和新经验的地方领导参与节目录制，推介家乡之美，助推文旅产业高质量发展。",
-    "【纠错】"
-   ],
-   "url": "http://www.news.cn/travel/20261218/b91db5deda6048ee800070532b1b6c63/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261218/b91db5deda6048ee800070532b1b6c63/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n2d7f3982ce",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 76,
-   "pick": false,
-   "title": "300秒看家乡︱新疆和田地区民丰县：丝路尼雅 锑都民丰",
-   "sum": "新疆和田地区民丰县委书记主海峰走进《300秒看家乡》节目，以“千年秘境、丝路画廊、兴业热土”为主线，带领观众沉浸式体验这座古丝绸之路南道核心重镇的独特魅力。《300秒看家乡》公益活动通过邀请发展具有新亮点、新成就和新经验的地方领导参与节目录制，推介家乡之美，助推文旅产业高质量发展。 【纠错】",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "新疆和田地区民丰县委书记主海峰走进《300秒看家乡》节目，以“千年秘境、丝路画廊、兴业热土”为主线，带领观众沉浸式体验这座古丝绸之路南道核心重镇的独特魅力。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "新疆和田地区民丰县委书记主海峰走进《300秒看家乡》节目，以“千年秘境、丝路画廊、兴业热土”为主线，带领观众沉浸式体验这座古丝绸之路南道核心重镇的独特魅力。",
-    "《300秒看家乡》公益活动通过邀请发展具有新亮点、新成就和新经验的地方领导参与节目录制，推介家乡之美，助推文旅产业高质量发展。",
-    "【纠错】"
-   ],
-   "url": "http://www.news.cn/travel/20261208/06fc1e8c07924829a95100aafed39599/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261208/06fc1e8c07924829a95100aafed39599/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nbc5f1689d4",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 63,
-   "pick": false,
-   "title": "伊州区亮相《300秒看家乡》：瀚海丝路承古韵 甜美伊州展新貌",
-   "sum": "近日，新疆维吾尔自治区哈密市伊州区委副书记、区长亚迪卡尔·吐尔洪走进新华网《300秒看家乡》节目，以“文脉赓续、左公风骨、山川旖旎、千年瓜韵、兴业潮起”为主线，带领观众沉浸式体验这座东疆门户、丝路古城的独特魅力。 伊州之名承载千年丝路记忆，丝路文化、草原文化、农耕文化等在此交融，留下哈密维吾尔族刺绣…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "近日，新疆维吾尔自治区哈密市伊州区委副书记、区长亚迪卡尔·吐尔洪走进新华网《300秒看家乡》节目，以“文脉赓续、左公风骨、山川旖旎、千年瓜韵、兴业潮起”为主线，带领观众沉浸式体验这座东疆门户、丝路古城的独特魅力。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "近日，新疆维吾尔自治区哈密市伊州区委副书记、区长亚迪卡尔·吐尔洪走进新华网《300秒看家乡》节目，以“文脉赓续、左公风骨、山川旖旎、千年瓜韵、兴业潮起”为主线，带领观众沉浸式体验这座东疆门户、丝路古城的独特魅力。",
-    "伊州之名承载千年丝路记忆，丝路文化、草原文化、农耕文化等在此交融，留下哈密维吾尔族刺绣、白杨沟佛寺遗址、白杨河汉唐古城等文化遗"
-   ],
-   "url": "http://www.news.cn/travel/20261207/49c77007f7184855a6ad4be1f35bf0ff/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261207/49c77007f7184855a6ad4be1f35bf0ff/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "na3a75c6ff3",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 52,
-   "pick": false,
-   "title": "携程全球合作伙伴峰会在悉尼举行 聚焦亚太旅游合作与中国入境游市场",
-   "sum": "2026携程集团全球合作伙伴峰会19日在澳大利亚悉尼举行。与会人士表示，亚太地区旅游往来密切，中国入境旅游市场持续增长，为区域旅游合作和中国旅游企业拓展国际客源带来机遇。通过加强市场对接、完善产品和服务、运用数字化工具，旅游企业有望吸引更多海外游客深入中国各地。 携程集团副总裁秦静在接受记者采访时表…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "2026携程集团全球合作伙伴峰会19日在澳大利亚悉尼举行。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "2026携程集团全球合作伙伴峰会19日在澳大利亚悉尼举行。",
-    "与会人士表示，亚太地区旅游往来密切，中国入境旅游市场持续增长，为区域旅游合作和中国旅游企业拓展国际客源带来机遇。",
-    "通过加强市场对接、完善产品和服务、运用数字化工具，旅游企业有望吸引更多海外游客深入中国各地。",
-    "携程集团副总裁秦静在接受记者采访时表示，澳大利亚是中国重要的旅游客源市场。",
-    "中"
-   ],
-   "url": "http://www.news.cn/travel/20261120/052df9cdb4e841ddb7600bc4174459c1/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261120/052df9cdb4e841ddb7600bc4174459c1/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n707a16c5f4",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 63,
-   "pick": false,
-   "title": "阿瓦提县亮相《300秒看家乡》：雪水滋棉海 沃野织锦绣",
-   "sum": "近日，新疆阿克苏地区阿瓦提县委书记陈斌走进新华网《300秒看家乡》节目，带领观众沉浸式体验这座塔里木河源头、刀郎文化的独特魅力，全面展现阿瓦提县在棉花产业、文化传承及农工旅融合发展等方面的生动实践。 阿瓦提静卧于天山南麓、塔克拉玛干沙漠北缘，是塔里木河源头之地，也是全国长绒棉核心产区。当地属典型温带…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "近日，新疆阿克苏地区阿瓦提县委书记陈斌走进新华网《300秒看家乡》节目，带领观众沉浸式体验这座塔里木河源头、刀郎文化的独特魅力，全面展现阿瓦提县在棉花产业、文化传承及农工旅融合发展等方面的生动实践。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "近日，新疆阿克苏地区阿瓦提县委书记陈斌走进新华网《300秒看家乡》节目，带领观众沉浸式体验这座塔里木河源头、刀郎文化的独特魅力，全面展现阿瓦提县在棉花产业、文化传承及农工旅融合发展等方面的生动实践。",
-    "阿瓦提静卧于天山南麓、塔克拉玛干沙漠北缘，是塔里木河源头之地，也是全国长绒棉核心产区。",
-    "当地属典型温带大陆性气候，全年日照超3000小时，昼夜"
-   ],
-   "url": "http://www.news.cn/travel/20261120/bccaa80886da4cd6be5b08a10e587a6f/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261120/bccaa80886da4cd6be5b08a10e587a6f/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n6aa3ebbac5",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 70,
-   "pick": false,
-   "title": "昭苏县亮相《300秒看家乡》：天马踏云雪原阔 花海连天四季歌",
-   "sum": "近日，新疆伊犁哈萨克自治州昭苏县县委副书记、县长海拉提·阿里木走进新华网《300秒看家乡》节目，带领观众沉浸式体验“牧歌昭苏、天马故乡”的独特魅力，全面展现昭苏县在生态旅游、文化传承、能源资源及产业发展等方面的生动实践。 雪原花海的美好邀约。昭苏年均气温4.0℃，春秋相连、冬长无夏，是避暑胜地。夏塔…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "近日，新疆伊犁哈萨克自治州昭苏县县委副书记、县长海拉提·阿里木走进新华网《300秒看家乡》节目，带领观众沉浸式体验“牧歌昭苏、天马故乡”的独特魅力，全面展现昭苏县在生态旅游、文化传承、能源资源及产业发展等方面的生动实践。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "近日，新疆伊犁哈萨克自治州昭苏县县委副书记、县长海拉提·阿里木走进新华网《300秒看家乡》节目，带领观众沉浸式体验“牧歌昭苏、天马故乡”的独特魅力，全面展现昭苏县在生态旅游、文化传承、能源资源及产业发展等方面的生动实践。",
-    "雪原花海的美好邀约。",
-    "昭苏年均气温4.0℃，春秋相连、冬长无夏，是避暑胜地。",
-    "夏塔古道千年回响，木扎尔特冰川直入云霄，玉湖"
-   ],
-   "url": "http://www.news.cn/travel/20261119/b8edd36b2ba545149460f7d5f8659b05/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261119/b8edd36b2ba545149460f7d5f8659b05/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n2fe68be96c",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 63,
-   "pick": false,
-   "title": "浦北县亮相《300秒看家乡》：硒土育珍兴百业 古郡焕彩展新貌",
-   "sum": "近日，广西壮族自治区钦州市浦北县人民政府县长沈海涛走进新华网《300秒看家乡》节目，以“生态富硒、千年古郡、产业沃土”为主线，带领观众沉浸式体验这座北部湾畔生态宜居之城的独特魅力，全面展现浦北县在生态保护、文化传承及特色产业发展等方面的生动实践。 浦北全县森林覆盖率达64.6%，空气负氧离子每立方厘…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "近日，广西壮族自治区钦州市浦北县人民政府县长沈海涛走进新华网《300秒看家乡》节目，以“生态富硒、千年古郡、产业沃土”为主线，带领观众沉浸式体验这座北部湾畔生态宜居之城的独特魅力，全面展现浦北县在生态保护、文化传承及特色产业发展等方面的生动实践。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "近日，广西壮族自治区钦州市浦北县人民政府县长沈海涛走进新华网《300秒看家乡》节目，以“生态富硒、千年古郡、产业沃土”为主线，带领观众沉浸式体验这座北部湾畔生态宜居之城的独特魅力，全面展现浦北县在生态保护、文化传承及特色产业发展等方面的生动实践。",
-    "浦北全县森林覆盖率达64.6%，空气负氧离子每立方厘米含量最高达5万个。",
-    "五皇山国家地质公园拥"
-   ],
-   "url": "http://www.news.cn/travel/20261117/9ba45878587e4f1bafc4ee1e74e99767/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261117/9ba45878587e4f1bafc4ee1e74e99767/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nd0015079ac",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 78,
-   "pick": true,
-   "title": "北上追雪南下避寒 元旦旅游年轻人唱主角",
-   "sum": "随着2027年元旦假期临近，北上追雪、南下避寒叠加特色跨年活动，文旅消费市场持续走热。在线平台数据显示，今冬元旦旅游呈现年轻人主导、本地化宅度假、演唱会经济等新特征。12月8日，一名小朋友（前右）在内蒙古呼伦贝尔市牙克石市凤凰山滑雪场滑雪。新华社记者 贝赫 摄 “雪假2.0”带火本地冰雪消费 今年“…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "随着2027年元旦假期临近，北上追雪、南下避寒叠加特色跨年活动，文旅消费市场持续走热。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "随着2027年元旦假期临近，北上追雪、南下避寒叠加特色跨年活动，文旅消费市场持续走热。",
-    "在线平台数据显示，今冬元旦旅游呈现年轻人主导、本地化宅度假、演唱会经济等新特征。",
-    "12月8日，一名小朋友（前右）在内蒙古呼伦贝尔市牙克石市凤凰山滑雪场滑雪。",
-    "新华社记者 贝赫 摄 “雪假2.0”带火本地冰雪消费 今年“雪假”升级进入2.0阶段，多地实行错峰放"
-   ],
-   "url": "http://www.news.cn/travel/20261218/a22adcc970714b6f95713f06d3ff70f9/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261218/a22adcc970714b6f95713f06d3ff70f9/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nd06cd49728",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 72,
-   "pick": false,
-   "title": "\"2026夜游经济发展大会\"求解夜游焕新提质之道",
-   "sum": "近日，由全联旅游业商会夜游经济专业委员会主办的“2026夜游经济发展大会”在北京召开。大会以“以文焕夜・向新求质”为主题，来自全国工商联、文化和旅游部的相关领导，文旅专家、演艺导演与制作人、景区负责人，以及夜游创意策划、内容创制、光影科技、工程建设、运营管理、产业投资等领域头部机构代表400多人齐聚…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "近日，由全联旅游业商会夜游经济专业委员会主办的“2026夜游经济发展大会”在北京召开。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "近日，由全联旅游业商会夜游经济专业委员会主办的“2026夜游经济发展大会”在北京召开。",
-    "大会以“以文焕夜・向新求质”为主题，来自全国工商联、文化和旅游部的相关领导，文旅专家、演艺导演与制作人、景区负责人，以及夜游创意策划、内容创制、光影科技、工程建设、运营管理、产业投资等领域头部机构代表400多人齐聚一堂，共探夜游经济转型跃升路径。",
-    "当前，"
-   ],
-   "url": "http://www.news.cn/travel/20261218/34b1776196a84278bacd711f00b2a0da/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261218/34b1776196a84278bacd711f00b2a0da/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n1b412163bc",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 81,
-   "pick": true,
-   "title": "全国铁路今年发送旅游旅客14.4亿人次",
-   "sum": "新华社北京12月17日电（记者叶昊鸣）记者17日从中国国家铁路集团有限公司获悉，今年以来全国铁路累计开行旅游列车3526列，同比增长23.8%，发送以旅游为主要目的的旅客14.4亿人次，占全国铁路总客流的34.3%。 国铁集团有关负责人介绍，近年来，国铁集团加快推动铁路文旅融合发展，持续强化旅游运力…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "新华社北京12月17日电（记者叶昊鸣）记者17日从中国国家铁路集团有限公司获悉，今年以来全国铁路累计开行旅游列车3526列，同比增长23.8%，发送以旅游为主要目的的旅客14.4亿人次，占全国铁路总客流的34.3%。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "新华社北京12月17日电（记者叶昊鸣）记者17日从中国国家铁路集团有限公司获悉，今年以来全国铁路累计开行旅游列车3526列，同比增长23.8%，发送以旅游为主要目的的旅客14.4亿人次，占全国铁路总客流的34.3%。",
-    "国铁集团有关负责人介绍，近年来，国铁集团加快推动铁路文旅融合发展，持续强化旅游运力保障，动态优化调整列车运行图，充分考虑旅"
-   ],
-   "url": "http://www.news.cn/travel/20261218/7bb6a850fd9d4a0199f5de58613dae1c/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261218/7bb6a850fd9d4a0199f5de58613dae1c/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "n1cd72afaf9",
-   "cat": "wenhua",
-   "src": "新华网旅游",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 71,
-   "pick": false,
-   "title": "文旅新探·冰雪游龙江｜奔赴冰雪：为了那点孩子气的向往",
-   "sum": "当40万立方米的冰从冰封江面被运到城市北岸，当一盏又一盏灯在冰砌的童话世界里亮起，第二十八届哈尔滨冰雪大世界12月16日如约敞开大门迎接八方来客。开园当天，来自世界各地的游客在125万平方米的园区里，欢天喜地，赴约冬日梦城。 人们为什么愿意在最冷的日子奔赴这里？ 一位每年都来冰雪大世界旅游的张女士说…",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "当40万立方米的冰从冰封江面被运到城市北岸，当一盏又一盏灯在冰砌的童话世界里亮起，第二十八届哈尔滨冰雪大世界12月16日如约敞开大门迎接八方来客。",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "当40万立方米的冰从冰封江面被运到城市北岸，当一盏又一盏灯在冰砌的童话世界里亮起，第二十八届哈尔滨冰雪大世界12月16日如约敞开大门迎接八方来客。",
-    "开园当天，来自世界各地的游客在125万平方米的园区里，欢天喜地，赴约冬日梦城。",
-    "人们为什么愿意在最冷的日子奔赴这里？",
-    "一位每年都来冰雪大世界旅游的张女士说，不只是为了看冰雕雪塑，是心里总留着一点"
-   ],
-   "url": "http://www.news.cn/travel/20261218/11cecf4528fa41b9bd9fe2223cb9cd7c/c.html",
-   "source_id": "xinhua_travel",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "news.cn",
-     "platform": "xinhua",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "http://www.news.cn/travel/20261218/11cecf4528fa41b9bd9fe2223cb9cd7c/c.html"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
-   "id": "nb2d66fc9df",
-   "cat": "canyin",
-   "src": "Jiemian.com",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 80,
-   "pick": true,
-   "title": "网红咖啡馆，终于开不下去了？",
-   "sum": "曾经排队两小时就为喝一杯“空间美学”的精致白领们不会想到，那个被誉为“中国精品咖啡黄埔军校”的Seesaw Coffee，最终会倒在供应商追债和法院破产清算的废墟中。 就在昨日，天眼查平台的一则信息震动了消费投资圈：昔日网红精品咖啡品牌Seesaw Coffee的运营主体——上海西舍咖啡有限公司，已…",
-   "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
-   "quote": "曾经排队两小时就为喝一杯“空间美学”的精致白领们不会想到，那个被誉为“中国精品咖啡黄埔军校”的Seesaw Coffee，最终会倒在供应商追债和法院破产清算的废墟中。",
-   "tags": [
-    "场景营造"
-   ],
-   "body": [
-    "曾经排队两小时就为喝一杯“空间美学”的精致白领们不会想到，那个被誉为“中国精品咖啡黄埔军校”的Seesaw Coffee，最终会倒在供应商追债和法院破产清算的废墟中。",
-    "就在昨日，天眼查平台的一则信息震动了消费投资圈：昔日网红精品咖啡品牌Seesaw Coffee的运营主体——上海西舍咖啡有限公司，已正式进入破产清算流程。",
-    "申请人包括上海琉璃"
-   ],
-   "url": "https://m.sohu.com/a/1035109890_121124625/",
-   "source_id": "search_cunka",
-   "tier": "search",
-   "verify": "verified",
-   "evidence": [
-    {
-     "source": "jiemian.com",
-     "platform": "jiemian.com",
-     "strong": false,
-     "tier": "search",
-     "via": "direct",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBEdmxwUWdCWkZtb2lqTWZ3Z1JSejE3TTloR1VjQzYxcXB3SHFMWTRNMnBlbFdjNkctb0psVkhsQm8zdWRhelBOLW1MdWEzTXhjdmM0VkxORGo?oc=5"
-    },
-    {
-     "source": "news.pedaily.cn",
-     "platform": "news.pedaily.cn",
-     "strong": false,
-     "tier": "search",
-     "via": "cross",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mdU9TTzBRVjhUOHZjck5qTVVNZFJTU2p6OGlBbkJaS3FhNlJUVk5qdHNxcmdOUzkxU0dKWmJ4TGo4blppMVl4bWgyT3ZYYmRUUC05Rm9R?oc=5"
-    },
-    {
-     "source": "sina.cn",
-     "platform": "sina",
-     "strong": false,
-     "via": "google_news",
-     "url": "https://www.sina.cn",
-     "title": "从网红“鸟”系咖啡馆里看“湖湾美学” - 手机新浪网"
     }
    ],
    "heat": "",
@@ -3210,42 +1218,6 @@
    "published": true
   },
   {
-   "id": "n0389edfa8e",
-   "cat": "wenhua",
-   "src": "上海市文化和旅游局",
-   "time": "22:43",
-   "date": "12-18",
-   "score": 64,
-   "pick": false,
-   "title": "最新！上海新增五家4A级、一家3A级旅游景区",
-   "sum": "最新！上海新增五家4A级、一家3A级旅游景区",
-   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
-   "quote": "最新！上海新增五家4A级、一家3A级旅游景区",
-   "tags": [
-    "文化赋能"
-   ],
-   "body": [
-    "最新！上海新增五家4A级、一家3A级旅游景区"
-   ],
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYy1ieWtRdDBvamQ5eWZxbnNvcDAwRWRSUmQ3X3FnbjVpWnFwNG1qS0lWTVNLT3dfQ1dUZDlqWmtiMGU5VTZ2dlpEX1R3SEhFUV9kRGk0XzBCZjZERXhnQ3RSeHotYWRpUDV4SE1zLThCeVE5TEd1WlJ2MWR3TVgySA?oc=5",
-   "source_id": "search_shouyi",
-   "tier": "official",
-   "verify": "official",
-   "evidence": [
-    {
-     "source": "whlyj.sh.gov.cn",
-     "platform": "whlyj.sh.gov.cn",
-     "strong": true,
-     "tier": "official",
-     "via": "direct",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYy1ieWtRdDBvamQ5eWZxbnNvcDAwRWRSUmQ3X3FnbjVpWnFwNG1qS0lWTVNLT3dfQ1dUZDlqWmtiMGU5VTZ2dlpEX1R3SEhFUV9kRGk0XzBCZjZERXhnQ3RSeHotYWRpUDV4SE1zLThCeVE5TEd1WlJ2MWR3TVgySA?oc=5"
-    }
-   ],
-   "heat": "",
-   "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
-  },
-  {
    "id": "ndc50467c50",
    "cat": "wenhua",
    "src": "中国日报网",
@@ -3320,12 +1292,48 @@
  ],
  "index": [
   {
+   "id": "nb64233a530",
+   "t": "北京：50个乡村“小而美”案例集中上线",
+   "s": "12月22日，北京市乡村“小而美”文旅业态供需对接会在门头沟区西马各庄村“只在此山·乡村美育馆”举办",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 54,
+   "date": "2026-12-22 18:23:20",
+   "h": "北京：50个乡村“小而美”案例集中上线 12月22日，北京市乡村“小而美”文旅业态供需对接会在门头沟区西马各庄村“只在此山·乡村美育馆”举办 品橙旅游 文化赋能 pinchain.com"
+  },
+  {
+   "id": "n452828a5b0",
+   "t": "农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家",
+   "s": "农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家",
+   "src": "中国宁波网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-22 18:23:20",
+   "h": "农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家 农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家 中国宁波网 文化赋能 cnnb.com.cn"
+  },
+  {
+   "id": "n161532df29",
+   "t": "高州古丁镇开展助农电商直播培训 把山里货卖向全国",
+   "s": "高州古丁镇开展助农电商直播培训 把山里货卖向全国",
+   "src": "茂名网",
+   "cat": "nongte",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 44,
+   "date": "2026-12-22 18:23:20",
+   "h": "高州古丁镇开展助农电商直播培训 把山里货卖向全国 高州古丁镇开展助农电商直播培训 把山里货卖向全国 茂名网 伴手礼 mm111.net"
+  },
+  {
    "id": "n909be7f73a",
    "t": "让展台有看点 让合作有落点——访海南省旅游投资集团有限公司副总经理聂晶",
    "s": "聚焦2026中国国际旅游交易会 让展台有看点 让合作有落点——访海南省旅游投资集团有限公司副总经理聂晶",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 51,
    "date": "2026-12-22 04:06:53",
@@ -3337,7 +1345,7 @@
    "s": "“强基焕新”让景区更美好·管理服务 从“被动应答”到“主动贴心”——喀什古城以细节暖巷陌",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-22 04:06:53",
@@ -3349,7 +1357,7 @@
    "s": "12月19日，北京欢乐谷闪耀欢禧节正式启幕，并将持续至2027年2月21日，历时65天。本次主题节庆将三类内容汇聚于同一座乐园之中：《喜羊羊与灰太狼》化为可游可玩的“羊村”，曾在科技展台上亮相的机器人成为与游客同台互动的“新员工”，盛唐灯火与南北非遗百戏铺成一条可以漫步的新春长街。 在北京加快建设全…",
    "src": "新华网旅游",
    "cat": "shouzuo",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 88,
    "date": "2026-12-22 04:06:53",
@@ -3361,7 +1369,7 @@
    "s": "新华社首尔12月21日电 记者手记｜从“中国游”到“中国购”——韩国人的消费新选项 新华社记者张粲 杨畅 每次赴华旅行前，韩国旅行博主张寿锡都会在中国电商平台挑选衣服，寄到即将入住的酒店，抵达后便能取货。“这样旅行时就不用专门腾出时间购物。”他说。 近来，“周五下班去中国”成为韩国社交媒体热议的一种…",
    "src": "新华网旅游",
    "cat": "minsu",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-22 04:06:53",
@@ -3373,7 +1381,7 @@
    "s": "用AI作弊被当场抓包是什么体验？澳大利亚纪录片导演在雄安替你试了。和数据大模型比做题、走进会“预判”的智慧楼宇、打卡智慧密集型科创园区，跟随他的脚步，一起看见未来之城的模样！",
    "src": "中新网",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 63,
    "date": "2026-12-22 04:06:53",
@@ -3418,14 +1426,14 @@
   {
    "id": "n8c74545e23",
    "t": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
-   "s": "{{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praiseText}} 收藏 微信 微博 QQ空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}}",
+   "s": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
    "src": "上观",
    "cat": "canyin",
    "pub": 1,
    "v": "verified",
-   "sc": 60,
+   "sc": 68,
    "date": "2026-12-22 04:06:53",
-   "h": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景 {{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praisetext}} 收藏 微信 微博 qq空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}} 上观 场景营造 shobserver.cn m.sohu.com m.bilibili.com"
+   "h": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景 上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景 上观 场景营造 shobserver.cn m.sohu.com m.bilibili.com"
   },
   {
    "id": "n65c5f7a573",
@@ -3529,7 +1537,7 @@
    "s": "新疆阿克苏邀游客“天山脚下过大年”",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-21 12:10:53",
@@ -3553,7 +1561,7 @@
    "s": "海南旅游志愿交流活动在文昌举办",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 49,
    "date": "2026-12-21 12:10:53",
@@ -3565,7 +1573,7 @@
    "s": "中新网拉萨12月21日电 (贡嘎来松)20日，象藏艺术学校毕业典礼在西藏自治区拉萨市西藏非遗博物馆举行。西藏非遗领域专家、艺术从业者齐聚现场，共同见证新一代唐卡传承人的学成时刻",
    "src": "中新网文化",
    "cat": "shouzuo",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 74,
    "date": "2026-12-21 12:10:53",
@@ -3625,7 +1633,7 @@
    "s": "2026广东文旅消费新业态品牌交流会17日下午在广州中山纪念堂举行。活动围绕“粤式新潮流”品牌培育工作，交流推广全省文旅消费新业态发展经验",
    "src": "品橙旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "verified",
    "sc": 87,
    "date": "2026-12-21 12:10:53",
@@ -3637,7 +1645,7 @@
    "s": "与金门隔海相望、最近距离仅3公里的厦门翔安机场，拟于一个月后投入运营。“一个机场、两地共用”的厦金合作共建共用基础设施新模式即将开启，金门乡亲有期待，更多旅客也将因之受益",
    "src": "品橙旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "verified",
    "sc": 66,
    "date": "2026-12-21 12:10:53",
@@ -3733,7 +1741,7 @@
    "s": "上海是中国共产党的诞生地，在中国革命史上有着举足轻重的地位。近年来，按照上海市委、市政府要求，以大力弘扬“红色文化”为指引，上海红色旅游各项建设与发展取得了令人瞩目的成就。 2018年，上海在全市层面制定了《上海市红色旅游发展三年行动计划（2018——2020）》，要求进一步提升红色旅游景区（点）基…",
    "src": "上海市文化和旅游局",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 52,
    "date": "2026-12-21 12:10:53",
@@ -3781,7 +1789,7 @@
    "s": "天津推动建设特色鲜明的文旅目的地",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-21 02:30:17",
@@ -3793,7 +1801,7 @@
    "s": "新华社太原12月20日电 题：冰雪运动点燃黄土高原文旅新热潮 新华社记者刘扬涛 一场冬雪降临山阴县，将古长城装点得银装素裹。一旁的广武国际滑雪场里人声鼎沸，海拔1000多米的雪道上，滑雪爱好者们尽情驰骋，享受从长城脚下俯冲而下的快意。 位于山西省朔州市山阴县的广武国际滑雪场背靠明长城广武段、面朝桑干…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 64,
    "date": "2026-12-21 02:30:17",
@@ -3805,7 +1813,7 @@
    "s": "新华社北京12月20日电 题：世遗焕彩 一园千面——颐和园保护性修缮续文脉 新华社记者陈芳、王君璐、杨淑君 冬日的颐和园，苏州街焕新开街了。 从北宫门进园，登上三孔石桥往两侧望，后溪河穿街而过，两岸建筑灰瓦朱红。历经765天保护性修缮，这条始建于清乾隆年间的皇家宫市以“一水两街”的经典格局焕新登场—…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-21 02:30:17",
@@ -3865,7 +1873,7 @@
    "s": "“千里山海 自在威海”康养旅游对接会暨“最威海是环翠”冬游主题活动举行——百余名旅行商齐聚威海 共拓康养文旅新蓝海",
    "src": "威海新闻网",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 68,
    "date": "2026-12-21 02:30:17",
@@ -3889,7 +1897,7 @@
    "s": "湖南部分地区大到暴雪 多家旅游景区临时闭园",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 64,
    "date": "2026-12-20 16:23:34",
@@ -3901,7 +1909,7 @@
    "s": "近日，按照工业和信息化部6G创新发展部省协同试点工作要求，电信运营商、电信设备商联合生产制造企业在湖北武汉启动6G工业场景技术试验，探索新一代通信网在工业领域的应用方向",
    "src": "中新网",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 75,
    "date": "2026-12-20 16:23:34",
@@ -3913,7 +1921,7 @@
    "s": "中新网珠海12月20日电 (记者 王坚)《莲成一家》横琴巡演音乐会社区专场19日走进澳门街坊会联合总会广东办事处横琴综合服务中心，面向当地社区周边居民开展公益惠民演出",
    "src": "中新网文化",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-20 16:23:34",
@@ -3925,7 +1933,7 @@
    "s": "“拼布手艺”带火乡村",
    "src": "人民日报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-20 16:23:34",
@@ -3973,7 +1981,7 @@
    "s": "中新网南宁12月20日电(林洁琪 张广权)广西壮族自治区文化和旅游厅20日介绍，以“广宁—广西：齐聚一堂 共放异彩”为主题的2026年越南广宁—中国广西文艺晚会近日在越南广宁市规划会展中心举行",
    "src": "中新网文化",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 51,
    "date": "2026-12-20 10:30:29",
@@ -3985,7 +1993,7 @@
    "s": "中新网北京12月20日电 (记者 应妮)中华诗教年度成果发布暨第二届中华诗词美育大赛启动仪式19日在京举行。活动以“诗润山河，美启新程”为主题，助力诗教在校园、公益、文旅的场景中持续生长，让更多青少年在诗词中涵养精神底色",
    "src": "中新网文化",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 63,
    "date": "2026-12-20 10:30:29",
@@ -3997,7 +2005,7 @@
    "s": "中新网北京12月20日电 (记者 高凯)由爱乐汇运营的阿根廷马科斯·阿亚拉探戈舞团全新舞剧《探戈·魅影暗舞2：布宜诺斯艾利斯》日前在五棵松·爱乐汇艺术空间·都市剧场完成北京首演",
    "src": "中新网文化",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 63,
    "date": "2026-12-20 10:30:29",
@@ -4009,7 +2017,7 @@
    "s": "中新网长沙12月20日电 第三届芙蓉文学双年榜·芙蓉文学盛典19日晚在长沙举行。20部上榜作品，从县城到异域，从乡土到都市，内核都直指“人在时代里怎样生活”",
    "src": "中新网文化",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-20 10:30:29",
@@ -4021,7 +2029,7 @@
    "s": "中新网重庆12月20日电(记者 肖江川)19日晚，重庆武隆入境游客“双破百”颁奖签约仪式在重庆市规划展览馆举行。武隆作为重庆市唯一旅游国际化试点区县，持续深耕国际客源市场，入境旅游接待量大幅攀升。截至目前，武隆景区今年接待境外游客突破109万人次，客源国家和地区达133个，吸引力从东南亚地区辐射至全…",
    "src": "中新网文化",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 71,
    "date": "2026-12-20 10:30:29",
@@ -4033,7 +2041,7 @@
    "s": "新疆旅游，玩法更多（新视窗）",
    "src": "人民日报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 63,
    "date": "2026-12-20 10:30:29",
@@ -4153,7 +2161,7 @@
    "s": "中新网百色12月19日电 题：广西百色粤剧传承人：一个观众也要演 一米舞台也要唱",
    "src": "中新网文化",
    "cat": "shouzuo",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-19 16:07:35",
@@ -4537,7 +2545,7 @@
    "s": "烟台苹果主题特色街区，依托当地传统名优土特产，立足于刺激消费、扩大内需，采取不同于外地城市打造“网红”的手法，在激发城乡互动、农旅融合上发力，也客观地推动了旅游业态焕新和转型发展",
    "src": "品橙旅游",
    "cat": "nongte",
-   "pub": 1,
+   "pub": 0,
    "v": "verified",
    "sc": 79,
    "date": "2026-12-18 23:40:50",
@@ -4645,7 +2653,7 @@
    "s": "初冬时节，荣耀相聚。2026中国酒店名人堂颁奖典礼在中瑞酒店管理学院举行。300余位行业领袖、酒店高管、院校专家与师生代表齐聚现场，超5000人次线上观众通过学院视频号观看直播，共同见证行业功勋人物入堂。 众望所归，2026年入选名人堂的行业功勋人物有三位：希尔顿集团大中华区及蒙古总裁钱进，中国旅游…",
    "src": "闻旅派",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "verified",
    "sc": 60,
    "date": "2026-12-18 23:40:50",
@@ -4993,7 +3001,7 @@
    "s": "展览由文化和旅游部艺术司、浙江省文化广电和旅游厅、杭州市委宣传部、中国美术学院共同承办，将持续至2027年2月",
    "src": "文化和旅游部",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 49,
    "date": "2026-12-18 22:43:09",
@@ -5065,7 +3073,7 @@
    "s": "近期，各地深入推进“纠治旅游行业导游乱象、强制消费等问题”集中整治，严厉打击虚假宣传、强迫购物等严重侵害旅游者权益的违法违规行为，并将有关企业依法依规认定为文化和旅游市场严重失信主体。为加强警示、形成震慑，文化和旅游部选取了部分严重失信主体典型名单，现予以公布。 一、贵州盛世优途旅行社有限公司（统一…",
    "src": "文化和旅游部",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 52,
    "date": "2026-12-18 22:43:09",
@@ -5077,7 +3085,7 @@
    "s": "2026年3月以来，各地文化和旅游部门、文化市场综合执法机构持续推进“纠治旅游行业导游乱象、强制消费等问题”集中整治工作，从严查处旅游市场强制消费等违法违规行为，进一步规范旅游市场秩序。为发挥典型案件警示震慑作用，文化和旅游部选取了部分典型案例，现予以公布",
    "src": "文化和旅游部",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 70,
    "date": "2026-12-18 22:43:09",
@@ -5089,7 +3097,7 @@
    "s": "11月6日，第九届中国非物质文化遗产博览会在重庆市开幕。文化和旅游部副部长、国家文物局局长饶权，重庆市人民政府市长陈新武、副市长吴树林出席开幕式。 观众在非遗特色演艺汇欣赏金山吹打表演 本届非博会由文化和旅游部主办，以“保护传承非遗 共享美好生活”为主题，汇聚全国各地890余个非遗项目、930余位传…",
    "src": "文化和旅游部",
    "cat": "shouzuo",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 69,
    "date": "2026-12-18 22:43:09",
@@ -5185,7 +3193,7 @@
    "s": "聚焦2026中国国际旅游交易会 精彩旅交会 多彩中国游",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 51,
    "date": "2026-12-18 22:43:09",
@@ -5197,7 +3205,7 @@
    "s": "“铁旅融合·乐游中国”品牌发布",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-18 22:43:09",
@@ -5209,7 +3217,7 @@
    "s": "《2026中国旅游业发展报告》在武汉发布 全国旅游业迈入质效提升新周期",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 51,
    "date": "2026-12-18 22:43:09",
@@ -5221,7 +3229,7 @@
    "s": "发挥骨干作用 完善现代旅游业体系 ——专家学者和旅游集团负责人谈旅游强国建设",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-18 22:43:09",
@@ -5233,7 +3241,7 @@
    "s": "奋进强国路 阔步新征程 全岛封关运作一周年 海南国际旅游消费中心建设加速",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 71,
    "date": "2026-12-18 22:43:09",
@@ -5245,7 +3253,7 @@
    "s": "内蒙古克什克腾旗整治旅游市场乱象",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-18 22:43:09",
@@ -5257,7 +3265,7 @@
    "s": "黑龙江加快建设文化旅游强省",
    "src": "中国旅游报",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 57,
    "date": "2026-12-18 22:43:09",
@@ -5269,7 +3277,7 @@
    "s": "广西壮族自治区玉林市容县人民政府县长李金星走进《300秒看家乡》节目，带领观众沉浸式体验这座岭南古郡、千年侨乡的独特魅力。《300秒看家乡》公益活动通过邀请发展具有新亮点、新成就和新经验的地方领导参与节目录制，推介家乡之美，助推文旅产业高质量发展。 【纠错】",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 76,
    "date": "2026-12-18 22:43:09",
@@ -5281,7 +3289,7 @@
    "s": "新疆和田地区民丰县委书记主海峰走进《300秒看家乡》节目，以“千年秘境、丝路画廊、兴业热土”为主线，带领观众沉浸式体验这座古丝绸之路南道核心重镇的独特魅力。《300秒看家乡》公益活动通过邀请发展具有新亮点、新成就和新经验的地方领导参与节目录制，推介家乡之美，助推文旅产业高质量发展。 【纠错】",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 76,
    "date": "2026-12-18 22:43:09",
@@ -5293,7 +3301,7 @@
    "s": "近日，新疆维吾尔自治区哈密市伊州区委副书记、区长亚迪卡尔·吐尔洪走进新华网《300秒看家乡》节目，以“文脉赓续、左公风骨、山川旖旎、千年瓜韵、兴业潮起”为主线，带领观众沉浸式体验这座东疆门户、丝路古城的独特魅力。 伊州之名承载千年丝路记忆，丝路文化、草原文化、农耕文化等在此交融，留下哈密维吾尔族刺绣…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 63,
    "date": "2026-12-18 22:43:09",
@@ -5305,7 +3313,7 @@
    "s": "2026携程集团全球合作伙伴峰会19日在澳大利亚悉尼举行。与会人士表示，亚太地区旅游往来密切，中国入境旅游市场持续增长，为区域旅游合作和中国旅游企业拓展国际客源带来机遇。通过加强市场对接、完善产品和服务、运用数字化工具，旅游企业有望吸引更多海外游客深入中国各地。 携程集团副总裁秦静在接受记者采访时表…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 52,
    "date": "2026-12-18 22:43:09",
@@ -5317,7 +3325,7 @@
    "s": "近日，新疆阿克苏地区阿瓦提县委书记陈斌走进新华网《300秒看家乡》节目，带领观众沉浸式体验这座塔里木河源头、刀郎文化的独特魅力，全面展现阿瓦提县在棉花产业、文化传承及农工旅融合发展等方面的生动实践。 阿瓦提静卧于天山南麓、塔克拉玛干沙漠北缘，是塔里木河源头之地，也是全国长绒棉核心产区。当地属典型温带…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 63,
    "date": "2026-12-18 22:43:09",
@@ -5329,7 +3337,7 @@
    "s": "近日，新疆伊犁哈萨克自治州昭苏县县委副书记、县长海拉提·阿里木走进新华网《300秒看家乡》节目，带领观众沉浸式体验“牧歌昭苏、天马故乡”的独特魅力，全面展现昭苏县在生态旅游、文化传承、能源资源及产业发展等方面的生动实践。 雪原花海的美好邀约。昭苏年均气温4.0℃，春秋相连、冬长无夏，是避暑胜地。夏塔…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 70,
    "date": "2026-12-18 22:43:09",
@@ -5341,7 +3349,7 @@
    "s": "近日，广西壮族自治区钦州市浦北县人民政府县长沈海涛走进新华网《300秒看家乡》节目，以“生态富硒、千年古郡、产业沃土”为主线，带领观众沉浸式体验这座北部湾畔生态宜居之城的独特魅力，全面展现浦北县在生态保护、文化传承及特色产业发展等方面的生动实践。 浦北全县森林覆盖率达64.6%，空气负氧离子每立方厘…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 63,
    "date": "2026-12-18 22:43:09",
@@ -5353,7 +3361,7 @@
    "s": "随着2027年元旦假期临近，北上追雪、南下避寒叠加特色跨年活动，文旅消费市场持续走热。在线平台数据显示，今冬元旦旅游呈现年轻人主导、本地化宅度假、演唱会经济等新特征。12月8日，一名小朋友（前右）在内蒙古呼伦贝尔市牙克石市凤凰山滑雪场滑雪。新华社记者 贝赫 摄 “雪假2.0”带火本地冰雪消费 今年“…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 78,
    "date": "2026-12-18 22:43:09",
@@ -5365,7 +3373,7 @@
    "s": "近日，由全联旅游业商会夜游经济专业委员会主办的“2026夜游经济发展大会”在北京召开。大会以“以文焕夜・向新求质”为主题，来自全国工商联、文化和旅游部的相关领导，文旅专家、演艺导演与制作人、景区负责人，以及夜游创意策划、内容创制、光影科技、工程建设、运营管理、产业投资等领域头部机构代表400多人齐聚…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 72,
    "date": "2026-12-18 22:43:09",
@@ -5377,7 +3385,7 @@
    "s": "新华社北京12月17日电（记者叶昊鸣）记者17日从中国国家铁路集团有限公司获悉，今年以来全国铁路累计开行旅游列车3526列，同比增长23.8%，发送以旅游为主要目的的旅客14.4亿人次，占全国铁路总客流的34.3%。 国铁集团有关负责人介绍，近年来，国铁集团加快推动铁路文旅融合发展，持续强化旅游运力…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 81,
    "date": "2026-12-18 22:43:09",
@@ -5389,7 +3397,7 @@
    "s": "当40万立方米的冰从冰封江面被运到城市北岸，当一盏又一盏灯在冰砌的童话世界里亮起，第二十八届哈尔滨冰雪大世界12月16日如约敞开大门迎接八方来客。开园当天，来自世界各地的游客在125万平方米的园区里，欢天喜地，赴约冬日梦城。 人们为什么愿意在最冷的日子奔赴这里？ 一位每年都来冰雪大世界旅游的张女士说…",
    "src": "新华网旅游",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 71,
    "date": "2026-12-18 22:43:09",
@@ -5449,7 +3457,7 @@
    "s": "曾经排队两小时就为喝一杯“空间美学”的精致白领们不会想到，那个被誉为“中国精品咖啡黄埔军校”的Seesaw Coffee，最终会倒在供应商追债和法院破产清算的废墟中。 就在昨日，天眼查平台的一则信息震动了消费投资圈：昔日网红精品咖啡品牌Seesaw Coffee的运营主体——上海西舍咖啡有限公司，已…",
    "src": "Jiemian.com",
    "cat": "canyin",
-   "pub": 1,
+   "pub": 0,
    "v": "verified",
    "sc": 80,
    "date": "2026-12-18 22:43:09",
@@ -5713,7 +3721,7 @@
    "s": "最新！上海新增五家4A级、一家3A级旅游景区",
    "src": "上海市文化和旅游局",
    "cat": "wenhua",
-   "pub": 1,
+   "pub": 0,
    "v": "official",
    "sc": 64,
    "date": "2026-12-18 22:43:09",
@@ -5829,7 +3837,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-22 04:06:53",
+  "at": "2026-12-22 18:23:20",
   "date": "2026-12-22",
   "sources": [
    {
@@ -5934,7 +3942,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_minsu",
@@ -6070,7 +4078,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 1
    },
    {
     "id": "search_kangyang",
@@ -6086,7 +4094,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_xhs_cun",
@@ -6102,7 +4110,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_douyin_life",
@@ -6190,7 +4198,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 4
    },
    {
     "id": "baidu_hot",
@@ -6225,25 +4233,22 @@
     "count": 40
    }
   ],
-  "rawAll": 407,
-  "rawNew": 157,
-  "analyzed": 11,
-  "duplicates": 146,
-  "published": 6,
-  "held": 5,
-  "added": 11,
-  "verifyCalls": 6,
+  "rawAll": 405,
+  "rawNew": 154,
+  "analyzed": 3,
+  "duplicates": 151,
+  "published": 0,
+  "held": 3,
+  "added": 3,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 5,
-   "single_source": 5,
-   "verified": 1
+   "single_source": 3
   },
   "byTier": {
-   "official": 5,
-   "industry": 3,
-   "search": 3
+   "industry": 1,
+   "search": 2
   },
-  "seconds": 494.4
+  "seconds": 222.4
  }
 }

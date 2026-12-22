@@ -1,7 +1,118 @@
 {
  "version": 1,
- "updatedAt": "2026-12-22 04:06:53",
+ "updatedAt": "2026-12-22 18:23:20",
  "items": [
+  {
+   "id": "nb64233a530",
+   "cat": "wenhua",
+   "src": "品橙旅游",
+   "time": "18:23",
+   "date": "12-22",
+   "score": 54,
+   "pick": false,
+   "title": "北京：50个乡村“小而美”案例集中上线",
+   "sum": "12月22日，北京市乡村“小而美”文旅业态供需对接会在门头沟区西马各庄村“只在此山·乡村美育馆”举办",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "12月22日，北京市乡村“小而美”文旅业态供需对接会在门头沟区西马各庄村“只在此山·乡村美育馆”举办。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "12月22日，北京市乡村“小而美”文旅业态供需对接会在门头沟区西马各庄村“只在此山·乡村美育馆”举办。"
+   ],
+   "url": "https://www.pinchain.com/article/354383",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2026-12-22",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354383"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-22 18:23:20",
+   "published": false
+  },
+  {
+   "id": "n452828a5b0",
+   "cat": "wenhua",
+   "src": "中国宁波网",
+   "time": "18:23",
+   "date": "12-22",
+   "score": 48,
+   "pick": false,
+   "title": "农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家",
+   "sum": "农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "农家书屋成乡村文化会客厅！宁波文化特派员，让书香安家"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDhlWjFOSXJNalNYeEdYQ0twc2xSZGt0ZVVHZHhGV1d2NTJGT282QXBjZVFJRHR3LWM2UjZ2LXFHSXFBaURwbFNpN05OSl92SHc1R3RxaGVaZ1NWdGhZX1R5TGd5N1B1VllWa1JOWS0xdVJUZVI5akwyVC1RSi1xdTJBX3l1dXc2NEpzV2FjaWN1Z3c?oc=5",
+   "source_id": "search_minsu",
+   "tier": "search",
+   "sdate": "2026-12-21",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "cnnb.com.cn",
+     "platform": "cnnb.com.cn",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDhlWjFOSXJNalNYeEdYQ0twc2xSZGt0ZVVHZHhGV1d2NTJGT282QXBjZVFJRHR3LWM2UjZ2LXFHSXFBaURwbFNpN05OSl92SHc1R3RxaGVaZ1NWdGhZX1R5TGd5N1B1VllWa1JOWS0xdVJUZVI5akwyVC1RSi1xdTJBX3l1dXc2NEpzV2FjaWN1Z3c?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-22 18:23:20",
+   "published": false
+  },
+  {
+   "id": "n161532df29",
+   "cat": "nongte",
+   "src": "茂名网",
+   "time": "18:23",
+   "date": "12-22",
+   "score": 44,
+   "pick": false,
+   "title": "高州古丁镇开展助农电商直播培训 把山里货卖向全国",
+   "sum": "高州古丁镇开展助农电商直播培训 把山里货卖向全国",
+   "why": "跟农产品变现和伴手礼有关，可参考其定价、包装与销售路径。",
+   "quote": "高州古丁镇开展助农电商直播培训 把山里货卖向全国",
+   "tags": [
+    "伴手礼"
+   ],
+   "body": [
+    "高州古丁镇开展助农电商直播培训 把山里货卖向全国"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JdTg0UnV3S0ppMnRpM1p4YmllbnBER2RxZUc5dXNSR3loQmloME9SR0ZyelYtcUxjaW5qSjdOQmdiUDhFOEVYTU5uN3QwdzdVTVhXSjFnV284NTA?oc=5",
+   "source_id": "search_techan",
+   "tier": "search",
+   "sdate": "2026-12-22",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "mm111.net",
+     "platform": "mm111.net",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JdTg0UnV3S0ppMnRpM1p4YmllbnBER2RxZUc5dXNSR3loQmloME9SR0ZyelYtcUxjaW5qSjdOQmdiUDhFOEVYTU5uN3QwdzdVTVhXSjFnV284NTA?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-22 18:23:20",
+   "published": false
+  },
   {
    "id": "n909be7f73a",
    "cat": "wenhua",
@@ -37,7 +148,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "neca66cad23",
@@ -74,7 +186,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "ndf79adbb6e",
@@ -113,7 +226,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n124f360b56",
@@ -154,7 +268,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n911ee6b146",
@@ -193,7 +308,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-22 04:06:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nd47b63ec8f",
@@ -333,17 +449,17 @@
    "src": "上观",
    "time": "04:06",
    "date": "12-22",
-   "score": 60,
+   "score": 68,
    "pick": false,
    "title": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
-   "sum": "{{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praiseText}} 收藏 微信 微博 QQ空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}}",
+   "sum": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
    "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
-   "quote": "{{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praiseText}} 收藏 微信 微博 QQ空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}}",
+   "quote": "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景",
    "tags": [
     "场景营造"
    ],
    "body": [
-    "{{customattr}} 【原创】未经正式授权严禁转载本文，侵权必究 {{praiseText}} 收藏 微信 微博 QQ空间 作者 {{name}} {{organizename}} {{departname}} {{detail}} 更多内容 {{title}} {{summary}}"
+    "上海人为什么喜欢去乡村喝咖啡？很多人竟然不是为了风景"
    ],
    "url": "https://www.shobserver.cn/staticsg/res/html/web/newsDetail.html?id=1230433&sid=200",
    "source_id": "search_cunka",
@@ -733,7 +849,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nd97f780574",
@@ -807,7 +924,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n284098df63",
@@ -845,7 +963,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n78c0097509",
@@ -1090,7 +1209,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "na53a32cd6f",
@@ -1136,7 +1256,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nfb6feba992",
@@ -1471,7 +1592,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 12:10:53",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n515eed2fa9",
@@ -1619,7 +1741,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "na94f44ddbd",
@@ -1658,7 +1781,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n9a3d82e333",
@@ -1697,7 +1821,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n64123fd5ae",
@@ -1958,7 +2083,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-21 02:30:17",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nb9b62abb9e",
@@ -2032,7 +2158,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n6451203929",
@@ -2069,7 +2196,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n7043c134c6",
@@ -2106,7 +2234,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n0f55683918",
@@ -2143,7 +2272,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 16:23:34",
-   "published": true
+   "published": false,
+   "unpub": "stale_source"
   },
   {
    "id": "nb1245197ba",
@@ -2299,7 +2429,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "ne2ccec57f2",
@@ -2337,7 +2468,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n10842a1c9d",
@@ -2374,7 +2506,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "ne4e8799961",
@@ -2412,7 +2545,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n53369d9bd4",
@@ -2451,7 +2585,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n4323fd8600",
@@ -2488,7 +2623,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-20 10:30:29",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n276343918b",
@@ -2916,7 +3052,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-19 16:07:35",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nc454a4f1ac",
@@ -4247,7 +4384,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 23:40:50",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n8897c35785",
@@ -4695,7 +4833,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 23:40:50",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n0a63a59e98",
@@ -5889,7 +6028,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n2d61e2e3db",
@@ -6119,7 +6259,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n6302fbf0c1",
@@ -6156,7 +6297,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nf992dbd76f",
@@ -6194,7 +6336,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n2dda2bce74",
@@ -6496,7 +6639,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nccb2932239",
@@ -6532,7 +6676,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n940095b8b0",
@@ -6568,7 +6713,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n9f90ce023e",
@@ -6604,7 +6750,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nf416b11d65",
@@ -6640,7 +6787,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n64ee260ce9",
@@ -6676,7 +6824,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nd3ef0ee2ff",
@@ -6712,7 +6861,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n402d5b93fa",
@@ -6750,7 +6900,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n2d7f3982ce",
@@ -6788,7 +6939,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nbc5f1689d4",
@@ -6825,7 +6977,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "na3a75c6ff3",
@@ -6865,7 +7018,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n707a16c5f4",
@@ -6903,7 +7057,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n6aa3ebbac5",
@@ -6942,7 +7097,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n2fe68be96c",
@@ -6980,7 +7136,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nd0015079ac",
@@ -7019,7 +7176,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "nd06cd49728",
@@ -7057,7 +7215,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n1b412163bc",
@@ -7094,7 +7253,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n1cd72afaf9",
@@ -7133,7 +7293,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "n4102b13396",
@@ -7347,7 +7508,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "ne3114dc7d3",
@@ -8223,7 +8385,8 @@
    ],
    "heat": "",
    "fetchedAt": "2026-12-18 22:43:09",
-   "published": true
+   "published": false,
+   "unpub": "irrelevant"
   },
   {
    "id": "ndc50467c50",
@@ -13637,6 +13800,421 @@
     "search": 3
    },
    "seconds": 494.4
+  },
+  {
+   "at": "2026-12-22 18:23:20",
+   "date": "2026-12-22",
+   "sources": [
+    {
+     "id": "mct_yw",
+     "name": "文化和旅游部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "moa_zwdt",
+     "name": "农业农村部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "gov_yaowen",
+     "name": "中国政府网",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 7
+    },
+    {
+     "id": "ctnews",
+     "name": "中国旅游报",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "xinhua_travel",
+     "name": "新华网旅游",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "chinanews",
+     "name": "中新网",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "chinanews_culture",
+     "name": "中新网文化",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "traveldaily",
+     "name": "旅业网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "pinchain",
+     "name": "品橙旅游",
+     "tier": "industry",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "wenlvpai",
+     "name": "闻旅派",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "tripvivid",
+     "name": "执惠",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 7
+    },
+    {
+     "id": "canyin88",
+     "name": "红餐网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_cunka",
+     "name": "村咖 主理人",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_minsu",
+     "name": "民宿经营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_nongjia",
+     "name": "农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_banshouli",
+     "name": "伴手礼",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_feiyi",
+     "name": "非遗工坊",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_yanxue",
+     "name": "乡村研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_luying",
+     "name": "乡村露营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_xiaoyuan",
+     "name": "小院经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 1
+    },
+    {
+     "id": "search_xiangcun",
+     "name": "乡村文旅案例",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_cunji",
+     "name": "村集村晚",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_cunwei",
+     "name": "村味美食",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_shouyi",
+     "name": "手作体验",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_yejing",
+     "name": "乡村夜经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_laowu",
+     "name": "老屋改造",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_zhuli",
+     "name": "返乡创业",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_techan",
+     "name": "农特电商",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_jieqing",
+     "name": "乡村节庆",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_qinzi",
+     "name": "亲子研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 1
+    },
+    {
+     "id": "search_kangyang",
+     "name": "乡村康养",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping",
+     "name": "乡村小店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_xhs_cun",
+     "name": "小红书·乡村种草",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_xhs_topic",
+     "name": "小红书·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_douyin_life",
+     "name": "抖音·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_douyin_tg",
+     "name": "抖音·团购探店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 1
+    },
+    {
+     "id": "search_local_life",
+     "name": "本地生活·美团民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_local_tandian",
+     "name": "本地生活·点评榜单",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_meituan_site",
+     "name": "美团·民宿攻略",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_meituan_njl",
+     "name": "美团·农家乐采摘",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_meituan_feiyi",
+     "name": "美团·非遗民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_douyin_site",
+     "name": "抖音·民宿打卡",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_njc",
+     "name": "抖音·农家菜",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_ly",
+     "name": "抖音·露营地",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping_site",
+     "name": "点评·农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "baidu_hot",
+     "name": "百度热搜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 30
+    },
+    {
+     "id": "toutiao_hot",
+     "name": "头条热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    },
+    {
+     "id": "douyin_hot",
+     "name": "抖音热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 50
+    },
+    {
+     "id": "kuaishou_hot",
+     "name": "快手热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    }
+   ],
+   "rawAll": 405,
+   "rawNew": 154,
+   "analyzed": 3,
+   "duplicates": 151,
+   "published": 0,
+   "held": 3,
+   "added": 3,
+   "verifyCalls": 3,
+   "verifyCacheHits": 0,
+   "byVerify": {
+    "single_source": 3
+   },
+   "byTier": {
+    "industry": 1,
+    "search": 2
+   },
+   "seconds": 222.4
   }
  ]
 }
