@@ -1354,5 +1354,57 @@
 }
 ],
 "at": "2026-12-23 11:45:45"
+},
+"22141d368c20087c": {
+"verify": "verified",
+"evidence": [
+{
+"source": "m.hbtv.com.cn",
+"platform": "m.hbtv.com.cn",
+"strong": false,
+"via": "toutiao",
+"url": "https://m.hbtv.com.cn/p/4649248.html",
+"title": "一桌 黑猪 宴 架起 双向桥 — — 从 “ 峪见 · 乡味 ” 乡村 消费 季 看 市民 下乡 、 农产品 进城 的 生动 实践"
+},
+{
+"source": "xy.cnhubei.com",
+"platform": "xy.cnhubei.com",
+"strong": false,
+"via": "toutiao",
+"url": "http://xy.cnhubei.com/content/2026-12/21/content_20349267.html",
+"title": "一桌 黑猪 宴 架起 城乡 互联 桥梁 — — 峪山镇 迎新 乡村 消费 季 拉开 帷幕 - 荆楚网 - 湖北 日报 网"
+}
+],
+"at": "2026-12-23 18:06:31"
+},
+"f2e7d08e47da2e46": {
+"verify": "verified",
+"evidence": [
+{
+"source": "chinanews.com.cn",
+"platform": "chinanews",
+"strong": true,
+"via": "google_news",
+"url": "https://www.chinanews.com.cn",
+"title": "全国“四季村晚”冬季主场活动办进广东河源古村 - 中国新闻网"
+},
+{
+"source": "huacheng.gz-cmc.com",
+"platform": "huacheng.gz-cmc.com",
+"strong": false,
+"via": "google_news",
+"url": "https://huacheng.gz-cmc.com",
+"title": "2026年全国“四季村晚”冬季主场活动在广东河源举办 - 广州日报新花城"
+},
+{
+"source": "gd.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://gd.ifeng.com",
+"title": "全国“四季村晚”冬季主场活动走进广东东源 12个节目唱响五百年古村 - 凤凰网"
+}
+],
+"at": "2026-12-23 18:06:35"
 }
 }

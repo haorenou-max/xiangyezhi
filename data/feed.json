@@ -1,9 +1,99 @@
 {
- "updatedAt": "2026-12-23 11:45:45",
+ "updatedAt": "2026-12-23 18:06:35",
  "date": "2026-12-23",
- "count": 33,
- "archiveCount": 219,
+ "count": 35,
+ "archiveCount": 223,
  "items": [
+  {
+   "id": "n22141d368c",
+   "cat": "canyin",
+   "src": "长江网",
+   "time": "18:06",
+   "date": "12-23",
+   "score": 71,
+   "pick": false,
+   "title": "一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践",
+   "sum": "一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践",
+   "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
+   "quote": "一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践",
+   "tags": [
+    "场景营造"
+   ],
+   "body": [
+    "一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vMWtjLWF4Y2F2dld6Qk93UmIzVjdhdHZZb1FRMFR0ZW1oaUVTNm1XSzNqcjBTTGdGcjVobGh5X0NXT21NOHZkWXdENnYxdkhNVXFuUnNwMXo?oc=5",
+   "source_id": "search_banshouli",
+   "tier": "search",
+   "sdate": "2026-12-22",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "news.cjn.cn",
+     "platform": "news.cjn.cn",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vMWtjLWF4Y2F2dld6Qk93UmIzVjdhdHZZb1FRMFR0ZW1oaUVTNm1XSzNqcjBTTGdGcjVobGh5X0NXT21NOHZkWXdENnYxdkhNVXFuUnNwMXo?oc=5"
+    },
+    {
+     "source": "m.hbtv.com.cn",
+     "platform": "m.hbtv.com.cn",
+     "strong": false,
+     "via": "toutiao",
+     "url": "https://m.hbtv.com.cn/p/4649248.html",
+     "title": "一桌 黑猪 宴 架起 双向桥 — — 从 “ 峪见 · 乡味 ” 乡村 消费 季 看 市民 下乡 、 农产品 进城 的 生动 实践"
+    },
+    {
+     "source": "xy.cnhubei.com",
+     "platform": "xy.cnhubei.com",
+     "strong": false,
+     "via": "toutiao",
+     "url": "http://xy.cnhubei.com/content/2026-12/21/content_20349267.html",
+     "title": "一桌 黑猪 宴 架起 城乡 互联 桥梁 — — 峪山镇 迎新 乡村 消费 季 拉开 帷幕 - 荆楚网 - 湖北 日报 网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-23 18:06:35",
+   "published": true
+  },
+  {
+   "id": "n551dd57bfd",
+   "cat": "canyin",
+   "src": "人民网-上海频道",
+   "time": "18:06",
+   "date": "12-23",
+   "score": 57,
+   "pick": false,
+   "title": "上海“村咖”遍地开花 田野间如何找到升级之路",
+   "sum": "上海“村咖”遍地开花 田野间如何找到升级之路",
+   "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
+   "quote": "上海“村咖”遍地开花 田野间如何找到升级之路",
+   "tags": [
+    "场景营造"
+   ],
+   "body": [
+    "上海“村咖”遍地开花 田野间如何找到升级之路"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaUZvRDctYmVUY1o2cVA4dDJWY3RxcS1welFCUmROTzF2TjZCcHlBTzNEMkw0YTFqWWlmQk5WNl93N1JoQlR5RXNFbkRPNmpSc2poby1WT3IyX3FJTXhxVDJTQWRpME5yUHc?oc=5",
+   "source_id": "search_dianping",
+   "tier": "official",
+   "sdate": "2026-12-22",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "sh.people.com.cn",
+     "platform": "people",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGaUZvRDctYmVUY1o2cVA4dDJWY3RxcS1welFCUmROTzF2TjZCcHlBTzNEMkw0YTFqWWlmQk5WNl93N1JoQlR5RXNFbkRPNmpSc2poby1WT3IyX3FJTXhxVDJTQWRpME5yUHc?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-23 18:06:35",
+   "published": true
+  },
   {
    "id": "n69661e4c46",
    "cat": "shouzuo",
@@ -1328,6 +1418,54 @@
   }
  ],
  "index": [
+  {
+   "id": "n43dd008ac0",
+   "t": "张柱在江苏调研时强调 毫不放松抓好冬春农业生产 扎实推进乡村全面振兴",
+   "s": "本网讯 12月22日-23日，农业农村部党组书记、部长张柱在江苏调研粮食生产、乡村产业发展、乡村建设和渔业安全生产等工作，强调要深入学习贯彻习近平总书记关于“三农”工作的重要论述，认真落实中央经济工作会议、中央农村工作会议部署要求，毫不放松抓好粮食生产，切实筑牢农业农村发展基础，扎实推进乡村全面振兴…",
+   "src": "农业农村部",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "official",
+   "sc": 12,
+   "date": "2026-12-23 18:06:35",
+   "h": "张柱在江苏调研时强调 毫不放松抓好冬春农业生产 扎实推进乡村全面振兴 本网讯 12月22日-23日，农业农村部党组书记、部长张柱在江苏调研粮食生产、乡村产业发展、乡村建设和渔业安全生产等工作，强调要深入学习贯彻习近平总书记关于“三农”工作的重要论述，认真落实中央经济工作会议、中央农村工作会议部署要求，毫不放松抓好粮食生产，切实筑牢农业农村发展基础，扎实推进乡村全面振兴… 农业农村部 文化赋能 moa.gov.cn"
+  },
+  {
+   "id": "n22141d368c",
+   "t": "一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践",
+   "s": "一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践",
+   "src": "长江网",
+   "cat": "canyin",
+   "pub": 1,
+   "v": "verified",
+   "sc": 71,
+   "date": "2026-12-23 18:06:35",
+   "h": "一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践 一桌黑猪宴架起双向桥——从“峪见·乡味”乡村消费季看市民下乡、农产品进城的生动实践 长江网 场景营造 news.cjn.cn m.hbtv.com.cn xy.cnhubei.com"
+  },
+  {
+   "id": "nf2e7d08e47",
+   "t": "全国“四季村晚”冬季主场活动在广东东源举办",
+   "s": "全国“四季村晚”冬季主场活动在广东东源举办",
+   "src": "中国旅游新闻网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "verified",
+   "sc": 49,
+   "date": "2026-12-23 18:06:35",
+   "h": "全国“四季村晚”冬季主场活动在广东东源举办 全国“四季村晚”冬季主场活动在广东东源举办 中国旅游新闻网 文化赋能 ctnews.com.cn chinanews.com.cn huacheng.gz-cmc.com gd.ifeng.com"
+  },
+  {
+   "id": "n551dd57bfd",
+   "t": "上海“村咖”遍地开花 田野间如何找到升级之路",
+   "s": "上海“村咖”遍地开花 田野间如何找到升级之路",
+   "src": "人民网-上海频道",
+   "cat": "canyin",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-23 18:06:35",
+   "h": "上海“村咖”遍地开花 田野间如何找到升级之路 上海“村咖”遍地开花 田野间如何找到升级之路 人民网-上海频道 场景营造 sh.people.com.cn"
+  },
   {
    "id": "n3126cae67a",
    "t": "2026年全国冬季“村晚”示范展示暨第十届张掖·山丹冬至民俗文化活动启幕",
@@ -3958,7 +4096,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-23 11:45:45",
+  "at": "2026-12-23 18:06:35",
   "date": "2026-12-23",
   "sources": [
    {
@@ -4087,7 +4225,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_feiyi",
@@ -4199,7 +4337,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 1
+    "count": 2
    },
    {
     "id": "search_kangyang",
@@ -4263,7 +4401,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 6
    },
    {
     "id": "search_meituan_site",
@@ -4354,21 +4492,23 @@
     "count": 40
    }
   ],
-  "rawAll": 404,
-  "rawNew": 195,
-  "analyzed": 1,
-  "duplicates": 194,
-  "published": 0,
-  "held": 1,
-  "added": 1,
-  "verifyCalls": 1,
+  "rawAll": 407,
+  "rawNew": 143,
+  "analyzed": 4,
+  "duplicates": 139,
+  "published": 2,
+  "held": 2,
+  "added": 4,
+  "verifyCalls": 2,
   "verifyCacheHits": 0,
   "byVerify": {
-   "single_source": 1
+   "official": 2,
+   "verified": 2
   },
   "byTier": {
-   "search": 1
+   "official": 2,
+   "search": 2
   },
-  "seconds": 364.0
+  "seconds": 457.4
  }
 }
