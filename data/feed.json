@@ -1,9 +1,46 @@
 {
- "updatedAt": "2026-12-22 18:13:07",
- "date": "2026-12-22",
- "count": 32,
- "archiveCount": 215,
+ "updatedAt": "2026-12-23 03:31:48",
+ "date": "2026-12-23",
+ "count": 33,
+ "archiveCount": 218,
  "items": [
+  {
+   "id": "n69661e4c46",
+   "cat": "shouzuo",
+   "src": "中国旅游报",
+   "time": "03:31",
+   "date": "12-23",
+   "score": 67,
+   "pick": false,
+   "title": "湖南开展冬至节气非遗主题活动",
+   "sum": "湖南开展冬至节气非遗主题活动",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "湖南开展冬至节气非遗主题活动",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "湖南开展冬至节气非遗主题活动"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/23/content_195934.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-23",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/23/content_195934.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-23 03:31:48",
+   "published": true
+  },
   {
    "id": "n8c74545e23",
    "cat": "canyin",
@@ -1291,6 +1328,42 @@
   }
  ],
  "index": [
+  {
+   "id": "n69661e4c46",
+   "t": "湖南开展冬至节气非遗主题活动",
+   "s": "湖南开展冬至节气非遗主题活动",
+   "src": "中国旅游报",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 67,
+   "date": "2026-12-23 03:31:48",
+   "h": "湖南开展冬至节气非遗主题活动 湖南开展冬至节气非遗主题活动 中国旅游报 非遗 ctnews.com.cn"
+  },
+  {
+   "id": "nb92a901f2b",
+   "t": "西双版纳避暑7天露营值得去吗？2026年8月合法营地与错峰行程全解析+FAQ",
+   "s": "西双版纳避暑7天露营值得去吗？2026年8月合法营地与错峰行程全解析+FAQ",
+   "src": "新浪网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 51,
+   "date": "2026-12-23 03:31:48",
+   "h": "西双版纳避暑7天露营值得去吗？2026年8月合法营地与错峰行程全解析+faq 西双版纳避暑7天露营值得去吗？2026年8月合法营地与错峰行程全解析+faq 新浪网 文化赋能 k.sina.com.cn"
+  },
+  {
+   "id": "nd24396ae02",
+   "t": "周末想带孩子去农家乐采摘，住哪里的民宿合适？认准“特色体验”标签，房东带玩更省心",
+   "s": "周末想带孩子去农家乐采摘，住哪里的民宿合适？认准“特色体验”标签，房东带玩更省心",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 76,
+   "date": "2026-12-23 03:31:48",
+   "h": "周末想带孩子去农家乐采摘，住哪里的民宿合适？认准“特色体验”标签，房东带玩更省心 周末想带孩子去农家乐采摘，住哪里的民宿合适？认准“特色体验”标签，房东带玩更省心 美团 民宿改造 source.meituan.com 历史库"
+  },
   {
    "id": "nb64233a530",
    "t": "北京：50个乡村“小而美”案例集中上线",
@@ -3873,8 +3946,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-22 18:13:07",
-  "date": "2026-12-22",
+  "at": "2026-12-23 03:31:48",
+  "date": "2026-12-23",
   "sources": [
    {
     "id": "mct_yw",
@@ -4130,7 +4203,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_xhs_cun",
@@ -4146,7 +4219,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_douyin_life",
@@ -4178,7 +4251,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_meituan_site",
@@ -4265,26 +4338,28 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "ok",
-    "count": 40
+    "status": "http_error",
+    "count": 0
    }
   ],
-  "rawAll": 404,
-  "rawNew": 135,
+  "rawAll": 365,
+  "rawNew": 114,
   "analyzed": 3,
-  "duplicates": 132,
-  "published": 0,
-  "held": 3,
+  "duplicates": 111,
+  "published": 1,
+  "held": 2,
   "added": 3,
-  "verifyCalls": 3,
+  "verifyCalls": 2,
   "verifyCacheHits": 0,
   "byVerify": {
-   "single_source": 3
+   "official": 1,
+   "single_source": 2
   },
   "byTier": {
+   "official": 1,
    "search": 1,
-   "social": 2
+   "social": 1
   },
-  "seconds": 596.4
+  "seconds": 430.5
  }
 }
