@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-23 03:31:48",
+ "updatedAt": "2026-12-23 11:45:45",
  "date": "2026-12-23",
  "count": 33,
- "archiveCount": 218,
+ "archiveCount": 219,
  "items": [
   {
    "id": "n69661e4c46",
@@ -1328,6 +1328,18 @@
   }
  ],
  "index": [
+  {
+   "id": "n3126cae67a",
+   "t": "2026年全国冬季“村晚”示范展示暨第十届张掖·山丹冬至民俗文化活动启幕",
+   "s": "2026年全国冬季“村晚”示范展示暨第十届张掖·山丹冬至民俗文化活动启幕",
+   "src": "每日甘肃网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 51,
+   "date": "2026-12-23 11:45:45",
+   "h": "2026年全国冬季“村晚”示范展示暨第十届张掖·山丹冬至民俗文化活动启幕 2026年全国冬季“村晚”示范展示暨第十届张掖·山丹冬至民俗文化活动启幕 每日甘肃网 文化赋能 gansu.gansudaily.com.cn cntour.cn"
+  },
   {
    "id": "n69661e4c46",
    "t": "湖南开展冬至节气非遗主题活动",
@@ -3946,7 +3958,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-23 03:31:48",
+  "at": "2026-12-23 11:45:45",
   "date": "2026-12-23",
   "sources": [
    {
@@ -4243,7 +4255,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_local_tandian",
@@ -4338,28 +4350,25 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 40
    }
   ],
-  "rawAll": 365,
-  "rawNew": 114,
-  "analyzed": 3,
-  "duplicates": 111,
-  "published": 1,
-  "held": 2,
-  "added": 3,
-  "verifyCalls": 2,
+  "rawAll": 404,
+  "rawNew": 195,
+  "analyzed": 1,
+  "duplicates": 194,
+  "published": 0,
+  "held": 1,
+  "added": 1,
+  "verifyCalls": 1,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 1,
-   "single_source": 2
+   "single_source": 1
   },
   "byTier": {
-   "official": 1,
-   "search": 1,
-   "social": 1
+   "search": 1
   },
-  "seconds": 430.5
+  "seconds": 364.0
  }
 }

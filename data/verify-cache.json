@@ -1340,5 +1340,19 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-23 03:31:48"
+},
+"3126cae67ad05bf6": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "cntour.cn",
+"platform": "cntour.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.cntour.cn",
+"title": "2026年全国秋季“村晚”示范展示活动在垫江举行 - 中国旅游网"
+}
+],
+"at": "2026-12-23 11:45:45"
 }
 }
