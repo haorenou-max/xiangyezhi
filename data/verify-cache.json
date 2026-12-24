@@ -1433,5 +1433,76 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-24 03:33:28"
+},
+"1f8d25833c34985d": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-24 11:49:33"
+},
+"d2c4758bef0b0817": {
+"verify": "verified",
+"evidence": [
+{
+"source": "travel.china.com.cn",
+"platform": "travel.china.com.cn",
+"strong": true,
+"via": "google_news",
+"url": "http://travel.china.com.cn",
+"title": "《中国科创科普研学旅游发展报告(2026)》发布 - 中国网"
+},
+{
+"source": "ctnews.com.cn",
+"platform": "ctnews.com.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://www.ctnews.com.cn",
+"title": "“中国科创科普研学旅游发展报告·合肥发布”活动举办-中国旅游新闻网 - 中国旅游新闻网"
+},
+{
+"source": "chinanews.com.cn",
+"platform": "chinanews",
+"strong": true,
+"via": "google_news",
+"url": "https://www.chinanews.com.cn",
+"title": "报告称中国科创科普研学旅游从“开放迎客”走向“精耕细作” - 中国新闻网"
+},
+{
+"source": "finance.sina.com.cn",
+"platform": "sina",
+"strong": false,
+"via": "google_news",
+"url": "https://finance.sina.com.cn",
+"title": "报告称中国科创科普研学旅游从“开放迎客”走向“精耕细作” - 新浪财经"
+},
+{
+"source": "cbgc.scol.com.cn",
+"platform": "cbgc.scol.com.cn",
+"strong": false,
+"via": "google_news",
+"url": "https://cbgc.scol.com.cn",
+"title": "发展科创科普研学 助力旅游强国建设 - 川观新闻"
+}
+],
+"at": "2026-12-24 11:49:37"
+},
+"7ebfca61f11ef43d": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-24 11:49:41"
+},
+"54dc61b93ece1676": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-24 11:49:44"
+},
+"5bd24667bf9b3d06": {
+"verify": "verified",
+"evidence": [],
+"at": "2026-12-24 11:49:48"
+},
+"92ff5682860d2db3": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-24 11:49:52"
 }
 }

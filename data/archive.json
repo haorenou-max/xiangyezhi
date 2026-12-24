@@ -1,7 +1,397 @@
 {
  "version": 1,
- "updatedAt": "2026-12-24 03:33:28",
+ "updatedAt": "2026-12-24 11:49:52",
  "items": [
+  {
+   "id": "n97912abc73",
+   "cat": "wenhua",
+   "src": "中新网文化",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 50,
+   "pick": false,
+   "title": "擦亮“南方黄帝文化标识” 浙江缙云绘就共富新图景",
+   "sum": "中新网丽水12月24日电(胡丰盛)浙江缙云是中国唯一以轩辕黄帝名号命名的县，也是中国南方黄帝祭祀中心",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "中新网丽水12月24日电(胡丰盛)浙江缙云是中国唯一以轩辕黄帝名号命名的县，也是中国南方黄帝祭祀中心。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "中新网丽水12月24日电(胡丰盛)浙江缙云是中国唯一以轩辕黄帝名号命名的县，也是中国南方黄帝祭祀中心。"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754293.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-24",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754293.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": true
+  },
+  {
+   "id": "n45267cddb0",
+   "cat": "wenhua",
+   "src": "中新网文化",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 61,
+   "pick": false,
+   "title": "（乡村行·看振兴）画笔生金 吉林桦甸农民画赋能乡村振兴",
+   "sum": "中新网吉林12月24日电 题：画笔生金 吉林桦甸农民画赋能乡村振兴",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "中新网吉林12月24日电 题：画笔生金 吉林桦甸农民画赋能乡村振兴",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "中新网吉林12月24日电 题：画笔生金 吉林桦甸农民画赋能乡村振兴"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754251.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-24",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-24/10754251.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": true
+  },
+  {
+   "id": "n1f8d25833c",
+   "cat": "shouzuo",
+   "src": "品橙旅游",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 66,
+   "pick": false,
+   "title": "砂拉越旅游局走进北京高校推广研学旅行",
+   "sum": "12月22日， 马来西亚砂拉越旅游局携手中国在线旅游平台去哪儿旅行，走进北京对外经济贸易大学，开展以“想象之外，遇见砂拉越”为主题的校园旅游推广活动",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "12月22日， 马来西亚砂拉越旅游局携手中国在线旅游平台去哪儿旅行，走进北京对外经济贸易大学，开展以“想象之外，遇见砂拉越”为主题的校园旅游推广活动，。",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "12月22日， 马来西亚砂拉越旅游局携手中国在线旅游平台去哪儿旅行，走进北京对外经济贸易大学，开展以“想象之外，遇见砂拉越”为主题的校园旅游推广活动，。"
+   ],
+   "url": "https://www.pinchain.com/article/354482",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2026-12-24",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354482"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": false
+  },
+  {
+   "id": "nd2c4758bef",
+   "cat": "shouzuo",
+   "src": "品橙旅游",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 65,
+   "pick": false,
+   "title": "《中国科创科普研学旅游发展报告(2026)》发布",
+   "sum": "12月22日，“中国科创科普研学旅游发展报告•合肥发布”活动举行，活动由中国旅游研究院主办、合肥市文化和旅游局承办",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "12月22日，“中国科创科普研学旅游发展报告•合肥发布”活动举行，活动由中国旅游研究院主办、合肥市文化和旅游局承办。",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "12月22日，“中国科创科普研学旅游发展报告•合肥发布”活动举行，活动由中国旅游研究院主办、合肥市文化和旅游局承办。"
+   ],
+   "url": "https://www.pinchain.com/article/354461",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2026-12-24",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354461"
+    },
+    {
+     "source": "travel.china.com.cn",
+     "platform": "travel.china.com.cn",
+     "strong": true,
+     "via": "google_news",
+     "url": "http://travel.china.com.cn",
+     "title": "《中国科创科普研学旅游发展报告(2026)》发布 - 中国网"
+    },
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://www.ctnews.com.cn",
+     "title": "“中国科创科普研学旅游发展报告·合肥发布”活动举办-中国旅游新闻网 - 中国旅游新闻网"
+    },
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "via": "google_news",
+     "url": "https://www.chinanews.com.cn",
+     "title": "报告称中国科创科普研学旅游从“开放迎客”走向“精耕细作” - 中国新闻网"
+    },
+    {
+     "source": "finance.sina.com.cn",
+     "platform": "sina",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://finance.sina.com.cn",
+     "title": "报告称中国科创科普研学旅游从“开放迎客”走向“精耕细作” - 新浪财经"
+    },
+    {
+     "source": "cbgc.scol.com.cn",
+     "platform": "cbgc.scol.com.cn",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://cbgc.scol.com.cn",
+     "title": "发展科创科普研学 助力旅游强国建设 - 川观新闻"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": true
+  },
+  {
+   "id": "n7ebfca61f1",
+   "cat": "shouzuo",
+   "src": "闻旅派",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 51,
+   "pick": false,
+   "title": "2027韩国冬季研学同业私享会在京圆满举办",
+   "sum": "2026年12月23日，由中旅旅行服务有限公司主办，韩国旅游发展局、江原特别自治道协办的“2027韩国冬季研学同业私享会”在北京举行，行业协会、研学机构及学校约百名代表参会。 2027韩国冬季研学同业私享会现场，约百名行业协会、研学机构及学校代表参会 韩国旅游发展局中国区总部总监金明基表示，从传统文…",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "2026年12月23日，由中旅旅行服务有限公司主办，韩国旅游发展局、江原特别自治道协办的“2027韩国冬季研学同业私享会”在北京举行，行业协会、研学机构及学校约百名代表参会。",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "2026年12月23日，由中旅旅行服务有限公司主办，韩国旅游发展局、江原特别自治道协办的“2027韩国冬季研学同业私享会”在北京举行，行业协会、研学机构及学校约百名代表参会。",
+    "2027韩国冬季研学同业私享会现场，约百名行业协会、研学机构及学校代表参会 韩国旅游发展局中国区总部总监金明基表示，从传统文化到现代生活都可转化为青少年学习内容；北"
+   ],
+   "url": "http://www.wenlvpai.com/84846.html",
+   "source_id": "wenlvpai",
+   "tier": "industry",
+   "sdate": "",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "wenlvpai.com",
+     "platform": "wenlvpai.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "http://www.wenlvpai.com/84846.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": false
+  },
+  {
+   "id": "n3ea22034e3",
+   "cat": "minsu",
+   "src": "黑龙江省文化和旅游厅",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 61,
+   "pick": false,
+   "title": "以标准化筑基打造长城特色民宿服务范本",
+   "sum": "以标准化筑基打造长城特色民宿服务范本",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "以标准化筑基打造长城特色民宿服务范本",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "以标准化筑基打造长城特色民宿服务范本"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QTkFNLVdBWkdXSF9NTGliMlphdkRydzFoZVNqQm81MkoyZy1PRVpTUDNnZHNqaUdILXNhZmF6TUxFTDVVZzhWUGE2aHNZX3d5WU01WVc1ZlE1R0EzUGMySkgwU2RlU2pUS0N2eQ?oc=5",
+   "source_id": "search_feiyi",
+   "tier": "official",
+   "sdate": "2026-12-24",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "wlt.hlj.gov.cn",
+     "platform": "wlt.hlj.gov.cn",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QTkFNLVdBWkdXSF9NTGliMlphdkRydzFoZVNqQm81MkoyZy1PRVpTUDNnZHNqaUdILXNhZmF6TUxFTDVVZzhWUGE2aHNZX3d5WU01WVc1ZlE1R0EzUGMySkgwU2RlU2pUS0N2eQ?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": true
+  },
+  {
+   "id": "n54dc61b93e",
+   "cat": "wenhua",
+   "src": "搜狐网",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 59,
+   "pick": false,
+   "title": "英德恒昌村：立足特色资源，以农文旅产业振兴乡村",
+   "sum": "英德恒昌村：立足特色资源，以农文旅产业振兴乡村",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "英德恒昌村：立足特色资源，以农文旅产业振兴乡村",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "英德恒昌村：立足特色资源，以农文旅产业振兴乡村"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTVScDRIOTJXSmZaWEJjRWtZdU9XUTZGWTJrdG43MTFaZ3plZTFBWDhsaGlwdlZ4b3ppNmlPWk1mM1JBLVBjTG1VOWZkZnJUcUR4TU5wSHBYR2Nia0NPU3dmNGxuQ2dDQWhoNzZJcTdCOUdXTHZmeXVCN05oR2hXOXU5amN2WXJqLWVnZw?oc=5",
+   "source_id": "search_yanxue",
+   "tier": "search",
+   "sdate": "2026-12-24",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "m.sohu.com",
+     "platform": "sohu",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRTVScDRIOTJXSmZaWEJjRWtZdU9XUTZGWTJrdG43MTFaZ3plZTFBWDhsaGlwdlZ4b3ppNmlPWk1mM1JBLVBjTG1VOWZkZnJUcUR4TU5wSHBYR2Nia0NPU3dmNGxuQ2dDQWhoNzZJcTdCOUdXTHZmeXVCN05oR2hXOXU5amN2WXJqLWVnZw?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": false
+  },
+  {
+   "id": "n5bd24667bf",
+   "cat": "wenhua",
+   "src": "新浪财经",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 67,
+   "pick": false,
+   "title": "50个乡村“小而美”文旅业态上线！这场市级文旅对接会在门头沟举办",
+   "sum": "50个乡村“小而美”文旅业态上线！这场市级文旅对接会在门头沟举办",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "50个乡村“小而美”文旅业态上线！这场市级文旅对接会在门头沟举办",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "50个乡村“小而美”文旅业态上线！这场市级文旅对接会在门头沟举办"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwTVZLNkhGNDg2TTkwX2lRdVo2M3hqQjQ0OWVtOWh5WEVONE1jeV8wSTBRNktGbW8yVnhSNjFiM2wxVkxPVjFLTnFFSkp3bUNmUlA4SGhLdVBYRTI2cGZKYkYyU083NHJlTmRZZm1jZ0I2aXNITlE?oc=5",
+   "source_id": "search_xiangcun",
+   "tier": "search",
+   "sdate": "2026-12-23",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "finance.sina.com.cn",
+     "platform": "sina",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwTVZLNkhGNDg2TTkwX2lRdVo2M3hqQjQ0OWVtOWh5WEVONE1jeV8wSTBRNktGbW8yVnhSNjFiM2wxVkxPVjFLTnFFSkp3bUNmUlA4SGhLdVBYRTI2cGZKYkYyU083NHJlTmRZZm1jZ0I2aXNITlE?oc=5"
+    },
+    {
+     "source": "feng.ifeng.com",
+     "platform": "ifeng",
+     "strong": false,
+     "tier": "search",
+     "via": "cross",
+     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE82OVd1Vk80ckNtalRRQW9SVG9jUW1oM3pseHFjWlQ2NDh2TVM5cFJLMW9aVDJfWTdwWndsQzJjZ1dxUGtSOG5zQkw3U0w?oc=5"
+    },
+    {
+     "source": "历史库",
+     "platform": "src:__hist__",
+     "strong": false,
+     "tier": "media",
+     "via": "cross",
+     "url": ""
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": true
+  },
+  {
+   "id": "n92ff568286",
+   "cat": "minsu",
+   "src": "美团",
+   "time": "11:49",
+   "date": "12-24",
+   "score": 45,
+   "pick": false,
+   "title": "2026美团民宿房东活动有啥优惠哪些城市能用榜单攻略",
+   "sum": "2026美团民宿房东活动有啥优惠哪些城市能用榜单攻略",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "2026美团民宿房东活动有啥优惠哪些城市能用榜单攻略",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "2026美团民宿房东活动有啥优惠哪些城市能用榜单攻略"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPclMtNnhTWl85TE5CeDh1R0tmZlV3Q3I5Q1FxODNWRXBJRkdfUExSZUEzUnRZX2ZrbGdkeGVfV0lhdTZYRTVWTzduNTExV3JESUNFdEJ2SWVNQzNmZHVWa0tYbnZhM0kxZ2pva1N4SDRVQWhobVo1dl8ybFBmOGJhdE1YMEdudDYtbWZrdmpaemxJLWNRQTI4TFNTaW1DQQ?oc=5",
+   "source_id": "search_meituan_site",
+   "tier": "social",
+   "sdate": "2026-12-23",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "source.meituan.com",
+     "platform": "dianping",
+     "strong": false,
+     "tier": "social",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPclMtNnhTWl85TE5CeDh1R0tmZlV3Q3I5Q1FxODNWRXBJRkdfUExSZUEzUnRZX2ZrbGdkeGVfV0lhdTZYRTVWTzduNTExV3JESUNFdEJ2SWVNQzNmZHVWa0tYbnZhM0kxZ2pva1N4SDRVQWhobVo1dl8ybFBmOGJhdE1YMEdudDYtbWZrdmpaemxJLWNRQTI4TFNTaW1DQQ?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 11:49:52",
+   "published": false
+  },
   {
    "id": "nbcc5acbb8e",
    "cat": "wenhua",
@@ -17273,6 +17663,425 @@
     "social": 1
    },
    "seconds": 316.9
+  },
+  {
+   "at": "2026-12-24 11:49:52",
+   "date": "2026-12-24",
+   "sources": [
+    {
+     "id": "mct_yw",
+     "name": "文化和旅游部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "moa_zwdt",
+     "name": "农业农村部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "gov_yaowen",
+     "name": "中国政府网",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 7
+    },
+    {
+     "id": "ctnews",
+     "name": "中国旅游报",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "xinhua_travel",
+     "name": "新华网旅游",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "chinanews",
+     "name": "中新网",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "chinanews_culture",
+     "name": "中新网文化",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "traveldaily",
+     "name": "旅业网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "pinchain",
+     "name": "品橙旅游",
+     "tier": "industry",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "wenlvpai",
+     "name": "闻旅派",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "tripvivid",
+     "name": "执惠",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 7
+    },
+    {
+     "id": "canyin88",
+     "name": "红餐网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_cunka",
+     "name": "村咖 主理人",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_minsu",
+     "name": "民宿经营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_nongjia",
+     "name": "农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_banshouli",
+     "name": "伴手礼",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_feiyi",
+     "name": "非遗工坊",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_yanxue",
+     "name": "乡村研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_luying",
+     "name": "乡村露营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_xiaoyuan",
+     "name": "小院经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_xiangcun",
+     "name": "乡村文旅案例",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_cunji",
+     "name": "村集村晚",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_cunwei",
+     "name": "村味美食",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_shouyi",
+     "name": "手作体验",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_yejing",
+     "name": "乡村夜经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_laowu",
+     "name": "老屋改造",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_zhuli",
+     "name": "返乡创业",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_techan",
+     "name": "农特电商",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_jieqing",
+     "name": "乡村节庆",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_qinzi",
+     "name": "亲子研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 1
+    },
+    {
+     "id": "search_kangyang",
+     "name": "乡村康养",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping",
+     "name": "乡村小店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_xhs_cun",
+     "name": "小红书·乡村种草",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_xhs_topic",
+     "name": "小红书·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_douyin_life",
+     "name": "抖音·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_douyin_tg",
+     "name": "抖音·团购探店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 1
+    },
+    {
+     "id": "search_local_life",
+     "name": "本地生活·美团民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_local_tandian",
+     "name": "本地生活·点评榜单",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_meituan_site",
+     "name": "美团·民宿攻略",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_meituan_njl",
+     "name": "美团·农家乐采摘",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_meituan_feiyi",
+     "name": "美团·非遗民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_douyin_site",
+     "name": "抖音·民宿打卡",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_njc",
+     "name": "抖音·农家菜",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_ly",
+     "name": "抖音·露营地",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping_site",
+     "name": "点评·农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "baidu_hot",
+     "name": "百度热搜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 30
+    },
+    {
+     "id": "toutiao_hot",
+     "name": "头条热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    },
+    {
+     "id": "douyin_hot",
+     "name": "抖音热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 50
+    },
+    {
+     "id": "kuaishou_hot",
+     "name": "快手热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    }
+   ],
+   "rawAll": 409,
+   "rawNew": 179,
+   "analyzed": 9,
+   "duplicates": 170,
+   "published": 5,
+   "held": 4,
+   "added": 9,
+   "verifyCalls": 6,
+   "verifyCacheHits": 0,
+   "byVerify": {
+    "official": 3,
+    "single_source": 4,
+    "verified": 2
+   },
+   "byTier": {
+    "official": 3,
+    "industry": 3,
+    "search": 2,
+    "social": 1
+   },
+   "seconds": 362.9
   }
  ]
 }
