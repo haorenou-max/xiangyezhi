@@ -1,9 +1,70 @@
 {
- "updatedAt": "2026-12-23 18:06:35",
- "date": "2026-12-23",
- "count": 35,
- "archiveCount": 223,
+ "updatedAt": "2026-12-24 03:33:28",
+ "date": "2026-12-24",
+ "count": 36,
+ "archiveCount": 225,
  "items": [
+  {
+   "id": "nbcc5acbb8e",
+   "cat": "wenhua",
+   "src": "中国旅游新闻网",
+   "time": "03:33",
+   "date": "12-24",
+   "score": 59,
+   "pick": false,
+   "title": "北京举办乡村“小而美”文旅业态供需对接会",
+   "sum": "北京举办乡村“小而美”文旅业态供需对接会",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "北京举办乡村“小而美”文旅业态供需对接会",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "北京举办乡村“小而美”文旅业态供需对接会"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KYkVzRHRtVDAzS1lVV2lkT3JrWU82WjBIWlBISG8zd2doSWQ2bl9DQ1FKTXVhOHNFQmJZMmVmb2M0Qk5IcmU3QS1aVFlOQVc4U3ZLTEwzcHFDRlp0OExnTEpfWXdkLVBTam5VOEczdGUzZlpvVkVsRmNsNVdIdw?oc=5",
+   "source_id": "search_feiyi",
+   "tier": "search",
+   "sdate": "2026-12-23",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1KYkVzRHRtVDAzS1lVV2lkT3JrWU82WjBIWlBISG8zd2doSWQ2bl9DQ1FKTXVhOHNFQmJZMmVmb2M0Qk5IcmU3QS1aVFlOQVc4U3ZLTEwzcHFDRlp0OExnTEpfWXdkLVBTam5VOEczdGUzZlpvVkVsRmNsNVdIdw?oc=5"
+    },
+    {
+     "source": "历史库",
+     "platform": "src:__hist__",
+     "strong": false,
+     "tier": "media",
+     "via": "cross",
+     "url": ""
+    },
+    {
+     "source": "wap.eastmoney.com",
+     "platform": "wap.eastmoney.com",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://wap.eastmoney.com",
+     "title": "从“办会推介”到“平台交易”：北京乡村“小而美”业态加速精准匹配 - 东方财富"
+    },
+    {
+     "source": "feng.ifeng.com",
+     "platform": "ifeng",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://feng.ifeng.com",
+     "title": "以“小”切口做好乡村旅游“大”文章——北京市乡村“小而美”文旅业态供需对接会成功举办 - 凤凰网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-24 03:33:28",
+   "published": true
+  },
   {
    "id": "n22141d368c",
    "cat": "canyin",
@@ -1418,6 +1479,30 @@
   }
  ],
  "index": [
+  {
+   "id": "nbcc5acbb8e",
+   "t": "北京举办乡村“小而美”文旅业态供需对接会",
+   "s": "北京举办乡村“小而美”文旅业态供需对接会",
+   "src": "中国旅游新闻网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 59,
+   "date": "2026-12-24 03:33:28",
+   "h": "北京举办乡村“小而美”文旅业态供需对接会 北京举办乡村“小而美”文旅业态供需对接会 中国旅游新闻网 文化赋能 ctnews.com.cn 历史库 wap.eastmoney.com feng.ifeng.com"
+  },
+  {
+   "id": "nedab74a7fc",
+   "t": "带孩子住民宿想玩点地道的，哪个平台能搜到特色体验？这份攻略说清楚",
+   "s": "带孩子住民宿想玩点地道的，哪个平台能搜到特色体验？这份攻略说清楚",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-24 03:33:28",
+   "h": "带孩子住民宿想玩点地道的，哪个平台能搜到特色体验？这份攻略说清楚 带孩子住民宿想玩点地道的，哪个平台能搜到特色体验？这份攻略说清楚 美团 民宿改造 source.meituan.com"
+  },
   {
    "id": "n43dd008ac0",
    "t": "张柱在江苏调研时强调 毫不放松抓好冬春农业生产 扎实推进乡村全面振兴",
@@ -4096,8 +4181,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-23 18:06:35",
-  "date": "2026-12-23",
+  "at": "2026-12-24 03:33:28",
+  "date": "2026-12-24",
   "sources": [
    {
     "id": "mct_yw",
@@ -4112,8 +4197,8 @@
     "name": "农业农村部",
     "tier": "official",
     "type": "html",
-    "status": "ok",
-    "count": 12
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "gov_yaowen",
@@ -4201,7 +4286,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_minsu",
@@ -4337,7 +4422,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 1
    },
    {
     "id": "search_kangyang",
@@ -4492,23 +4577,23 @@
     "count": 40
    }
   ],
-  "rawAll": 407,
-  "rawNew": 143,
-  "analyzed": 4,
-  "duplicates": 139,
-  "published": 2,
-  "held": 2,
-  "added": 4,
+  "rawAll": 395,
+  "rawNew": 138,
+  "analyzed": 2,
+  "duplicates": 136,
+  "published": 1,
+  "held": 1,
+  "added": 2,
   "verifyCalls": 2,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 2,
-   "verified": 2
+   "verified": 1,
+   "single_source": 1
   },
   "byTier": {
-   "official": 2,
-   "search": 2
+   "search": 1,
+   "social": 1
   },
-  "seconds": 457.4
+  "seconds": 316.9
  }
 }

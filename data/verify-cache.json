@@ -1406,5 +1406,32 @@
 }
 ],
 "at": "2026-12-23 18:06:35"
+},
+"bcc5acbb8e5a3fa1": {
+"verify": "verified",
+"evidence": [
+{
+"source": "wap.eastmoney.com",
+"platform": "wap.eastmoney.com",
+"strong": false,
+"via": "google_news",
+"url": "https://wap.eastmoney.com",
+"title": "从“办会推介”到“平台交易”：北京乡村“小而美”业态加速精准匹配 - 东方财富"
+},
+{
+"source": "feng.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://feng.ifeng.com",
+"title": "以“小”切口做好乡村旅游“大”文章——北京市乡村“小而美”文旅业态供需对接会成功举办 - 凤凰网"
+}
+],
+"at": "2026-12-24 03:33:24"
+},
+"edab74a7fcd5995e": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-24 03:33:28"
 }
 }
