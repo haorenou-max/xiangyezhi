@@ -1,9 +1,54 @@
 {
- "updatedAt": "2026-12-25 11:45:48",
+ "updatedAt": "2026-12-25 17:56:42",
  "date": "2026-12-25",
- "count": 44,
- "archiveCount": 248,
+ "count": 45,
+ "archiveCount": 253,
  "items": [
+  {
+   "id": "nf2e4d622f9",
+   "cat": "wenhua",
+   "src": "百度热搜",
+   "time": "17:56",
+   "date": "12-25",
+   "score": 66,
+   "pick": false,
+   "title": "零下36度广东游客漠河露营被劝退",
+   "sum": "零下36度广东游客漠河露营被劝退",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "零下36度广东游客漠河露营被劝退",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "零下36度广东游客漠河露营被劝退"
+   ],
+   "url": "https://m.baidu.com/s?word=%E9%9B%B6%E4%B8%8B36%E5%BA%A6%E5%B9%BF%E4%B8%9C%E6%B8%B8%E5%AE%A2%E6%BC%A0%E6%B2%B3%E9%9C%B2%E8%90%A5%E8%A2%AB%E5%8A%9D%E9%80%80&sa=fyb_news",
+   "source_id": "baidu_hot",
+   "tier": "platform",
+   "sdate": "",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "m.baidu.com",
+     "platform": "百度热搜",
+     "strong": false,
+     "tier": "platform",
+     "via": "direct",
+     "url": "https://m.baidu.com/s?word=%E9%9B%B6%E4%B8%8B36%E5%BA%A6%E5%B9%BF%E4%B8%9C%E6%B8%B8%E5%AE%A2%E6%BC%A0%E6%B2%B3%E9%9C%B2%E8%90%A5%E8%A2%AB%E5%8A%9D%E9%80%80&sa=fyb_news"
+    },
+    {
+     "source": "news.china.com",
+     "platform": "news.china.com",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://news.china.com",
+     "title": "零下36度广东游客漠河露营被劝退 极寒天气勿户外露营 - 中华网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-25 17:56:42",
+   "published": true
+  },
   {
    "id": "n4ffb704633",
    "cat": "wenhua",
@@ -1863,6 +1908,66 @@
   }
  ],
  "index": [
+  {
+   "id": "nfaaf380b95",
+   "t": "2026年订民宿想找房东带玩，民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？一份按顺序做的实用攻略",
+   "s": "2026年订民宿想找房东带玩，民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？一份按顺序做的实用攻略",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-25 17:56:42",
+   "h": "2026年订民宿想找房东带玩，民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？一份按顺序做的实用攻略 2026年订民宿想找房东带玩，民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？一份按顺序做的实用攻略 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "ne8c0e879b4",
+   "t": "国庆假期快乐 #户外露营日常",
+   "s": "国庆假期快乐 #户外露营日常",
+   "src": "抖音",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 55,
+   "date": "2026-12-25 17:56:42",
+   "h": "国庆假期快乐 #户外露营日常 国庆假期快乐 #户外露营日常 抖音 文化赋能 douyin.com"
+  },
+  {
+   "id": "n52bff4f9b4",
+   "t": "分享我家常在用的遛娃小车✨Takbebe营地推车自带卡通遮阳顶棚，配有五点式安全带，宝宝坐里面稳稳的安全感满满。座舱空间大，轮子推起来顺滑，折叠之后不占地方，遛弯、取快递、出门露营都能用，带娃出行一车搞定。 #takbebe营地车#遛娃推车#母婴出行好物#露",
+   "s": "分享我家常在用的遛娃小车✨Takbebe营地推车自带卡通遮阳顶棚，配有五点式安全带，宝宝坐里面稳稳的安全感满满。座舱空间大，轮子推起来顺滑，折叠之后不占地方，遛弯、取快递、出门露营都能用，带娃出行一车搞定。 #takbebe营地车#遛娃推车#母婴出行好物#露",
+   "src": "抖音",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-25 17:56:42",
+   "h": "分享我家常在用的遛娃小车✨takbebe营地推车自带卡通遮阳顶棚，配有五点式安全带，宝宝坐里面稳稳的安全感满满。座舱空间大，轮子推起来顺滑，折叠之后不占地方，遛弯、取快递、出门露营都能用，带娃出行一车搞定。 #takbebe营地车#遛娃推车#母婴出行好物#露 分享我家常在用的遛娃小车✨takbebe营地推车自带卡通遮阳顶棚，配有五点式安全带，宝宝坐里面稳稳的安全感满满。座舱空间大，轮子推起来顺滑，折叠之后不占地方，遛弯、取快递、出门露营都能用，带娃出行一车搞定。 #takbebe营地车#遛娃推车#母婴出行好物#露 抖音 文化赋能 douyin.com"
+  },
+  {
+   "id": "nf2e4d622f9",
+   "t": "零下36度广东游客漠河露营被劝退",
+   "s": "零下36度广东游客漠河露营被劝退",
+   "src": "百度热搜",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 66,
+   "date": "2026-12-25 17:56:42",
+   "h": "零下36度广东游客漠河露营被劝退 零下36度广东游客漠河露营被劝退 百度热搜 文化赋能 m.baidu.com news.china.com"
+  },
+  {
+   "id": "n7ae643c0cb",
+   "t": "非遗火刀是中式烟火浪漫",
+   "s": "非遗火刀是中式烟火浪漫",
+   "src": "快手热榜",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 51,
+   "date": "2026-12-25 17:56:42",
+   "h": "非遗火刀是中式烟火浪漫 非遗火刀是中式烟火浪漫 快手热榜 非遗 kuaishou.com"
+  },
   {
    "id": "n4ffb704633",
    "t": "“最佳旅游乡村”中国乡村何以成为“旅游范本”",
@@ -4841,7 +4946,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-25 11:45:48",
+  "at": "2026-12-25 17:56:42",
   "date": "2026-12-25",
   "sources": [
    {
@@ -4857,8 +4962,8 @@
     "name": "农业农村部",
     "tier": "official",
     "type": "html",
-    "status": "ok",
-    "count": 12
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "gov_yaowen",
@@ -5138,7 +5243,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 6
    },
    {
     "id": "search_local_tandian",
@@ -5237,26 +5342,23 @@
     "count": 40
    }
   ],
-  "rawAll": 403,
-  "rawNew": 191,
-  "analyzed": 6,
-  "duplicates": 185,
-  "published": 2,
+  "rawAll": 392,
+  "rawNew": 143,
+  "analyzed": 5,
+  "duplicates": 138,
+  "published": 1,
   "held": 4,
-  "added": 6,
+  "added": 5,
   "verifyCalls": 5,
   "verifyCacheHits": 0,
   "byVerify": {
-   "verified": 1,
    "single_source": 4,
-   "official": 1
+   "verified": 1
   },
   "byTier": {
-   "industry": 1,
-   "search": 2,
-   "official": 1,
-   "social": 2
+   "social": 4,
+   "platform": 1
   },
-  "seconds": 368.3
+  "seconds": 306.5
  }
 }

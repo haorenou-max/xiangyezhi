@@ -1589,5 +1589,39 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-25 11:45:48"
+},
+"faaf380b9535dca3": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 17:56:27"
+},
+"e8c0e879b481e2d3": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 17:56:31"
+},
+"52bff4f9b4c0b4ed": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 17:56:35"
+},
+"f2e4d622f9cec060": {
+"verify": "verified",
+"evidence": [
+{
+"source": "news.china.com",
+"platform": "news.china.com",
+"strong": false,
+"via": "google_news",
+"url": "https://news.china.com",
+"title": "零下36度广东游客漠河露营被劝退 极寒天气勿户外露营 - 中华网"
+}
+],
+"at": "2026-12-25 17:56:39"
+},
+"7ae643c0cbefce29": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 17:56:42"
 }
 }
