@@ -1,9 +1,115 @@
 {
- "updatedAt": "2026-12-25 03:19:53",
+ "updatedAt": "2026-12-25 11:45:48",
  "date": "2026-12-25",
- "count": 42,
- "archiveCount": 242,
+ "count": 44,
+ "archiveCount": 248,
  "items": [
+  {
+   "id": "n4ffb704633",
+   "cat": "wenhua",
+   "src": "品橙旅游",
+   "time": "11:45",
+   "date": "12-25",
+   "score": 68,
+   "pick": false,
+   "title": "“最佳旅游乡村”中国乡村何以成为“旅游范本”",
+   "sum": "中国乡村在多年的发展探索中践行人与自然和谐共生的生态理念，通过保护生态，既改善了百姓居住环境，又为发展创造了条件",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "中国乡村在多年的发展探索中践行人与自然和谐共生的生态理念，通过保护生态，既改善了百姓居住环境，又为发展创造了条件。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "中国乡村在多年的发展探索中践行人与自然和谐共生的生态理念，通过保护生态，既改善了百姓居住环境，又为发展创造了条件。"
+   ],
+   "url": "https://www.pinchain.com/article/354520",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2026-12-25",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354520"
+    },
+    {
+     "source": "paper.people.com.cn",
+     "platform": "people",
+     "strong": true,
+     "tier": "search",
+     "via": "cross",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT3dIenRTTVBGam9kek1YSFUwSUlUTXRILXJ1Ql9YazNkSGJhdXI3Z3NWMldHZUxoS2dDQl82aEF4MFRhZUw1RThQZ01aRmQ2R1AxeG1QLVg0V0d1bnhLbVctNmRKWHFyd1kyQXB5YUI4dHdzLW9oQTBQWDNIUE1ZR0FjTDg?oc=5"
+    },
+    {
+     "source": "paper.people.com.cn",
+     "platform": "people",
+     "strong": true,
+     "via": "google_news",
+     "url": "https://paper.people.com.cn",
+     "title": "中国乡村何以成为“旅游范本” - 人民日报"
+    },
+    {
+     "source": "paper.ce.cn",
+     "platform": "ce",
+     "strong": true,
+     "via": "google_news",
+     "url": "http://paper.ce.cn",
+     "title": "这些中国乡村何以世界最佳 - 中国经济网"
+    },
+    {
+     "source": "news.china.com",
+     "platform": "news.china.com",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://news.china.com",
+     "title": "中国乡村何以成为“旅游范本” 生态与文化共舞 - 中华网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-25 11:45:48",
+   "published": true
+  },
+  {
+   "id": "nfd71ccd47e",
+   "cat": "wenhua",
+   "src": "新华网",
+   "time": "11:45",
+   "date": "12-25",
+   "score": 57,
+   "pick": false,
+   "title": "山乡年味大集喜迎新年",
+   "sum": "山乡年味大集喜迎新年",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "山乡年味大集喜迎新年",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "山乡年味大集喜迎新年"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUnJsem5vaTBidjB5a1BVbEpCTTA3X2Q0T1Q0ZVp5UWpaR1gtX2tOU0VOODVrWkFfUDlEM29fLXVaUndJX1pvRnFjeDlmMVlwNnNJSkg1YlFZNTR4Z2lhaVpUZ3VtLS14OE1rNlB5dElqM28wekVRMDdudkVIVjg?oc=5",
+   "source_id": "search_cunji",
+   "tier": "official",
+   "sdate": "2026-12-25",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "news.cn",
+     "platform": "xinhua",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwUnJsem5vaTBidjB5a1BVbEpCTTA3X2Q0T1Q0ZVp5UWpaR1gtX2tOU0VOODVrWkFfUDlEM29fLXVaUndJX1pvRnFjeDlmMVlwNnNJSkg1YlFZNTR4Z2lhaVpUZ3VtLS14OE1rNlB5dElqM28wekVRMDdudkVIVjg?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-25 11:45:48",
+   "published": true
+  },
   {
    "id": "ne9d9c7c928",
    "cat": "shouzuo",
@@ -1757,6 +1863,78 @@
   }
  ],
  "index": [
+  {
+   "id": "n4ffb704633",
+   "t": "“最佳旅游乡村”中国乡村何以成为“旅游范本”",
+   "s": "中国乡村在多年的发展探索中践行人与自然和谐共生的生态理念，通过保护生态，既改善了百姓居住环境，又为发展创造了条件",
+   "src": "品橙旅游",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 68,
+   "date": "2026-12-25 11:45:48",
+   "h": "“最佳旅游乡村”中国乡村何以成为“旅游范本” 中国乡村在多年的发展探索中践行人与自然和谐共生的生态理念，通过保护生态，既改善了百姓居住环境，又为发展创造了条件 品橙旅游 文化赋能 pinchain.com paper.people.com.cn paper.people.com.cn paper.ce.cn news.china.com"
+  },
+  {
+   "id": "nf2d34f1ab8",
+   "t": "串点成链聚合力 黄岩农文旅融合激活乡村振兴新动能",
+   "s": "串点成链聚合力 黄岩农文旅融合激活乡村振兴新动能",
+   "src": "台州新闻",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 65,
+   "date": "2026-12-25 11:45:48",
+   "h": "串点成链聚合力 黄岩农文旅融合激活乡村振兴新动能 串点成链聚合力 黄岩农文旅融合激活乡村振兴新动能 台州新闻 文化赋能 tz.zjol.com.cn"
+  },
+  {
+   "id": "nfd71ccd47e",
+   "t": "山乡年味大集喜迎新年",
+   "s": "山乡年味大集喜迎新年",
+   "src": "新华网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-25 11:45:48",
+   "h": "山乡年味大集喜迎新年 山乡年味大集喜迎新年 新华网 文化赋能 news.cn"
+  },
+  {
+   "id": "n27222cd094",
+   "t": "六盘水口碑好的民宿有哪些？3大片区实测高分住宿指南+FAQ",
+   "s": "六盘水口碑好的民宿有哪些？3大片区实测高分住宿指南+FAQ",
+   "src": "新浪旅游",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-25 11:45:48",
+   "h": "六盘水口碑好的民宿有哪些？3大片区实测高分住宿指南+faq 六盘水口碑好的民宿有哪些？3大片区实测高分住宿指南+faq 新浪旅游 民宿改造 travel.sina.cn"
+  },
+  {
+   "id": "ncb7d76f837",
+   "t": "民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？2026年12月可用清单",
+   "s": "民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？2026年12月可用清单",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-25 11:45:48",
+   "h": "民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？2026年12月可用清单 民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？2026年12月可用清单 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "n6ff1553e4d",
+   "t": "来青岛选屿光里海景民宿，一线C位观海房睁眼就是太平洋，4人套房任选",
+   "s": "来青岛选屿光里海景民宿，一线C位观海房睁眼就是太平洋，4人套房任选",
+   "src": "抖音",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 42,
+   "date": "2026-12-25 11:45:48",
+   "h": "来青岛选屿光里海景民宿，一线c位观海房睁眼就是太平洋，4人套房任选 来青岛选屿光里海景民宿，一线c位观海房睁眼就是太平洋，4人套房任选 抖音 民宿改造 douyin.com"
+  },
   {
    "id": "ne9d9c7c928",
    "t": "75.6%家长对科创科普研学旅游整体满意",
@@ -4663,7 +4841,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-25 03:19:53",
+  "at": "2026-12-25 11:45:48",
   "date": "2026-12-25",
   "sources": [
    {
@@ -4728,7 +4906,7 @@
     "tier": "industry",
     "type": "html",
     "status": "ok",
-    "count": 12
+    "count": 3
    },
    {
     "id": "pinchain",
@@ -4792,7 +4970,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_feiyi",
@@ -4832,7 +5010,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_cunji",
@@ -4920,7 +5098,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_xhs_cun",
@@ -4952,7 +5130,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 1
    },
    {
     "id": "search_local_life",
@@ -4960,7 +5138,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_local_tandian",
@@ -5059,25 +5237,26 @@
     "count": 40
    }
   ],
-  "rawAll": 415,
-  "rawNew": 152,
-  "analyzed": 5,
-  "duplicates": 147,
-  "published": 1,
+  "rawAll": 403,
+  "rawNew": 191,
+  "analyzed": 6,
+  "duplicates": 185,
+  "published": 2,
   "held": 4,
-  "added": 5,
-  "verifyCalls": 4,
+  "added": 6,
+  "verifyCalls": 5,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 1,
-   "single_source": 4
+   "verified": 1,
+   "single_source": 4,
+   "official": 1
   },
   "byTier": {
-   "official": 1,
    "industry": 1,
-   "search": 1,
+   "search": 2,
+   "official": 1,
    "social": 2
   },
-  "seconds": 359.7
+  "seconds": 368.3
  }
 }

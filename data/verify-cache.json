@@ -1539,5 +1539,55 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-25 03:19:53"
+},
+"4ffb7046330eef0b": {
+"verify": "verified",
+"evidence": [
+{
+"source": "paper.people.com.cn",
+"platform": "people",
+"strong": true,
+"via": "google_news",
+"url": "https://paper.people.com.cn",
+"title": "中国乡村何以成为“旅游范本” - 人民日报"
+},
+{
+"source": "paper.ce.cn",
+"platform": "ce",
+"strong": true,
+"via": "google_news",
+"url": "http://paper.ce.cn",
+"title": "这些中国乡村何以世界最佳 - 中国经济网"
+},
+{
+"source": "news.china.com",
+"platform": "news.china.com",
+"strong": false,
+"via": "google_news",
+"url": "https://news.china.com",
+"title": "中国乡村何以成为“旅游范本” 生态与文化共舞 - 中华网"
+}
+],
+"at": "2026-12-25 11:45:33"
+},
+"f2d34f1ab869a09d": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 11:45:37"
+},
+"27222cd09466d531": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 11:45:41"
+},
+"cb7d76f837bd1f68": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 11:45:44"
+},
+"6ff1553e4d864c60": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-25 11:45:48"
 }
 }
