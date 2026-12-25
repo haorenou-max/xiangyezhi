@@ -1,9 +1,46 @@
 {
- "updatedAt": "2026-12-24 17:56:52",
- "date": "2026-12-24",
- "count": 41,
- "archiveCount": 237,
+ "updatedAt": "2026-12-25 03:19:53",
+ "date": "2026-12-25",
+ "count": 42,
+ "archiveCount": 242,
  "items": [
+  {
+   "id": "ne9d9c7c928",
+   "cat": "shouzuo",
+   "src": "中国旅游报",
+   "time": "03:19",
+   "date": "12-25",
+   "score": 68,
+   "pick": false,
+   "title": "75.6%家长对科创科普研学旅游整体满意",
+   "sum": "《中国科创科普研学旅游发展报告（2026）》发布 75.6%家长对科创科普研学旅游整体满意",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "《中国科创科普研学旅游发展报告（2026）》发布 75.6%家长对科创科普研学旅游整体满意",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "《中国科创科普研学旅游发展报告（2026）》发布 75.6%家长对科创科普研学旅游整体满意"
+   ],
+   "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/25/content_195992.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-25",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/25/content_195992.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-25 03:19:53",
+   "published": true
+  },
   {
    "id": "n97912abc73",
    "cat": "wenhua",
@@ -1720,6 +1757,66 @@
   }
  ],
  "index": [
+  {
+   "id": "ne9d9c7c928",
+   "t": "75.6%家长对科创科普研学旅游整体满意",
+   "s": "《中国科创科普研学旅游发展报告（2026）》发布 75.6%家长对科创科普研学旅游整体满意",
+   "src": "中国旅游报",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 68,
+   "date": "2026-12-25 03:19:53",
+   "h": "75.6%家长对科创科普研学旅游整体满意 《中国科创科普研学旅游发展报告（2026）》发布 75.6%家长对科创科普研学旅游整体满意 中国旅游报 非遗 ctnews.com.cn"
+  },
+  {
+   "id": "nbf339f2ce5",
+   "t": "连接课堂与世界，砂拉越旅游局走进北京高校推广研学旅行",
+   "s": "马来西亚砂拉越旅游局（Sarawak Tourism Board）携手中国在线旅游平台去哪儿旅行，走进北京对外经济贸易大学，开展以“想象之外，遇见砂拉越”为主题的校园旅游推广活动，向中国青年学子介绍砂拉越丰富的自然旅游资源、多元文化、特色美食及深度旅行体验，为大学生未来的毕业旅行、研学旅行和亲友出游…",
+   "src": "闻旅派",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 79,
+   "date": "2026-12-25 03:19:53",
+   "h": "连接课堂与世界，砂拉越旅游局走进北京高校推广研学旅行 马来西亚砂拉越旅游局（sarawak tourism board）携手中国在线旅游平台去哪儿旅行，走进北京对外经济贸易大学，开展以“想象之外，遇见砂拉越”为主题的校园旅游推广活动，向中国青年学子介绍砂拉越丰富的自然旅游资源、多元文化、特色美食及深度旅行体验，为大学生未来的毕业旅行、研学旅行和亲友出游… 闻旅派 非遗 wenlvpai.com 历史库"
+  },
+  {
+   "id": "n744ed7d301",
+   "t": "聊诚评 | 村晚搭台非遗赶集，乡土里藏着文化两创的鲜活答案",
+   "s": "聊诚评 | 村晚搭台非遗赶集，乡土里藏着文化两创的鲜活答案",
+   "src": "鲁网",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 76,
+   "date": "2026-12-25 03:19:53",
+   "h": "聊诚评 | 村晚搭台非遗赶集，乡土里藏着文化两创的鲜活答案 聊诚评 | 村晚搭台非遗赶集，乡土里藏着文化两创的鲜活答案 鲁网 非遗 liaocheng.sdnews.com.cn"
+  },
+  {
+   "id": "n00a22420b3",
+   "t": "2026年民宿房东活动有啥优惠、哪些城市能用？体验权益与覆盖城市梳理",
+   "s": "2026年民宿房东活动有啥优惠、哪些城市能用？体验权益与覆盖城市梳理",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-25 03:19:53",
+   "h": "2026年民宿房东活动有啥优惠、哪些城市能用？体验权益与覆盖城市梳理 2026年民宿房东活动有啥优惠、哪些城市能用？体验权益与覆盖城市梳理 美团 民宿改造 source.meituan.com 历史库"
+  },
+  {
+   "id": "nc0ece541eb",
+   "t": "#山东省烟台市莱山区在花与海别墅民宿看渔人码头日出#歌曲阿祥视频《清风当贝斯》",
+   "s": "#山东省烟台市莱山区在花与海别墅民宿看渔人码头日出#歌曲阿祥视频《清风当贝斯》",
+   "src": "抖音",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 42,
+   "date": "2026-12-25 03:19:53",
+   "h": "#山东省烟台市莱山区在花与海别墅民宿看渔人码头日出#歌曲阿祥视频《清风当贝斯》 #山东省烟台市莱山区在花与海别墅民宿看渔人码头日出#歌曲阿祥视频《清风当贝斯》 抖音 民宿改造 douyin.com"
+  },
   {
    "id": "n26d779a2ea",
    "t": "人民论坛网评| 盘活乡土资源引好共富活水",
@@ -4566,8 +4663,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-24 17:56:52",
-  "date": "2026-12-24",
+  "at": "2026-12-25 03:19:53",
+  "date": "2026-12-25",
   "sources": [
    {
     "id": "mct_yw",
@@ -4663,7 +4760,7 @@
     "tier": "industry",
     "type": "html",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_cunka",
@@ -4863,7 +4960,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_local_tandian",
@@ -4927,7 +5024,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 6
    },
    {
     "id": "baidu_hot",
@@ -4962,22 +5059,25 @@
     "count": 40
    }
   ],
-  "rawAll": 412,
-  "rawNew": 147,
-  "analyzed": 3,
-  "duplicates": 144,
-  "published": 0,
-  "held": 3,
-  "added": 3,
-  "verifyCalls": 3,
+  "rawAll": 415,
+  "rawNew": 152,
+  "analyzed": 5,
+  "duplicates": 147,
+  "published": 1,
+  "held": 4,
+  "added": 5,
+  "verifyCalls": 4,
   "verifyCacheHits": 0,
   "byVerify": {
-   "single_source": 3
+   "official": 1,
+   "single_source": 4
   },
   "byTier": {
-   "search": 2,
-   "social": 1
+   "official": 1,
+   "industry": 1,
+   "search": 1,
+   "social": 2
   },
-  "seconds": 400.1
+  "seconds": 359.7
  }
 }
