@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26 03:14:30",
+ "updatedAt": "2026-12-26 11:13:08",
  "date": "2026-12-26",
  "count": 47,
  "archiveCount": 258,
@@ -5112,7 +5112,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-26 03:14:30",
+  "at": "2026-12-26 11:13:08",
   "date": "2026-12-26",
   "sources": [
    {
@@ -5241,7 +5241,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_feiyi",
@@ -5281,7 +5281,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_cunji",
@@ -5385,7 +5385,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 2
    },
    {
     "id": "search_douyin_life",
@@ -5508,25 +5508,17 @@
     "count": 40
    }
   ],
-  "rawAll": 404,
-  "rawNew": 133,
-  "analyzed": 5,
-  "duplicates": 128,
-  "published": 2,
-  "held": 3,
-  "added": 5,
-  "verifyCalls": 3,
+  "rawAll": 401,
+  "rawNew": 153,
+  "analyzed": 0,
+  "duplicates": 153,
+  "published": 0,
+  "held": 0,
+  "added": 0,
+  "verifyCalls": 0,
   "verifyCacheHits": 0,
-  "byVerify": {
-   "official": 2,
-   "single_source": 2,
-   "verified": 1
-  },
-  "byTier": {
-   "official": 2,
-   "social": 2,
-   "platform": 1
-  },
-  "seconds": 367.9
+  "byVerify": {},
+  "byTier": {},
+  "seconds": 341.5
  }
 }
