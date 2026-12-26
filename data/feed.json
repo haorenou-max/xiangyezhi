@@ -1,9 +1,70 @@
 {
- "updatedAt": "2026-12-26 11:13:08",
+ "updatedAt": "2026-12-26 17:00:07",
  "date": "2026-12-26",
- "count": 47,
- "archiveCount": 258,
+ "count": 48,
+ "archiveCount": 261,
  "items": [
+  {
+   "id": "n9818840592",
+   "cat": "wenhua",
+   "src": "东南网",
+   "time": "17:00",
+   "date": "12-26",
+   "score": 64,
+   "pick": false,
+   "title": "艺术点亮乡村 福建跨年村晚在福清市举行",
+   "sum": "艺术点亮乡村 福建跨年村晚在福清市举行",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "艺术点亮乡村 福建跨年村晚在福清市举行",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "艺术点亮乡村 福建跨年村晚在福清市举行"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NWnRjOXZuQ3JxZFpQRTJpVXVXOTFaeU5aeG1LQjRYQ1lPZzlGVHhfZUlvSk1tUVNFNjRUb1VBV1lQOHJGa2V2cjBoRmlONEFTa0dGR2RjdUduRDE0TlNYbWoxOGpVQ2xvVnFabg?oc=5",
+   "source_id": "search_cunji",
+   "tier": "search",
+   "sdate": "2026-12-26",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "fjnews.fjsen.com",
+     "platform": "fjnews.fjsen.com",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NWnRjOXZuQ3JxZFpQRTJpVXVXOTFaeU5aeG1LQjRYQ1lPZzlGVHhfZUlvSk1tUVNFNjRUb1VBV1lQOHJGa2V2cjBoRmlONEFTa0dGR2RjdUduRDE0TlNYbWoxOGpVQ2xvVnFabg?oc=5"
+    },
+    {
+     "source": "feng.ifeng.com",
+     "platform": "ifeng",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://feng.ifeng.com",
+     "title": "艺术点亮乡村 福建跨年村晚在福清市举行 - 凤凰网"
+    },
+    {
+     "source": "c.m.163.com",
+     "platform": "163",
+     "strong": false,
+     "via": "toutiao",
+     "url": "https://c.m.163.com/news/a/LEU1AGUS05129AQO.html",
+     "title": "热闹 预警 ! 本周六 ， 福建 跨年 村晚 空降 福清 ， 集合 !"
+    },
+    {
+     "source": "weibo.com",
+     "platform": "sina",
+     "strong": false,
+     "via": "toutiao",
+     "url": "https://weibo.com/2/detail/5379983406271796",
+     "title": "12月 26 日 福建 跨年 村晚 将 在 福清 龙田镇 福 庐山 公园 上演"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-26 17:00:07",
+   "published": true
+  },
   {
    "id": "n67c29bb325",
    "cat": "wenhua",
@@ -2014,6 +2075,42 @@
   }
  ],
  "index": [
+  {
+   "id": "n67d9810dc2",
+   "t": "滩涂落日引客来 民宿经济焕新福建霞浦渔村",
+   "s": "滩涂落日引客来 民宿经济焕新福建霞浦渔村",
+   "src": "南美侨报网",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 52,
+   "date": "2026-12-26 17:00:07",
+   "h": "滩涂落日引客来 民宿经济焕新福建霞浦渔村 滩涂落日引客来 民宿经济焕新福建霞浦渔村 南美侨报网 民宿改造 br-cn.com"
+  },
+  {
+   "id": "n9818840592",
+   "t": "艺术点亮乡村 福建跨年村晚在福清市举行",
+   "s": "艺术点亮乡村 福建跨年村晚在福清市举行",
+   "src": "东南网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 64,
+   "date": "2026-12-26 17:00:07",
+   "h": "艺术点亮乡村 福建跨年村晚在福清市举行 艺术点亮乡村 福建跨年村晚在福清市举行 东南网 文化赋能 fjnews.fjsen.com feng.ifeng.com c.m.163.com weibo.com"
+  },
+  {
+   "id": "n9f206c6f3a",
+   "t": "美团民宿房东有啥优惠？特色房东在地体验与参与方法",
+   "s": "美团民宿房东有啥优惠？特色房东在地体验与参与方法",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-26 17:00:07",
+   "h": "美团民宿房东有啥优惠？特色房东在地体验与参与方法 美团民宿房东有啥优惠？特色房东在地体验与参与方法 美团 民宿改造 source.meituan.com 历史库"
+  },
   {
    "id": "na6b741bfc2",
    "t": "张柱在农业农村部直属单位调研并检查安全生产工作时强调 强化政治引领 守牢安全底线 有力有效服务支撑农业农村高质量发展",
@@ -5112,7 +5209,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-26 11:13:08",
+  "at": "2026-12-26 17:00:07",
   "date": "2026-12-26",
   "sources": [
    {
@@ -5241,7 +5338,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 2
    },
    {
     "id": "search_feiyi",
@@ -5281,7 +5378,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_cunji",
@@ -5409,7 +5506,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 6
+    "count": 5
    },
    {
     "id": "search_local_tandian",
@@ -5508,17 +5605,23 @@
     "count": 40
    }
   ],
-  "rawAll": 401,
-  "rawNew": 153,
-  "analyzed": 0,
-  "duplicates": 153,
-  "published": 0,
-  "held": 0,
-  "added": 0,
-  "verifyCalls": 0,
+  "rawAll": 400,
+  "rawNew": 121,
+  "analyzed": 3,
+  "duplicates": 118,
+  "published": 1,
+  "held": 2,
+  "added": 3,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
-  "byVerify": {},
-  "byTier": {},
-  "seconds": 341.5
+  "byVerify": {
+   "single_source": 2,
+   "verified": 1
+  },
+  "byTier": {
+   "search": 2,
+   "social": 1
+  },
+  "seconds": 333.0
  }
 }

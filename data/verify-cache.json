@@ -1671,5 +1671,45 @@
 }
 ],
 "at": "2026-12-26 03:14:30"
+},
+"67d9810dc255a734": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-26 16:59:59"
+},
+"98188405925c9f20": {
+"verify": "verified",
+"evidence": [
+{
+"source": "feng.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://feng.ifeng.com",
+"title": "艺术点亮乡村 福建跨年村晚在福清市举行 - 凤凰网"
+},
+{
+"source": "c.m.163.com",
+"platform": "163",
+"strong": false,
+"via": "toutiao",
+"url": "https://c.m.163.com/news/a/LEU1AGUS05129AQO.html",
+"title": "热闹 预警 ! 本周六 ， 福建 跨年 村晚 空降 福清 ， 集合 !"
+},
+{
+"source": "weibo.com",
+"platform": "sina",
+"strong": false,
+"via": "toutiao",
+"url": "https://weibo.com/2/detail/5379983406271796",
+"title": "12月 26 日 福建 跨年 村晚 将 在 福清 龙田镇 福 庐山 公园 上演"
+}
+],
+"at": "2026-12-26 17:00:03"
+},
+"9f206c6f3af176c5": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-26 17:00:07"
 }
 }
