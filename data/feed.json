@@ -1,9 +1,115 @@
 {
- "updatedAt": "2026-12-25 17:56:42",
- "date": "2026-12-25",
- "count": 45,
- "archiveCount": 253,
+ "updatedAt": "2026-12-26 03:14:30",
+ "date": "2026-12-26",
+ "count": 47,
+ "archiveCount": 258,
  "items": [
+  {
+   "id": "n67c29bb325",
+   "cat": "wenhua",
+   "src": "武汉市人民政府",
+   "time": "03:14",
+   "date": "12-26",
+   "score": 57,
+   "pick": false,
+   "title": "一个村和一群“一个人” ——武汉乡村“共创合伙人”观察",
+   "sum": "一个村和一群“一个人” ——武汉乡村“共创合伙人”观察",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "一个村和一群“一个人” ——武汉乡村“共创合伙人”观察",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "一个村和一群“一个人” ——武汉乡村“共创合伙人”观察"
+   ],
+   "url": "https://www.wuhan.gov.cn/sy/whyw/index_1.shtml",
+   "source_id": "search_cunka",
+   "tier": "official",
+   "sdate": "2026-12-04",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "wuhan.gov.cn",
+     "platform": "wuhan.gov.cn",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaMzh5RExTX2R1M1VRTGdja21lVDhaY0phTDhCeHJLekNncTIwY1BiUWVOdi1wVnViSjdwb3UxeUdZcXZNbWtiNDA4Q0RkTGZWLWFHTGw5MjBQQXUtVlZBSWlZMUY5enBwNWg4S25ZdTI?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-26 03:14:30",
+   "published": true
+  },
+  {
+   "id": "n9fdf1616d8",
+   "cat": "wenhua",
+   "src": "百度热搜",
+   "time": "03:14",
+   "date": "12-26",
+   "score": 66,
+   "pick": false,
+   "title": "广东游客在漠河露营过夜 警方劝阻",
+   "sum": "广东游客在漠河露营过夜 警方劝阻",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "广东游客在漠河露营过夜 警方劝阻",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "广东游客在漠河露营过夜 警方劝阻"
+   ],
+   "url": "https://m.baidu.com/s?word=%E5%B9%BF%E4%B8%9C%E6%B8%B8%E5%AE%A2%E5%9C%A8%E6%BC%A0%E6%B2%B3%E9%9C%B2%E8%90%A5%E8%BF%87%E5%A4%9C+%E8%AD%A6%E6%96%B9%E5%8A%9D%E9%98%BB&sa=fyb_news",
+   "source_id": "baidu_hot",
+   "tier": "platform",
+   "sdate": "",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "m.baidu.com",
+     "platform": "百度热搜",
+     "strong": false,
+     "tier": "platform",
+     "via": "direct",
+     "url": "https://m.baidu.com/s?word=%E5%B9%BF%E4%B8%9C%E6%B8%B8%E5%AE%A2%E5%9C%A8%E6%BC%A0%E6%B2%B3%E9%9C%B2%E8%90%A5%E8%BF%87%E5%A4%9C+%E8%AD%A6%E6%96%B9%E5%8A%9D%E9%98%BB&sa=fyb_news"
+    },
+    {
+     "source": "thepaper.cn",
+     "platform": "thepaper",
+     "strong": true,
+     "via": "google_news",
+     "url": "https://www.thepaper.cn",
+     "title": "-36℃，广东男子在黑龙江漠河室外露营过夜，警方赶到现场劝阻，男子嘴硬：都是成年人，自己能负责；民警：先收拾收拾进屋！ - ThePaper.cn"
+    },
+    {
+     "source": "m.sohu.com",
+     "platform": "sohu",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://m.sohu.com",
+     "title": "-36℃，广东男子在黑龙江漠河室外露营过夜，警方赶到现场劝阻，游客：-40℃我也住过，有什么问题我自己负责 - 搜狐网"
+    },
+    {
+     "source": "news.china.com",
+     "platform": "news.china.com",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://news.china.com",
+     "title": "广东男子在漠河室外露营警方劝阻 极寒天气勿冒险 - 中华网新闻"
+    },
+    {
+     "source": "c.m.163.com",
+     "platform": "163",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://c.m.163.com",
+     "title": "零下36℃，广东游客到黑龙江漠河露营过夜，警方赶到现场劝阻 - 网易新闻客户端"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-26 03:14:30",
+   "published": true
+  },
   {
    "id": "nf2e4d622f9",
    "cat": "wenhua",
@@ -1908,6 +2014,66 @@
   }
  ],
  "index": [
+  {
+   "id": "na6b741bfc2",
+   "t": "张柱在农业农村部直属单位调研并检查安全生产工作时强调 强化政治引领 守牢安全底线 有力有效服务支撑农业农村高质量发展",
+   "s": "本网讯 12月25日，农业农村部党组书记、部长张柱到中国水产科学研究院、农业机械化总站、农村社会事业发展中心、中国农垦经济发展中心调研并检查安全生产工作。他强调，要深入学习贯彻习近平总书记关于“三农”工作的重要论述，认真落实党的二十届五中全会和中央经济工作会议、中央农村工作会议部署，强化政治引领，做…",
+   "src": "农业农村部",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "official",
+   "sc": 5,
+   "date": "2026-12-26 03:14:30",
+   "h": "张柱在农业农村部直属单位调研并检查安全生产工作时强调 强化政治引领 守牢安全底线 有力有效服务支撑农业农村高质量发展 本网讯 12月25日，农业农村部党组书记、部长张柱到中国水产科学研究院、农业机械化总站、农村社会事业发展中心、中国农垦经济发展中心调研并检查安全生产工作。他强调，要深入学习贯彻习近平总书记关于“三农”工作的重要论述，认真落实党的二十届五中全会和中央经济工作会议、中央农村工作会议部署，强化政治引领，做… 农业农村部 文化赋能 moa.gov.cn"
+  },
+  {
+   "id": "n67c29bb325",
+   "t": "一个村和一群“一个人” ——武汉乡村“共创合伙人”观察",
+   "s": "一个村和一群“一个人” ——武汉乡村“共创合伙人”观察",
+   "src": "武汉市人民政府",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-26 03:14:30",
+   "h": "一个村和一群“一个人” ——武汉乡村“共创合伙人”观察 一个村和一群“一个人” ——武汉乡村“共创合伙人”观察 武汉市人民政府 文化赋能 wuhan.gov.cn"
+  },
+  {
+   "id": "n45b9986531",
+   "t": "美团民宿房东活动有啥优惠？五组精选房东带你玩转在地体验",
+   "s": "美团民宿房东活动有啥优惠？五组精选房东带你玩转在地体验",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-26 03:14:30",
+   "h": "美团民宿房东活动有啥优惠？五组精选房东带你玩转在地体验 美团民宿房东活动有啥优惠？五组精选房东带你玩转在地体验 美团 民宿改造 source.meituan.com 历史库"
+  },
+  {
+   "id": "na9aba3525d",
+   "t": "栖溪里露营农场#栖溪里露营农场#亲子户外营地#休闲露营好去处#户外摆摊露营推荐#休闲营地",
+   "s": "栖溪里露营农场#栖溪里露营农场#亲子户外营地#休闲露营好去处#户外摆摊露营推荐#休闲营地",
+   "src": "抖音",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-26 03:14:30",
+   "h": "栖溪里露营农场#栖溪里露营农场#亲子户外营地#休闲露营好去处#户外摆摊露营推荐#休闲营地 栖溪里露营农场#栖溪里露营农场#亲子户外营地#休闲露营好去处#户外摆摊露营推荐#休闲营地 抖音 文化赋能 douyin.com"
+  },
+  {
+   "id": "n9fdf1616d8",
+   "t": "广东游客在漠河露营过夜 警方劝阻",
+   "s": "广东游客在漠河露营过夜 警方劝阻",
+   "src": "百度热搜",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 66,
+   "date": "2026-12-26 03:14:30",
+   "h": "广东游客在漠河露营过夜 警方劝阻 广东游客在漠河露营过夜 警方劝阻 百度热搜 文化赋能 m.baidu.com thepaper.cn m.sohu.com news.china.com c.m.163.com"
+  },
   {
    "id": "nfaaf380b95",
    "t": "2026年订民宿想找房东带玩，民宿房东（美团民宿当地房东带你玩活动）有啥优惠、哪些城市能用？一份按顺序做的实用攻略",
@@ -4946,8 +5112,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-25 17:56:42",
-  "date": "2026-12-25",
+  "at": "2026-12-26 03:14:30",
+  "date": "2026-12-26",
   "sources": [
    {
     "id": "mct_yw",
@@ -4962,8 +5128,8 @@
     "name": "农业农村部",
     "tier": "official",
     "type": "html",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 12
    },
    {
     "id": "gov_yaowen",
@@ -5342,23 +5508,25 @@
     "count": 40
    }
   ],
-  "rawAll": 392,
-  "rawNew": 143,
+  "rawAll": 404,
+  "rawNew": 133,
   "analyzed": 5,
-  "duplicates": 138,
-  "published": 1,
-  "held": 4,
+  "duplicates": 128,
+  "published": 2,
+  "held": 3,
   "added": 5,
-  "verifyCalls": 5,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "single_source": 4,
+   "official": 2,
+   "single_source": 2,
    "verified": 1
   },
   "byTier": {
-   "social": 4,
+   "official": 2,
+   "social": 2,
    "platform": 1
   },
-  "seconds": 306.5
+  "seconds": 367.9
  }
 }

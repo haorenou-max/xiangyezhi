@@ -1623,5 +1623,53 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-25 17:56:42"
+},
+"45b9986531dd2992": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-26 03:14:22"
+},
+"a9aba3525df0ab17": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-26 03:14:26"
+},
+"9fdf1616d89ce81a": {
+"verify": "verified",
+"evidence": [
+{
+"source": "thepaper.cn",
+"platform": "thepaper",
+"strong": true,
+"via": "google_news",
+"url": "https://www.thepaper.cn",
+"title": "-36℃，广东男子在黑龙江漠河室外露营过夜，警方赶到现场劝阻，男子嘴硬：都是成年人，自己能负责；民警：先收拾收拾进屋！ - ThePaper.cn"
+},
+{
+"source": "m.sohu.com",
+"platform": "sohu",
+"strong": false,
+"via": "google_news",
+"url": "https://m.sohu.com",
+"title": "-36℃，广东男子在黑龙江漠河室外露营过夜，警方赶到现场劝阻，游客：-40℃我也住过，有什么问题我自己负责 - 搜狐网"
+},
+{
+"source": "news.china.com",
+"platform": "news.china.com",
+"strong": false,
+"via": "google_news",
+"url": "https://news.china.com",
+"title": "广东男子在漠河室外露营警方劝阻 极寒天气勿冒险 - 中华网新闻"
+},
+{
+"source": "c.m.163.com",
+"platform": "163",
+"strong": false,
+"via": "google_news",
+"url": "https://c.m.163.com",
+"title": "零下36℃，广东游客到黑龙江漠河露营过夜，警方赶到现场劝阻 - 网易新闻客户端"
+}
+],
+"at": "2026-12-26 03:14:30"
 }
 }
