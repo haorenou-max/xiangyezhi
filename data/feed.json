@@ -1,9 +1,83 @@
 {
- "updatedAt": "2026-12-26 17:00:07",
- "date": "2026-12-26",
- "count": 48,
- "archiveCount": 261,
+ "updatedAt": "2026-12-27 02:46:28",
+ "date": "2026-12-27",
+ "count": 50,
+ "archiveCount": 266,
  "items": [
+  {
+   "id": "na10c29fc63",
+   "cat": "wenhua",
+   "src": "人民日报",
+   "time": "02:46",
+   "date": "12-27",
+   "score": 64,
+   "pick": false,
+   "title": "中国乡村何以成为“旅游范本”",
+   "sum": "中国乡村何以成为“旅游范本”",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "中国乡村何以成为“旅游范本”",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "中国乡村何以成为“旅游范本”"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZU1hdmpFOHJMRVVKSFJpOTNCRm1fbjI1T0dtbm9DeGVKb1BvRnM4cXpsYVcyUHdNaW5iM2c2bzJsTklFMGhiTzNITlJLMnh5bzYxcDJjRk9XSG9jNWFqRFFlYm9kemtTSFpjbFR4dl9VQkhNbUpjYTZRZDcyVjZ0S1E4dw?oc=5",
+   "source_id": "search_minsu",
+   "tier": "official",
+   "sdate": "2026-12-25",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "paper.people.com.cn",
+     "platform": "people",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZU1hdmpFOHJMRVVKSFJpOTNCRm1fbjI1T0dtbm9DeGVKb1BvRnM4cXpsYVcyUHdNaW5iM2c2bzJsTklFMGhiTzNITlJLMnh5bzYxcDJjRk9XSG9jNWFqRFFlYm9kemtTSFpjbFR4dl9VQkhNbUpjYTZRZDcyVjZ0S1E4dw?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-27 02:46:28",
+   "published": true
+  },
+  {
+   "id": "ndf25d56bec",
+   "cat": "wenhua",
+   "src": "新华网",
+   "time": "02:46",
+   "date": "12-27",
+   "score": 61,
+   "pick": false,
+   "title": "果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴",
+   "sum": "果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2JYWHBpbnBlTzRkY3psc3N2M2duTzU5OGR3WmxOcWJDaEpmd0tWRVhSRzdIWWZCdGJ3YXdia0ozQTU2Zi0yUXdsVmMtbE1PbmREenJMaEU0NFdaRDN2dVVOSlNIMnZyVXlZWDIxSGM3OHNIdUJ2Z3RJRDdYYWNQNGR3?oc=5",
+   "source_id": "search_cunji",
+   "tier": "official",
+   "sdate": "2026-12-26",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "qh.xinhuanet.com",
+     "platform": "xinhua",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd2JYWHBpbnBlTzRkY3psc3N2M2duTzU5OGR3WmxOcWJDaEpmd0tWRVhSRzdIWWZCdGJ3YXdia0ozQTU2Zi0yUXdsVmMtbE1PbmREenJMaEU0NFdaRDN2dVVOSlNIMnZyVXlZWDIxSGM3OHNIdUJ2Z3RJRDdYYWNQNGR3?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-27 02:46:28",
+   "published": true
+  },
   {
    "id": "n9818840592",
    "cat": "wenhua",
@@ -2075,6 +2149,66 @@
   }
  ],
  "index": [
+  {
+   "id": "na10c29fc63",
+   "t": "中国乡村何以成为“旅游范本”",
+   "s": "中国乡村何以成为“旅游范本”",
+   "src": "人民日报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 64,
+   "date": "2026-12-27 02:46:28",
+   "h": "中国乡村何以成为“旅游范本” 中国乡村何以成为“旅游范本” 人民日报 文化赋能 paper.people.com.cn"
+  },
+  {
+   "id": "n1b0ebeada6",
+   "t": "人民论坛网评| 农文旅融合，绘就好“丰”景",
+   "s": "人民论坛网评| 农文旅融合，绘就好“丰”景",
+   "src": "人民论坛网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "verified",
+   "sc": 48,
+   "date": "2026-12-27 02:46:28",
+   "h": "人民论坛网评| 农文旅融合，绘就好“丰”景 人民论坛网评| 农文旅融合，绘就好“丰”景 人民论坛网 文化赋能 rmlt.com.cn ah.people.com.cn"
+  },
+  {
+   "id": "ndf25d56bec",
+   "t": "果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴",
+   "s": "果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴",
+   "src": "新华网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 61,
+   "date": "2026-12-27 02:46:28",
+   "h": "果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴 果洛甘德：着力打造“藏音小镇” 以民族音乐赋能乡村振兴 新华网 文化赋能 qh.xinhuanet.com"
+  },
+  {
+   "id": "n50d634da8d",
+   "t": "美团民宿房东活动有啥优惠？订房前先弄清这几件事",
+   "s": "美团民宿房东活动有啥优惠？订房前先弄清这几件事",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-27 02:46:28",
+   "h": "美团民宿房东活动有啥优惠？订房前先弄清这几件事 美团民宿房东活动有啥优惠？订房前先弄清这几件事 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "nbb094e91a1",
+   "t": "露营生日派对 #企业团建 #露营生日派对 #帐篷生日派对 #一起去露营 #户外活动场地",
+   "s": "露营生日派对 #企业团建 #露营生日派对 #帐篷生日派对 #一起去露营 #户外活动场地",
+   "src": "抖音",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-27 02:46:28",
+   "h": "露营生日派对 #企业团建 #露营生日派对 #帐篷生日派对 #一起去露营 #户外活动场地 露营生日派对 #企业团建 #露营生日派对 #帐篷生日派对 #一起去露营 #户外活动场地 抖音 文化赋能 douyin.com"
+  },
   {
    "id": "n67d9810dc2",
    "t": "滩涂落日引客来 民宿经济焕新福建霞浦渔村",
@@ -5209,8 +5343,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-26 17:00:07",
-  "date": "2026-12-26",
+  "at": "2026-12-27 02:46:28",
+  "date": "2026-12-27",
   "sources": [
    {
     "id": "mct_yw",
@@ -5378,7 +5512,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_cunji",
@@ -5449,8 +5583,8 @@
     "name": "亲子研学",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 1
+    "status": "empty",
+    "count": 0
    },
    {
     "id": "search_kangyang",
@@ -5570,7 +5704,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 6
+    "count": 5
    },
    {
     "id": "baidu_hot",
@@ -5605,23 +5739,25 @@
     "count": 40
    }
   ],
-  "rawAll": 400,
-  "rawNew": 121,
-  "analyzed": 3,
-  "duplicates": 118,
-  "published": 1,
-  "held": 2,
-  "added": 3,
+  "rawAll": 399,
+  "rawNew": 135,
+  "analyzed": 5,
+  "duplicates": 130,
+  "published": 2,
+  "held": 3,
+  "added": 5,
   "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "single_source": 2,
-   "verified": 1
+   "official": 2,
+   "verified": 1,
+   "single_source": 2
   },
   "byTier": {
-   "search": 2,
-   "social": 1
+   "official": 2,
+   "search": 1,
+   "social": 2
   },
-  "seconds": 333.0
+  "seconds": 324.3
  }
 }

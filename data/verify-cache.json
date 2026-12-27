@@ -1711,5 +1711,29 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-26 17:00:07"
+},
+"1b0ebeada612e649": {
+"verify": "verified",
+"evidence": [
+{
+"source": "ah.people.com.cn",
+"platform": "people",
+"strong": true,
+"via": "google_news",
+"url": "http://ah.people.com.cn",
+"title": "凤阳县殷涧镇：执好农文旅融合之笔 绘就乡村振兴新图景 - 人民网－安徽频道"
+}
+],
+"at": "2026-12-27 02:46:21"
+},
+"50d634da8d36928c": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-27 02:46:25"
+},
+"bb094e91a1e6641c": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-27 02:46:28"
 }
 }
