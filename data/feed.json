@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-27 11:23:25",
+ "updatedAt": "2026-12-27 17:32:59",
  "date": "2026-12-27",
  "count": 51,
- "archiveCount": 273,
+ "archiveCount": 274,
  "items": [
   {
    "id": "n6ae85beb30",
@@ -2190,6 +2190,18 @@
   }
  ],
  "index": [
+  {
+   "id": "n5d05278c77",
+   "t": "专家：彩调传承需以人为本 用乡土韵味续新声",
+   "s": "中新网南宁12月27日电 (俞靖)12月27日，纪念广西戏剧院彩调剧团建团70周年老艺术家座谈会在南宁召开，彩调艺术家和业界人士齐聚一堂，围绕演员塑造、经典复排、剧团建设等议题，为广西彩调剧种传承发展献策",
+   "src": "中新网文化",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "official",
+   "sc": 35,
+   "date": "2026-12-27 17:32:59",
+   "h": "专家：彩调传承需以人为本 用乡土韵味续新声 中新网南宁12月27日电 (俞靖)12月27日，纪念广西戏剧院彩调剧团建团70周年老艺术家座谈会在南宁召开，彩调艺术家和业界人士齐聚一堂，围绕演员塑造、经典复排、剧团建设等议题，为广西彩调剧种传承发展献策 中新网文化 文化赋能 chinanews.com.cn"
+  },
   {
    "id": "n6ae85beb30",
    "t": "安化县：宝塔山村乡村振兴见闻丨橘子火了、村子旺了、日子越过越甜",
@@ -5468,7 +5480,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-27 11:23:25",
+  "at": "2026-12-27 17:32:59",
   "date": "2026-12-27",
   "sources": [
    {
@@ -5725,7 +5737,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 5
    },
    {
     "id": "search_xhs_cun",
@@ -5740,8 +5752,8 @@
     "name": "小红书·乡村文旅",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 3
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "search_douyin_life",
@@ -5781,7 +5793,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 8
+    "count": 5
    },
    {
     "id": "search_meituan_njl",
@@ -5797,7 +5809,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 2
    },
    {
     "id": "search_douyin_site",
@@ -5860,28 +5872,25 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "ok",
-    "count": 40
+    "status": "http_error",
+    "count": 0
    }
   ],
-  "rawAll": 399,
-  "rawNew": 166,
-  "analyzed": 7,
-  "duplicates": 159,
-  "published": 1,
-  "held": 6,
-  "added": 7,
-  "verifyCalls": 6,
+  "rawAll": 352,
+  "rawNew": 94,
+  "analyzed": 1,
+  "duplicates": 93,
+  "published": 0,
+  "held": 1,
+  "added": 1,
+  "verifyCalls": 0,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 1,
-   "single_source": 6
+   "official": 1
   },
   "byTier": {
-   "official": 1,
-   "search": 5,
-   "social": 1
+   "official": 1
   },
-  "seconds": 385.9
+  "seconds": 377.9
  }
 }
