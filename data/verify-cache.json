@@ -1735,5 +1735,53 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-27 02:46:28"
+},
+"60459507beec74de": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "finance.eastmoney.com",
+"platform": "finance.eastmoney.com",
+"strong": false,
+"via": "google_news",
+"url": "https://finance.eastmoney.com",
+"title": "上海首个宜居宜业和美乡村郊野单元控详规划获批，乡村运营主体闻讯奔赴罗店 - 东方财富"
+}
+],
+"at": "2026-12-27 11:23:07"
+},
+"9e19bb1d9f7bcaf5": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-27 11:23:10"
+},
+"0d319988858680a3": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "thepaper.cn",
+"platform": "thepaper",
+"strong": true,
+"via": "google_news",
+"url": "https://www.thepaper.cn",
+"title": "徐州丰县这场村晚，引来苏鲁两省乡亲“走亲戚” - ThePaper.cn"
+}
+],
+"at": "2026-12-27 11:23:14"
+},
+"de7720f21e77765e": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-27 11:23:18"
+},
+"21be958e4fcadc00": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-27 11:23:22"
+},
+"69fd177aa4e2b3e2": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-27 11:23:25"
 }
 }
