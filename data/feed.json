@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-27 17:32:59",
- "date": "2026-12-27",
+ "updatedAt": "2026-12-28 03:02:42",
+ "date": "2026-12-28",
  "count": 51,
- "archiveCount": 274,
+ "archiveCount": 275,
  "items": [
   {
    "id": "n6ae85beb30",
@@ -2190,6 +2190,18 @@
   }
  ],
  "index": [
+  {
+   "id": "n6c04c5b3b5",
+   "t": "民宿房东有啥优惠？2026年美团民宿房东活动规则核对与参与攻略",
+   "s": "民宿房东有啥优惠？2026年美团民宿房东活动规则核对与参与攻略",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-28 03:02:42",
+   "h": "民宿房东有啥优惠？2026年美团民宿房东活动规则核对与参与攻略 民宿房东有啥优惠？2026年美团民宿房东活动规则核对与参与攻略 美团 民宿改造 source.meituan.com"
+  },
   {
    "id": "n5d05278c77",
    "t": "专家：彩调传承需以人为本 用乡土韵味续新声",
@@ -5480,8 +5492,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-27 17:32:59",
-  "date": "2026-12-27",
+  "at": "2026-12-28 03:02:42",
+  "date": "2026-12-28",
   "sources": [
    {
     "id": "mct_yw",
@@ -5640,8 +5652,8 @@
     "name": "小院经济",
     "tier": "search",
     "type": "gnews",
-    "status": "empty",
-    "count": 0
+    "status": "ok",
+    "count": 2
    },
    {
     "id": "search_xiangcun",
@@ -5752,8 +5764,8 @@
     "name": "小红书·乡村文旅",
     "tier": "search",
     "type": "gnews",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 2
    },
    {
     "id": "search_douyin_life",
@@ -5784,8 +5796,8 @@
     "name": "本地生活·点评榜单",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 6
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "search_meituan_site",
@@ -5793,7 +5805,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 8
    },
    {
     "id": "search_meituan_njl",
@@ -5809,7 +5821,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 4
    },
    {
     "id": "search_douyin_site",
@@ -5872,25 +5884,25 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 40
    }
   ],
-  "rawAll": 352,
-  "rawNew": 94,
+  "rawAll": 395,
+  "rawNew": 147,
   "analyzed": 1,
-  "duplicates": 93,
+  "duplicates": 146,
   "published": 0,
   "held": 1,
   "added": 1,
-  "verifyCalls": 0,
+  "verifyCalls": 1,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 1
+   "single_source": 1
   },
   "byTier": {
-   "official": 1
+   "social": 1
   },
-  "seconds": 377.9
+  "seconds": 351.6
  }
 }
