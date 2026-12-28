@@ -1788,5 +1788,24 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-28 03:02:42"
+},
+"d699092a795436a8": {
+"verify": "single_source",
+"evidence": [
+{
+"source": "m.36kr.com",
+"platform": "m.36kr.com",
+"strong": false,
+"via": "google_news",
+"url": "https://m.36kr.com",
+"title": "一批想靠空房改民宿赚钱的房东，亏惨了 - 36Kr"
+}
+],
+"at": "2026-12-28 13:32:58"
+},
+"796f4832915a8745": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-28 13:33:02"
 }
 }
