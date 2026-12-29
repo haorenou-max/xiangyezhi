@@ -1,9 +1,55 @@
 {
- "updatedAt": "2026-12-29 04:48:33",
+ "updatedAt": "2026-12-29 12:56:42",
  "date": "2026-12-29",
- "count": 57,
- "archiveCount": 289,
+ "count": 58,
+ "archiveCount": 292,
  "items": [
+  {
+   "id": "n323714c3da",
+   "cat": "shouzuo",
+   "src": "品橙旅游",
+   "time": "12:56",
+   "date": "12-29",
+   "score": 91,
+   "pick": true,
+   "title": "从灯会到非遗巡游 多地提前“热场”元旦假期",
+   "sum": "随着元旦的临近，各地文旅市场逐步升温。安徽、陕西和贵州等地，推出多种精彩纷呈的游园活动，并联动周边商户，打造多元消费场景",
+   "why": "【优先看】手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "随着元旦的临近，各地文旅市场逐步升温。",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "随着元旦的临近，各地文旅市场逐步升温。",
+    "安徽、陕西和贵州等地，推出多种精彩纷呈的游园活动，并联动周边商户，打造多元消费场景。"
+   ],
+   "url": "https://www.pinchain.com/article/354616",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2026-12-29",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354616"
+    },
+    {
+     "source": "news.cctv.com",
+     "platform": "cctv",
+     "strong": true,
+     "via": "google_news",
+     "url": "https://news.cctv.com",
+     "title": "元旦假期临近 从灯会到非遗巡游 多地提前“热场” - 央视网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-29 12:56:42",
+   "published": true
+  },
   {
    "id": "n8bb967e9f7",
    "cat": "wenhua",
@@ -2412,6 +2458,42 @@
   }
  ],
  "index": [
+  {
+   "id": "n323714c3da",
+   "t": "从灯会到非遗巡游 多地提前“热场”元旦假期",
+   "s": "随着元旦的临近，各地文旅市场逐步升温。安徽、陕西和贵州等地，推出多种精彩纷呈的游园活动，并联动周边商户，打造多元消费场景",
+   "src": "品橙旅游",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "verified",
+   "sc": 91,
+   "date": "2026-12-29 12:56:42",
+   "h": "从灯会到非遗巡游 多地提前“热场”元旦假期 随着元旦的临近，各地文旅市场逐步升温。安徽、陕西和贵州等地，推出多种精彩纷呈的游园活动，并联动周边商户，打造多元消费场景 品橙旅游 非遗 pinchain.com news.cctv.com"
+  },
+  {
+   "id": "nca0e78551b",
+   "t": "饶平县深耕农村电商新业态 打造县域农产品数字化发展全国典型",
+   "s": "饶平县深耕农村电商新业态 打造县域农产品数字化发展全国典型",
+   "src": "潮州日报",
+   "cat": "nongte",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 52,
+   "date": "2026-12-29 12:56:42",
+   "h": "饶平县深耕农村电商新业态 打造县域农产品数字化发展全国典型 饶平县深耕农村电商新业态 打造县域农产品数字化发展全国典型 潮州日报 伴手礼 chaozhoudaily.com"
+  },
+  {
+   "id": "n5e05be1a1e",
+   "t": "2026年朋友聚会带院子做手工的民宿怎么订？美团民宿房东体验盘点",
+   "s": "2026年朋友聚会带院子做手工的民宿怎么订？美团民宿房东体验盘点",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 65,
+   "date": "2026-12-29 12:56:42",
+   "h": "2026年朋友聚会带院子做手工的民宿怎么订？美团民宿房东体验盘点 2026年朋友聚会带院子做手工的民宿怎么订？美团民宿房东体验盘点 美团 民宿改造 source.meituan.com 历史库"
+  },
   {
    "id": "n8bb967e9f7",
    "t": "“大陆是最好的出口市场”——走访台湾台东果农",
@@ -5882,7 +5964,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-29 04:48:33",
+  "at": "2026-12-29 12:56:42",
   "date": "2026-12-29",
   "sources": [
    {
@@ -5907,7 +5989,7 @@
     "tier": "official",
     "type": "html",
     "status": "ok",
-    "count": 7
+    "count": 6
    },
    {
     "id": "ctnews",
@@ -6139,7 +6221,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_xhs_cun",
@@ -6179,7 +6261,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 2
    },
    {
     "id": "search_local_tandian",
@@ -6203,7 +6285,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_meituan_feiyi",
@@ -6278,23 +6360,24 @@
     "count": 40
    }
   ],
-  "rawAll": 398,
-  "rawNew": 141,
+  "rawAll": 396,
+  "rawNew": 187,
   "analyzed": 3,
-  "duplicates": 138,
-  "published": 2,
-  "held": 1,
+  "duplicates": 184,
+  "published": 1,
+  "held": 2,
   "added": 3,
-  "verifyCalls": 1,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 2,
-   "single_source": 1
+   "verified": 1,
+   "single_source": 2
   },
   "byTier": {
-   "official": 2,
+   "industry": 1,
+   "search": 1,
    "social": 1
   },
-  "seconds": 323.4
+  "seconds": 374.7
  }
 }
