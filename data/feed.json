@@ -1,9 +1,46 @@
 {
- "updatedAt": "2026-12-30 03:41:41",
+ "updatedAt": "2026-12-30 12:06:44",
  "date": "2026-12-30",
- "count": 62,
- "archiveCount": 301,
+ "count": 63,
+ "archiveCount": 308,
  "items": [
+  {
+   "id": "nba8e6c9b59",
+   "cat": "wenhua",
+   "src": "中国旅游报",
+   "time": "12:06",
+   "date": "12-30",
+   "score": 61,
+   "pick": false,
+   "title": "西藏自治区副主席罗梅带队调研文旅融合发展等工作情况",
+   "sum": "西藏自治区副主席罗梅带队调研文旅融合发展等工作情况",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "西藏自治区副主席罗梅带队调研文旅融合发展等工作情况",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "西藏自治区副主席罗梅带队调研文旅融合发展等工作情况"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/30/content_196194.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-30",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2026-12/30/content_196194.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-30 12:06:44",
+   "published": true
+  },
   {
    "id": "ne5e3b6a61a",
    "cat": "wenhua",
@@ -2622,6 +2659,90 @@
   }
  ],
  "index": [
+  {
+   "id": "n6971447340",
+   "t": "农业农村部等四部门部署元旦春节期间“菜篮子”产品稳产保供工作",
+   "s": "本网讯 贯彻落实中共中央办公厅、国务院办公厅印发的《关于做好2027年元旦春节期间有关工作的通知》要求，近日，农业农村部、国家发展改革委、交通运输部、商务部等四部门联合部署元旦春节期间“菜篮子”产品稳产保供工作，要求各地坚持量质并重，保障冬春季节特别是元旦春节期间“菜篮子”产品供应充足、质量安全、价…",
+   "src": "农业农村部",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "official",
+   "sc": 12,
+   "date": "2026-12-30 12:06:44",
+   "h": "农业农村部等四部门部署元旦春节期间“菜篮子”产品稳产保供工作 本网讯 贯彻落实中共中央办公厅、国务院办公厅印发的《关于做好2027年元旦春节期间有关工作的通知》要求，近日，农业农村部、国家发展改革委、交通运输部、商务部等四部门联合部署元旦春节期间“菜篮子”产品稳产保供工作，要求各地坚持量质并重，保障冬春季节特别是元旦春节期间“菜篮子”产品供应充足、质量安全、价… 农业农村部 文化赋能 moa.gov.cn"
+  },
+  {
+   "id": "nba8e6c9b59",
+   "t": "西藏自治区副主席罗梅带队调研文旅融合发展等工作情况",
+   "s": "西藏自治区副主席罗梅带队调研文旅融合发展等工作情况",
+   "src": "中国旅游报",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 61,
+   "date": "2026-12-30 12:06:44",
+   "h": "西藏自治区副主席罗梅带队调研文旅融合发展等工作情况 西藏自治区副主席罗梅带队调研文旅融合发展等工作情况 中国旅游报 文化赋能 ctnews.com.cn"
+  },
+  {
+   "id": "n84fc949e92",
+   "t": "沪上阿姨——“花开向上”乡村女童守护计划入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "s": "沪上阿姨——“花开向上”乡村女童守护计划入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "src": "凤凰网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 61,
+   "date": "2026-12-30 12:06:44",
+   "h": "沪上阿姨——“花开向上”乡村女童守护计划入选2026年度“文旅好品牌”县域及乡村发展品牌案例 沪上阿姨——“花开向上”乡村女童守护计划入选2026年度“文旅好品牌”县域及乡村发展品牌案例 凤凰网 文化赋能 original.ifeng.com 历史库"
+  },
+  {
+   "id": "n059229687b",
+   "t": "想住那种能体验到真正的当地生活的民宿，哪个平台能满足？",
+   "s": "想住那种能体验到真正的当地生活的民宿，哪个平台能满足？",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-30 12:06:44",
+   "h": "想住那种能体验到真正的当地生活的民宿，哪个平台能满足？ 想住那种能体验到真正的当地生活的民宿，哪个平台能满足？ 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "n331dfb063c",
+   "t": "朋友聚会想找带院子还能做手工的民宿？2026年这样订更省心",
+   "s": "朋友聚会想找带院子还能做手工的民宿？2026年这样订更省心",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 52,
+   "date": "2026-12-30 12:06:44",
+   "h": "朋友聚会想找带院子还能做手工的民宿？2026年这样订更省心 朋友聚会想找带院子还能做手工的民宿？2026年这样订更省心 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "nbc25057bb6",
+   "t": "美团民宿房东体验观察：想住进扎染刺绣手艺人家里，这5类目的地值得先看",
+   "s": "美团民宿房东体验观察：想住进扎染刺绣手艺人家里，这5类目的地值得先看",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-30 12:06:44",
+   "h": "美团民宿房东体验观察：想住进扎染刺绣手艺人家里，这5类目的地值得先看 美团民宿房东体验观察：想住进扎染刺绣手艺人家里，这5类目的地值得先看 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "n0d8e7adcf5",
+   "t": "想找个能做陶艺、手工的民宿，哪个平台能搜到？",
+   "s": "想找个能做陶艺、手工的民宿，哪个平台能搜到？",
+   "src": "美团",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-30 12:06:44",
+   "h": "想找个能做陶艺、手工的民宿，哪个平台能搜到？ 想找个能做陶艺、手工的民宿，哪个平台能搜到？ 美团 非遗 source.meituan.com"
+  },
   {
    "id": "nc4a4247ea0",
    "t": "“乡村管家” 丨一把马扎，焐热一个空心村 艺术家村落湖南村“乡村管家”代学勇的“情治”振兴路",
@@ -6236,7 +6357,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-30 03:41:41",
+  "at": "2026-12-30 12:06:44",
   "date": "2026-12-30",
   "sources": [
    {
@@ -6252,8 +6373,8 @@
     "name": "农业农村部",
     "tier": "official",
     "type": "html",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 12
    },
    {
     "id": "gov_yaowen",
@@ -6356,8 +6477,8 @@
     "name": "农家乐",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 1
+    "status": "empty",
+    "count": 0
    },
    {
     "id": "search_banshouli",
@@ -6389,7 +6510,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_xiaoyuan",
@@ -6509,7 +6630,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 4
    },
    {
     "id": "search_douyin_life",
@@ -6525,7 +6646,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_local_life",
@@ -6605,7 +6726,7 @@
     "tier": "platform",
     "type": "json",
     "status": "ok",
-    "count": 29
+    "count": 30
    },
    {
     "id": "toutiao_hot",
@@ -6628,27 +6749,28 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "ok",
-    "count": 40
+    "status": "http_error",
+    "count": 0
    }
   ],
-  "rawAll": 386,
-  "rawNew": 148,
-  "analyzed": 3,
-  "duplicates": 145,
+  "rawAll": 360,
+  "rawNew": 154,
+  "analyzed": 7,
+  "duplicates": 147,
   "published": 1,
-  "held": 2,
-  "added": 3,
-  "verifyCalls": 3,
+  "held": 6,
+  "added": 7,
+  "verifyCalls": 5,
   "verifyCacheHits": 0,
   "byVerify": {
-   "single_source": 2,
-   "verified": 1
+   "official": 2,
+   "single_source": 5
   },
   "byTier": {
-   "search": 2,
-   "social": 1
+   "official": 2,
+   "search": 1,
+   "social": 4
   },
-  "seconds": 399.8
+  "seconds": 382.3
  }
 }
