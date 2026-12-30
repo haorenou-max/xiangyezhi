@@ -1875,5 +1875,29 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2026-12-29 19:04:04"
+},
+"c4a4247ea0d3e4e3": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-30 03:41:33"
+},
+"e5e3b6a61a7c535d": {
+"verify": "verified",
+"evidence": [
+{
+"source": "feng.ifeng.com",
+"platform": "ifeng",
+"strong": false,
+"via": "google_news",
+"url": "https://feng.ifeng.com",
+"title": "以“小”切口做好乡村旅游“大”文章——北京市乡村“小而美”文旅业态供需对接会成功举办 - 凤凰网"
+}
+],
+"at": "2026-12-30 03:41:37"
+},
+"7f760630290ad7f3": {
+"verify": "single_source",
+"evidence": [],
+"at": "2026-12-30 03:41:41"
 }
 }

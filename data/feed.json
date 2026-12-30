@@ -1,9 +1,62 @@
 {
- "updatedAt": "2026-12-29 19:04:04",
- "date": "2026-12-29",
- "count": 61,
- "archiveCount": 298,
+ "updatedAt": "2026-12-30 03:41:41",
+ "date": "2026-12-30",
+ "count": 62,
+ "archiveCount": 301,
  "items": [
+  {
+   "id": "ne5e3b6a61a",
+   "cat": "wenhua",
+   "src": "微博",
+   "time": "03:41",
+   "date": "12-30",
+   "score": 70,
+   "pick": false,
+   "title": "“小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办",
+   "sum": "“小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "“小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "“小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdk92ZVEyOC03bFoyd3AwWmwyQzNJdTA3anpjbUl6aE5WMDFwQUFOZmZXNl9pV3BUMVJOTTh2S1JxcWxYbF9rUFE0WnVSTGJuejEwdlJiM2hyZm00Q3MxY2hnZ3FFcXJwOXgwTTBrV210ZGpkSk9GQVFLSmVJRGo1WW1rNldkQQ?oc=5",
+   "source_id": "search_local_life",
+   "tier": "search",
+   "sdate": "2026-12-25",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "weibo.com",
+     "platform": "sina",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdk92ZVEyOC03bFoyd3AwWmwyQzNJdTA3anpjbUl6aE5WMDFwQUFOZmZXNl9pV3BUMVJOTTh2S1JxcWxYbF9rUFE0WnVSTGJuejEwdlJiM2hyZm00Q3MxY2hnZ3FFcXJwOXgwTTBrV210ZGpkSk9GQVFLSmVJRGo1WW1rNldkQQ?oc=5"
+    },
+    {
+     "source": "历史库",
+     "platform": "src:__hist__",
+     "strong": false,
+     "tier": "media",
+     "via": "cross",
+     "url": ""
+    },
+    {
+     "source": "feng.ifeng.com",
+     "platform": "ifeng",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://feng.ifeng.com",
+     "title": "以“小”切口做好乡村旅游“大”文章——北京市乡村“小而美”文旅业态供需对接会成功举办 - 凤凰网"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-30 03:41:41",
+   "published": true
+  },
   {
    "id": "n1a1db51524",
    "cat": "shouzuo",
@@ -2569,6 +2622,42 @@
   }
  ],
  "index": [
+  {
+   "id": "nc4a4247ea0",
+   "t": "“乡村管家” 丨一把马扎，焐热一个空心村 艺术家村落湖南村“乡村管家”代学勇的“情治”振兴路",
+   "s": "“乡村管家” 丨一把马扎，焐热一个空心村 艺术家村落湖南村“乡村管家”代学勇的“情治”振兴路",
+   "src": "新疆网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-30 03:41:41",
+   "h": "“乡村管家” 丨一把马扎，焐热一个空心村 艺术家村落湖南村“乡村管家”代学勇的“情治”振兴路 “乡村管家” 丨一把马扎，焐热一个空心村 艺术家村落湖南村“乡村管家”代学勇的“情治”振兴路 新疆网 文化赋能 xinjiangnet.com.cn"
+  },
+  {
+   "id": "ne5e3b6a61a",
+   "t": "“小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办",
+   "s": "“小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办",
+   "src": "微博",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "verified",
+   "sc": 70,
+   "date": "2026-12-30 03:41:41",
+   "h": "“小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办 “小” 切口做好乡村旅游 “大” 文章，文旅业态供需对接会成功举办 微博 文化赋能 weibo.com 历史库 feng.ifeng.com"
+  },
+  {
+   "id": "n7f76063029",
+   "t": "民宿里学非遗手艺？我替大伙儿先“踩”了一圈，这届房东是真藏龙卧虎",
+   "s": "民宿里学非遗手艺？我替大伙儿先“踩”了一圈，这届房东是真藏龙卧虎",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 62,
+   "date": "2026-12-30 03:41:41",
+   "h": "民宿里学非遗手艺？我替大伙儿先“踩”了一圈，这届房东是真藏龙卧虎 民宿里学非遗手艺？我替大伙儿先“踩”了一圈，这届房东是真藏龙卧虎 美团 非遗 source.meituan.com"
+  },
   {
    "id": "n1a1db51524",
    "t": "贵州“村字号”赛事搭台，非遗“唱”了什么戏？",
@@ -6147,8 +6236,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-29 19:04:04",
-  "date": "2026-12-29",
+  "at": "2026-12-30 03:41:41",
+  "date": "2026-12-30",
   "sources": [
    {
     "id": "mct_yw",
@@ -6163,8 +6252,8 @@
     "name": "农业农村部",
     "tier": "official",
     "type": "html",
-    "status": "ok",
-    "count": 12
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "gov_yaowen",
@@ -6235,8 +6324,8 @@
     "name": "执惠",
     "tier": "industry",
     "type": "html",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 7
    },
    {
     "id": "canyin88",
@@ -6308,7 +6397,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 1
    },
    {
     "id": "search_xiangcun",
@@ -6436,7 +6525,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 3
    },
    {
     "id": "search_local_life",
@@ -6444,7 +6533,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 5
    },
    {
     "id": "search_local_tandian",
@@ -6516,7 +6605,7 @@
     "tier": "platform",
     "type": "json",
     "status": "ok",
-    "count": 30
+    "count": 29
    },
    {
     "id": "toutiao_hot",
@@ -6539,28 +6628,27 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 40
    }
   ],
-  "rawAll": 350,
-  "rawNew": 98,
-  "analyzed": 6,
-  "duplicates": 92,
-  "published": 3,
-  "held": 3,
-  "added": 6,
+  "rawAll": 386,
+  "rawNew": 148,
+  "analyzed": 3,
+  "duplicates": 145,
+  "published": 1,
+  "held": 2,
+  "added": 3,
   "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 3,
-   "single_source": 3
+   "single_source": 2,
+   "verified": 1
   },
   "byTier": {
-   "official": 3,
-   "search": 1,
-   "social": 2
+   "search": 2,
+   "social": 1
   },
-  "seconds": 409.8
+  "seconds": 399.8
  }
 }
