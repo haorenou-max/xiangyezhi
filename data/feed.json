@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-30 18:40:01",
- "date": "2026-12-30",
+ "updatedAt": "2026-12-31 03:50:19",
+ "date": "2026-12-31",
  "count": 65,
- "archiveCount": 312,
+ "archiveCount": 316,
  "items": [
   {
    "id": "ndadfe29dc1",
@@ -2736,6 +2736,54 @@
   }
  ],
  "index": [
+  {
+   "id": "n70d7229299",
+   "t": "当都市年轻人从村咖发现乡村",
+   "s": "当都市年轻人从村咖发现乡村",
+   "src": "上观",
+   "cat": "canyin",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2026-12-31 03:50:19",
+   "h": "当都市年轻人从村咖发现乡村 当都市年轻人从村咖发现乡村 上观 场景营造 jfdaily.com"
+  },
+  {
+   "id": "n6df3462221",
+   "t": "安徽歙县——“徽州鱼灯”非遗传承与品牌创新入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "s": "安徽歙县——“徽州鱼灯”非遗传承与品牌创新入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "src": "凤凰网",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 78,
+   "date": "2026-12-31 03:50:19",
+   "h": "安徽歙县——“徽州鱼灯”非遗传承与品牌创新入选2026年度“文旅好品牌”县域及乡村发展品牌案例 安徽歙县——“徽州鱼灯”非遗传承与品牌创新入选2026年度“文旅好品牌”县域及乡村发展品牌案例 凤凰网 非遗 original.ifeng.com 历史库"
+  },
+  {
+   "id": "n9f1cb69cb3",
+   "t": "农技推广如何“破圈”？重庆市大足区这场AI培训解锁短视频助农新技能",
+   "s": "农技推广如何“破圈”？重庆市大足区这场AI培训解锁短视频助农新技能",
+   "src": "上游新闻",
+   "cat": "nongte",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 44,
+   "date": "2026-12-31 03:50:19",
+   "h": "农技推广如何“破圈”？重庆市大足区这场ai培训解锁短视频助农新技能 农技推广如何“破圈”？重庆市大足区这场ai培训解锁短视频助农新技能 上游新闻 短视频 cqcb.com"
+  },
+  {
+   "id": "n3c2adf360a",
+   "t": "带娃亲测：住进非遗手艺人家里，扎染刺绣一次玩明白",
+   "s": "带娃亲测：住进非遗手艺人家里，扎染刺绣一次玩明白",
+   "src": "美团",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 51,
+   "date": "2026-12-31 03:50:19",
+   "h": "带娃亲测：住进非遗手艺人家里，扎染刺绣一次玩明白 带娃亲测：住进非遗手艺人家里，扎染刺绣一次玩明白 美团 非遗 source.meituan.com"
+  },
   {
    "id": "ndadfe29dc1",
    "t": "当非遗“住”进千年书院 “非遗在校园”系列活动在岳麓书院启幕",
@@ -6482,8 +6530,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-30 18:40:01",
-  "date": "2026-12-30",
+  "at": "2026-12-31 03:50:19",
+  "date": "2026-12-31",
   "sources": [
    {
     "id": "mct_yw",
@@ -6642,8 +6690,8 @@
     "name": "小院经济",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 1
+    "status": "empty",
+    "count": 0
    },
    {
     "id": "search_xiangcun",
@@ -6682,8 +6730,8 @@
     "name": "乡村夜经济",
     "tier": "search",
     "type": "gnews",
-    "status": "empty",
-    "count": 0
+    "status": "ok",
+    "count": 1
    },
    {
     "id": "search_laowu",
@@ -6739,7 +6787,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 2
    },
    {
     "id": "search_xhs_cun",
@@ -6771,7 +6819,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_local_life",
@@ -6878,24 +6926,22 @@
     "count": 40
    }
   ],
-  "rawAll": 400,
-  "rawNew": 133,
+  "rawAll": 398,
+  "rawNew": 151,
   "analyzed": 4,
-  "duplicates": 129,
-  "published": 2,
-  "held": 2,
+  "duplicates": 147,
+  "published": 0,
+  "held": 4,
   "added": 4,
-  "verifyCalls": 2,
+  "verifyCalls": 4,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 2,
-   "single_source": 2
+   "single_source": 4
   },
   "byTier": {
-   "official": 2,
-   "search": 1,
+   "search": 3,
    "social": 1
   },
-  "seconds": 341.3
+  "seconds": 340.3
  }
 }
