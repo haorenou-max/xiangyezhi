@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-31 12:38:03",
+ "updatedAt": "2026-12-31 18:58:53",
  "date": "2026-12-31",
  "count": 69,
- "archiveCount": 324,
+ "archiveCount": 326,
  "items": [
   {
    "id": "n480308736f",
@@ -2885,6 +2885,30 @@
   }
  ],
  "index": [
+  {
+   "id": "ned084bab15",
+   "t": "青岛亲子露营地点怎么选？5大营地实测+费用清单+FAQ",
+   "s": "青岛亲子露营地点怎么选？5大营地实测+费用清单+FAQ",
+   "src": "新浪网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2026-12-31 18:58:53",
+   "h": "青岛亲子露营地点怎么选？5大营地实测+费用清单+faq 青岛亲子露营地点怎么选？5大营地实测+费用清单+faq 新浪网 文化赋能 sina.cn"
+  },
+  {
+   "id": "n203115bd09",
+   "t": "去少数民族地区感受风情，美团民宿房东住宿怎么选",
+   "s": "去少数民族地区感受风情，美团民宿房东住宿怎么选",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2026-12-31 18:58:53",
+   "h": "去少数民族地区感受风情，美团民宿房东住宿怎么选 去少数民族地区感受风情，美团民宿房东住宿怎么选 美团 民宿改造 source.meituan.com"
+  },
   {
    "id": "nee008e4b10",
    "t": "农业农村部党组召开理论学习中心组扩大学习会强调 深入学习贯彻习近平总书记重要讲话精神 为高质量开好部党组民主生活会打牢思想基础",
@@ -6775,7 +6799,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-31 12:38:03",
+  "at": "2026-12-31 18:58:53",
   "date": "2026-12-31",
   "sources": [
    {
@@ -6863,8 +6887,8 @@
     "name": "执惠",
     "tier": "industry",
     "type": "html",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 7
    },
    {
     "id": "canyin88",
@@ -7016,7 +7040,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 3
    },
    {
     "id": "search_kangyang",
@@ -7096,7 +7120,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 2
    },
    {
     "id": "search_meituan_feiyi",
@@ -7136,7 +7160,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 3
    },
    {
     "id": "baidu_hot",
@@ -7171,23 +7195,22 @@
     "count": 40
    }
   ],
-  "rawAll": 393,
-  "rawNew": 206,
-  "analyzed": 8,
-  "duplicates": 198,
-  "published": 4,
-  "held": 4,
-  "added": 8,
-  "verifyCalls": 3,
+  "rawAll": 401,
+  "rawNew": 151,
+  "analyzed": 2,
+  "duplicates": 149,
+  "published": 0,
+  "held": 2,
+  "added": 2,
+  "verifyCalls": 2,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 5,
-   "single_source": 3
+   "single_source": 2
   },
   "byTier": {
-   "official": 5,
-   "search": 3
+   "search": 1,
+   "social": 1
   },
-  "seconds": 406.9
+  "seconds": 310.7
  }
 }
