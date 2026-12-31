@@ -1,9 +1,158 @@
 {
- "updatedAt": "2026-12-31 03:50:19",
+ "updatedAt": "2026-12-31 12:38:03",
  "date": "2026-12-31",
- "count": 65,
- "archiveCount": 316,
+ "count": 69,
+ "archiveCount": 324,
  "items": [
+  {
+   "id": "n480308736f",
+   "cat": "minsu",
+   "src": "中国旅游报",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 68,
+   "pick": false,
+   "title": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "sum": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "2026年全国甲级、乙级旅游民宿评定结果公示"
+   ],
+   "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/31/content_196258.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-31",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/31/content_196258.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
+  {
+   "id": "nceb8cda19a",
+   "cat": "shouzuo",
+   "src": "中新网文化",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 78,
+   "pick": true,
+   "title": "展千年民间文脉 西安市非遗馆焕新迎接八方客",
+   "sum": "中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。历经半年提升改造，这座西北地区首家非遗博物馆以全新面貌对外开放",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。",
+    "历经半年提升改造，这座西北地区首家非遗博物馆以全新面貌对外开放。"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758029.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-31",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758029.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
+  {
+   "id": "n2696daf23a",
+   "cat": "canyin",
+   "src": "中国日报网",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 57,
+   "pick": false,
+   "title": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "sum": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
+   "quote": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "tags": [
+    "场景营造"
+   ],
+   "body": [
+    "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XMGhoNjduS0k2S1hxS0lvaVBZR29aWXdkcFgtdmk2SlRjUVlGQTl4cUNvdVp1YU85Mlk4aFRHZUIzOHhCbzJOSXo2UkktYy0tR2RZb3JXaXVYM0todEpFN0gxTjZPOFBCb1pxSWFubHIxN2ViaEltVnZMeUk?oc=5",
+   "source_id": "search_minsu",
+   "tier": "official",
+   "sdate": "2026-12-31",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "cn.chinadaily.com.cn",
+     "platform": "chinadaily",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XMGhoNjduS0k2S1hxS0lvaVBZR29aWXdkcFgtdmk2SlRjUVlGQTl4cUNvdVp1YU85Mlk4aFRHZUIzOHhCbzJOSXo2UkktYy0tR2RZb3JXaXVYM0todEpFN0gxTjZPOFBCb1pxSWFubHIxN2ViaEltVnZMeUk?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
+  {
+   "id": "n857fd96e3d",
+   "cat": "wenhua",
+   "src": "中国新闻网",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 50,
+   "pick": false,
+   "title": "村里的地怎么用？云南划出正负清单- 中新网",
+   "sum": "村里的地怎么用？云南划出正负清单- 中新网",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "村里的地怎么用？云南划出正负清单- 中新网",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "村里的地怎么用？云南划出正负清单- 中新网"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hU3ZjRjVxb0ZRblEyWnp2Y3R3MmdfME5oWjVCVTRPRmJaUVZoczBGQVVxdElMeDFlSExWOEVSbTNEQkROZzJ4Wk45dHp1U3hJRnBqTkRneVczZThueFZRajZBWjJFRU1k?oc=5",
+   "source_id": "search_luying",
+   "tier": "official",
+   "sdate": "2026-12-16",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "yn.chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hU3ZjRjVxb0ZRblEyWnp2Y3R3MmdfME5oWjVCVTRPRmJaUVZoczBGQVVxdElMeDFlSExWOEVSbTNEQkROZzJ4Wk45dHp1U3hJRnBqTkRneVczZThueFZRajZBWjJFRU1k?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
   {
    "id": "ndadfe29dc1",
    "cat": "shouzuo",
@@ -2736,6 +2885,102 @@
   }
  ],
  "index": [
+  {
+   "id": "nee008e4b10",
+   "t": "农业农村部党组召开理论学习中心组扩大学习会强调 深入学习贯彻习近平总书记重要讲话精神 为高质量开好部党组民主生活会打牢思想基础",
+   "s": "本网讯 12月31日，农业农村部党组召开理论学习中心组扩大学习会，深入学习领会习近平党建思想和党的二十届五中全会精神，传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神，研究贯彻落实举措，为高质量开好2026年度部党组民主生活会打牢思想基础。部党组书记、部长张柱主持会议，部党组成员作交流…",
+   "src": "农业农村部",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "official",
+   "sc": 5,
+   "date": "2026-12-31 12:38:03",
+   "h": "农业农村部党组召开理论学习中心组扩大学习会强调 深入学习贯彻习近平总书记重要讲话精神 为高质量开好部党组民主生活会打牢思想基础 本网讯 12月31日，农业农村部党组召开理论学习中心组扩大学习会，深入学习领会习近平党建思想和党的二十届五中全会精神，传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神，研究贯彻落实举措，为高质量开好2026年度部党组民主生活会打牢思想基础。部党组书记、部长张柱主持会议，部党组成员作交流… 农业农村部 文化赋能 moa.gov.cn"
+  },
+  {
+   "id": "n480308736f",
+   "t": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "s": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "src": "中国旅游报",
+   "cat": "minsu",
+   "pub": 1,
+   "v": "official",
+   "sc": 68,
+   "date": "2026-12-31 12:38:03",
+   "h": "2026年全国甲级、乙级旅游民宿评定结果公示 2026年全国甲级、乙级旅游民宿评定结果公示 中国旅游报 民宿改造 ctnews.com.cn"
+  },
+  {
+   "id": "nceb8cda19a",
+   "t": "展千年民间文脉 西安市非遗馆焕新迎接八方客",
+   "s": "中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。历经半年提升改造，这座西北地区首家非遗博物馆以全新面貌对外开放",
+   "src": "中新网文化",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 78,
+   "date": "2026-12-31 12:38:03",
+   "h": "展千年民间文脉 西安市非遗馆焕新迎接八方客 中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。历经半年提升改造，这座西北地区首家非遗博物馆以全新面貌对外开放 中新网文化 非遗 chinanews.com.cn"
+  },
+  {
+   "id": "n2696daf23a",
+   "t": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "s": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "src": "中国日报网",
+   "cat": "canyin",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2026-12-31 12:38:03",
+   "h": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业 围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业 中国日报网 场景营造 cn.chinadaily.com.cn"
+  },
+  {
+   "id": "n857fd96e3d",
+   "t": "村里的地怎么用？云南划出正负清单- 中新网",
+   "s": "村里的地怎么用？云南划出正负清单- 中新网",
+   "src": "中国新闻网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 50,
+   "date": "2026-12-31 12:38:03",
+   "h": "村里的地怎么用？云南划出正负清单- 中新网 村里的地怎么用？云南划出正负清单- 中新网 中国新闻网 文化赋能 yn.chinanews.com.cn"
+  },
+  {
+   "id": "n8982e9156d",
+   "t": "重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "s": "重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "src": "凤凰网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 61,
+   "date": "2026-12-31 12:38:03",
+   "h": "重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例 重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例 凤凰网 文化赋能 original.ifeng.com 历史库"
+  },
+  {
+   "id": "nc0c6bd6dee",
+   "t": "喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单",
+   "s": "喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单",
+   "src": "温州新闻网",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 52,
+   "date": "2026-12-31 12:38:03",
+   "h": "喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单 喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单 温州新闻网 非遗 66wz.com"
+  },
+  {
+   "id": "na3e7ce3ae5",
+   "t": "泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力",
+   "s": "泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力",
+   "src": "搜狐网",
+   "cat": "wenhua",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 65,
+   "date": "2026-12-31 12:38:03",
+   "h": "泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力 泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力 搜狐网 文化赋能 m.sohu.com 历史库"
+  },
   {
    "id": "n70d7229299",
    "t": "当都市年轻人从村咖发现乡村",
@@ -6530,7 +6775,7 @@
   }
  ],
  "log": {
-  "at": "2026-12-31 03:50:19",
+  "at": "2026-12-31 12:38:03",
   "date": "2026-12-31",
   "sources": [
    {
@@ -6618,8 +6863,8 @@
     "name": "执惠",
     "tier": "industry",
     "type": "html",
-    "status": "ok",
-    "count": 7
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "canyin88",
@@ -6627,7 +6872,7 @@
     "tier": "industry",
     "type": "html",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_cunka",
@@ -6683,7 +6928,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_xiaoyuan",
@@ -6730,8 +6975,8 @@
     "name": "乡村夜经济",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 1
+    "status": "empty",
+    "count": 0
    },
    {
     "id": "search_laowu",
@@ -6787,7 +7032,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 3
    },
    {
     "id": "search_xhs_cun",
@@ -6819,7 +7064,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "search_local_life",
@@ -6891,7 +7136,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 2
    },
    {
     "id": "baidu_hot",
@@ -6926,22 +7171,23 @@
     "count": 40
    }
   ],
-  "rawAll": 398,
-  "rawNew": 151,
-  "analyzed": 4,
-  "duplicates": 147,
-  "published": 0,
+  "rawAll": 393,
+  "rawNew": 206,
+  "analyzed": 8,
+  "duplicates": 198,
+  "published": 4,
   "held": 4,
-  "added": 4,
-  "verifyCalls": 4,
+  "added": 8,
+  "verifyCalls": 3,
   "verifyCacheHits": 0,
   "byVerify": {
-   "single_source": 4
+   "official": 5,
+   "single_source": 3
   },
   "byTier": {
-   "search": 3,
-   "social": 1
+   "official": 5,
+   "search": 3
   },
-  "seconds": 340.3
+  "seconds": 406.9
  }
 }

@@ -1,7 +1,322 @@
 {
  "version": 1,
- "updatedAt": "2026-12-31 03:50:19",
+ "updatedAt": "2026-12-31 12:38:03",
  "items": [
+  {
+   "id": "nee008e4b10",
+   "cat": "wenhua",
+   "src": "农业农村部",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 5,
+   "pick": false,
+   "title": "农业农村部党组召开理论学习中心组扩大学习会强调 深入学习贯彻习近平总书记重要讲话精神 为高质量开好部党组民主生活会打牢思想基础",
+   "sum": "本网讯 12月31日，农业农村部党组召开理论学习中心组扩大学习会，深入学习领会习近平党建思想和党的二十届五中全会精神，传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神，研究贯彻落实举措，为高质量开好2026年度部党组民主生活会打牢思想基础。部党组书记、部长张柱主持会议，部党组成员作交流…",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "本网讯 12月31日，农业农村部党组召开理论学习中心组扩大学习会，深入学习领会习近平党建思想和党的二十届五中全会精神，传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神，研究贯彻落实举措，为高质量开好2026年度部党组民主生活会打牢思想基础。",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "本网讯 12月31日，农业农村部党组召开理论学习中心组扩大学习会，深入学习领会习近平党建思想和党的二十届五中全会精神，传达学习习近平总书记在中共中央政治局民主生活会上的重要讲话精神，研究贯彻落实举措，为高质量开好2026年度部党组民主生活会打牢思想基础。",
+    "部党组书记、部长张柱主持会议，部党组成员作交流发言。",
+    "张柱指出，习近平总书记的重要讲话"
+   ],
+   "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261231_6490875.htm",
+   "source_id": "moa_zwdt",
+   "tier": "official",
+   "sdate": "",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "moa.gov.cn",
+     "platform": "moa.gov.cn",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.moa.gov.cn/xw/zwdt/202612/t20261231_6490875.htm"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": false
+  },
+  {
+   "id": "n480308736f",
+   "cat": "minsu",
+   "src": "中国旅游报",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 68,
+   "pick": false,
+   "title": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "sum": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "2026年全国甲级、乙级旅游民宿评定结果公示",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "2026年全国甲级、乙级旅游民宿评定结果公示"
+   ],
+   "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/31/content_196258.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2026-12-31",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/jujiao/content/2026-12/31/content_196258.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
+  {
+   "id": "nceb8cda19a",
+   "cat": "shouzuo",
+   "src": "中新网文化",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 78,
+   "pick": true,
+   "title": "展千年民间文脉 西安市非遗馆焕新迎接八方客",
+   "sum": "中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。历经半年提升改造，这座西北地区首家非遗博物馆以全新面貌对外开放",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "中新网西安12月31日电 (记者 张一辰)31日，西安市非遗馆焕新启幕活动在西安市群众艺术馆举办。",
+    "历经半年提升改造，这座西北地区首家非遗博物馆以全新面貌对外开放。"
+   ],
+   "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758029.shtml",
+   "source_id": "chinanews_culture",
+   "tier": "official",
+   "sdate": "2026-12-31",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.chinanews.com.cn/cul/2026/12-31/10758029.shtml"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
+  {
+   "id": "n2696daf23a",
+   "cat": "canyin",
+   "src": "中国日报网",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 57,
+   "pick": false,
+   "title": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "sum": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "why": "和乡村餐饮的场景、菜品、客单相关，适合拿来调整菜单和体验设计。",
+   "quote": "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业",
+   "tags": [
+    "场景营造"
+   ],
+   "body": [
+    "围炉叙新 山野赴新程——浙江德清“ 山中青年”跨年相聚共话乡村创业"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XMGhoNjduS0k2S1hxS0lvaVBZR29aWXdkcFgtdmk2SlRjUVlGQTl4cUNvdVp1YU85Mlk4aFRHZUIzOHhCbzJOSXo2UkktYy0tR2RZb3JXaXVYM0todEpFN0gxTjZPOFBCb1pxSWFubHIxN2ViaEltVnZMeUk?oc=5",
+   "source_id": "search_minsu",
+   "tier": "official",
+   "sdate": "2026-12-31",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "cn.chinadaily.com.cn",
+     "platform": "chinadaily",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1XMGhoNjduS0k2S1hxS0lvaVBZR29aWXdkcFgtdmk2SlRjUVlGQTl4cUNvdVp1YU85Mlk4aFRHZUIzOHhCbzJOSXo2UkktYy0tR2RZb3JXaXVYM0todEpFN0gxTjZPOFBCb1pxSWFubHIxN2ViaEltVnZMeUk?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
+  {
+   "id": "n857fd96e3d",
+   "cat": "wenhua",
+   "src": "中国新闻网",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 50,
+   "pick": false,
+   "title": "村里的地怎么用？云南划出正负清单- 中新网",
+   "sum": "村里的地怎么用？云南划出正负清单- 中新网",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "村里的地怎么用？云南划出正负清单- 中新网",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "村里的地怎么用？云南划出正负清单- 中新网"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hU3ZjRjVxb0ZRblEyWnp2Y3R3MmdfME5oWjVCVTRPRmJaUVZoczBGQVVxdElMeDFlSExWOEVSbTNEQkROZzJ4Wk45dHp1U3hJRnBqTkRneVczZThueFZRajZBWjJFRU1k?oc=5",
+   "source_id": "search_luying",
+   "tier": "official",
+   "sdate": "2026-12-16",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "yn.chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hU3ZjRjVxb0ZRblEyWnp2Y3R3MmdfME5oWjVCVTRPRmJaUVZoczBGQVVxdElMeDFlSExWOEVSbTNEQkROZzJ4Wk45dHp1U3hJRnBqTkRneVczZThueFZRajZBWjJFRU1k?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": true
+  },
+  {
+   "id": "n8982e9156d",
+   "cat": "wenhua",
+   "src": "凤凰网",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 61,
+   "pick": false,
+   "title": "重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "sum": "重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "重庆奉节——从三峡到崇礼的脐橙农体旅融合品牌推广入选2026年度“文旅好品牌”县域及乡村发展品牌案例"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QQTNBOE1JWFB5czR6MjFSNXVGTlVUSzNZWDBZV2VSdk5VcDVSMmVOUG5FR25nU0ZYV2toOTB1SXpIZVhWRE8zcjNmVG9TTUNuUUE?oc=5",
+   "source_id": "search_xiangcun",
+   "tier": "search",
+   "sdate": "2026-12-27",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "original.ifeng.com",
+     "platform": "ifeng",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QQTNBOE1JWFB5czR6MjFSNXVGTlVUSzNZWDBZV2VSdk5VcDVSMmVOUG5FR25nU0ZYV2toOTB1SXpIZVhWRE8zcjNmVG9TTUNuUUE?oc=5"
+    },
+    {
+     "source": "历史库",
+     "platform": "src:__hist__",
+     "strong": false,
+     "tier": "media",
+     "via": "cross",
+     "url": ""
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": false
+  },
+  {
+   "id": "nc0c6bd6dee",
+   "cat": "shouzuo",
+   "src": "温州新闻网",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 52,
+   "pick": false,
+   "title": "喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单",
+   "sum": "喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "喜报｜温州7家非遗工坊入选第三批省级非遗工坊名单"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdW50TVF2RjR2UkFkbXQ2VEo5ejlBZGpHNm5xVVAtZkk4NnZJYzZOSmxGVFE3WnZTTTdFS1RBU3R6VGQ0V2o1NXp1MzBpSzBJVjRIczVfU1FyY1ZtRzV6RjYxc2s1aHBDMDB2Yw?oc=5",
+   "source_id": "search_shouyi",
+   "tier": "search",
+   "sdate": "2026-12-28",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "66wz.com",
+     "platform": "66wz.com",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rdW50TVF2RjR2UkFkbXQ2VEo5ejlBZGpHNm5xVVAtZkk4NnZJYzZOSmxGVFE3WnZTTTdFS1RBU3R6VGQ0V2o1NXp1MzBpSzBJVjRIczVfU1FyY1ZtRzV6RjYxc2s1aHBDMDB2Yw?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": false
+  },
+  {
+   "id": "na3e7ce3ae5",
+   "cat": "wenhua",
+   "src": "搜狐网",
+   "time": "12:38",
+   "date": "12-31",
+   "score": 65,
+   "pick": false,
+   "title": "泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力",
+   "sum": "泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "泽普县赛力乡荒地村“叶河花月夜”：农文旅融合激活乡村振兴内生动力"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVlrSTBLeTNDZnhiTHJnRXRjRmxheC1NWm02c1RlSTBXOGJ6d3pfNnVidWIyeFpJVm4yTVlsb2RXYU1Kc3d0QUZzaG9sMDRacmlJU09QdDV6WTM1THJMSmIyQVlScGIyd0kxamtSNDBDVFhyRzdpRVM2bmJIUElWZWI4NkZGM1VDRUg5SA?oc=5",
+   "source_id": "search_shouyi",
+   "tier": "search",
+   "sdate": "2026-12-30",
+   "verify": "single_source",
+   "evidence": [
+    {
+     "source": "m.sohu.com",
+     "platform": "sohu",
+     "strong": false,
+     "tier": "search",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVlrSTBLeTNDZnhiTHJnRXRjRmxheC1NWm02c1RlSTBXOGJ6d3pfNnVidWIyeFpJVm4yTVlsb2RXYU1Kc3d0QUZzaG9sMDRacmlJU09QdDV6WTM1THJMSmIyQVlScGIyd0kxamtSNDBDVFhyRzdpRVM2bmJIUElWZWI4NkZGM1VDRUg5SA?oc=5"
+    },
+    {
+     "source": "历史库",
+     "platform": "src:__hist__",
+     "strong": false,
+     "tier": "media",
+     "via": "cross",
+     "url": ""
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2026-12-31 12:38:03",
+   "published": false
+  },
   {
    "id": "n70d7229299",
    "cat": "canyin",
@@ -13009,270 +13324,6 @@
   }
  ],
  "log": [
-  {
-   "at": "2026-12-18 22:52:12",
-   "date": "2026-12-18",
-   "sources": [
-    {
-     "id": "mct_yw",
-     "name": "文化和旅游部",
-     "tier": "official",
-     "type": "html",
-     "status": "ok",
-     "count": 12
-    },
-    {
-     "id": "moa_zwdt",
-     "name": "农业农村部",
-     "tier": "official",
-     "type": "html",
-     "status": "ok",
-     "count": 12
-    },
-    {
-     "id": "gov_yaowen",
-     "name": "中国政府网",
-     "tier": "official",
-     "type": "html",
-     "status": "ok",
-     "count": 7
-    },
-    {
-     "id": "ctnews",
-     "name": "中国旅游报",
-     "tier": "official",
-     "type": "html",
-     "status": "ok",
-     "count": 12
-    },
-    {
-     "id": "xinhua_travel",
-     "name": "新华网旅游",
-     "tier": "official",
-     "type": "html",
-     "status": "ok",
-     "count": 12
-    },
-    {
-     "id": "chinanews",
-     "name": "中新网",
-     "tier": "media",
-     "type": "rss",
-     "status": "ok",
-     "count": 10
-    },
-    {
-     "id": "chinanews_culture",
-     "name": "中新网文化",
-     "tier": "media",
-     "type": "rss",
-     "status": "ok",
-     "count": 10
-    },
-    {
-     "id": "traveldaily",
-     "name": "旅业网",
-     "tier": "industry",
-     "type": "html",
-     "status": "ok",
-     "count": 12
-    },
-    {
-     "id": "search_cunka",
-     "name": "村咖 主理人",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 2
-    },
-    {
-     "id": "search_minsu",
-     "name": "民宿经营",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 5
-    },
-    {
-     "id": "search_nongjia",
-     "name": "农家乐",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 1
-    },
-    {
-     "id": "search_banshouli",
-     "name": "伴手礼",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 3
-    },
-    {
-     "id": "search_feiyi",
-     "name": "非遗工坊",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 5
-    },
-    {
-     "id": "search_yanxue",
-     "name": "乡村研学",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 5
-    },
-    {
-     "id": "search_luying",
-     "name": "乡村露营",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 5
-    },
-    {
-     "id": "search_xiaoyuan",
-     "name": "小院经济",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 5
-    },
-    {
-     "id": "search_xiangcun",
-     "name": "乡村文旅案例",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 4
-    },
-    {
-     "id": "search_cunji",
-     "name": "村集村晚",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 5
-    },
-    {
-     "id": "search_cunwei",
-     "name": "村味美食",
-     "tier": "search",
-     "type": "gnews",
-     "status": "empty",
-     "count": 0
-    },
-    {
-     "id": "search_shouyi",
-     "name": "手作体验",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 6
-    },
-    {
-     "id": "search_yejing",
-     "name": "乡村夜经济",
-     "tier": "search",
-     "type": "gnews",
-     "status": "empty",
-     "count": 0
-    },
-    {
-     "id": "search_laowu",
-     "name": "老屋改造",
-     "tier": "search",
-     "type": "gnews",
-     "status": "empty",
-     "count": 0
-    },
-    {
-     "id": "search_zhuli",
-     "name": "返乡创业",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 5
-    },
-    {
-     "id": "search_techan",
-     "name": "农特电商",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 6
-    },
-    {
-     "id": "search_jieqing",
-     "name": "乡村节庆",
-     "tier": "search",
-     "type": "gnews",
-     "status": "empty",
-     "count": 0
-    },
-    {
-     "id": "search_qinzi",
-     "name": "亲子研学",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 1
-    },
-    {
-     "id": "search_kangyang",
-     "name": "乡村康养",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 6
-    },
-    {
-     "id": "search_dianping",
-     "name": "乡村小店",
-     "tier": "search",
-     "type": "gnews",
-     "status": "ok",
-     "count": 4
-    },
-    {
-     "id": "baidu_hot",
-     "name": "百度热搜",
-     "tier": "platform",
-     "type": "json",
-     "status": "ok",
-     "count": 30
-    },
-    {
-     "id": "toutiao_hot",
-     "name": "头条热榜",
-     "tier": "platform",
-     "type": "json",
-     "status": "ok",
-     "count": 40
-    }
-   ],
-   "rawAll": 225,
-   "rawNew": 48,
-   "analyzed": 5,
-   "duplicates": 43,
-   "published": 1,
-   "held": 4,
-   "added": 5,
-   "verifyCalls": 4,
-   "verifyCacheHits": 3,
-   "byVerify": {
-    "single_source": 4,
-    "official": 1
-   },
-   "byTier": {
-    "search": 4,
-    "official": 1
-   },
-   "seconds": 164.6
-  },
   {
    "at": "2026-12-18 23:40:50",
    "date": "2026-12-18",
@@ -29463,6 +29514,422 @@
     "social": 1
    },
    "seconds": 340.3
+  },
+  {
+   "at": "2026-12-31 12:38:03",
+   "date": "2026-12-31",
+   "sources": [
+    {
+     "id": "mct_yw",
+     "name": "文化和旅游部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "moa_zwdt",
+     "name": "农业农村部",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "gov_yaowen",
+     "name": "中国政府网",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "ctnews",
+     "name": "中国旅游报",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "xinhua_travel",
+     "name": "新华网旅游",
+     "tier": "official",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "chinanews",
+     "name": "中新网",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "chinanews_culture",
+     "name": "中新网文化",
+     "tier": "media",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "traveldaily",
+     "name": "旅业网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "pinchain",
+     "name": "品橙旅游",
+     "tier": "industry",
+     "type": "rss",
+     "status": "ok",
+     "count": 10
+    },
+    {
+     "id": "wenlvpai",
+     "name": "闻旅派",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 12
+    },
+    {
+     "id": "tripvivid",
+     "name": "执惠",
+     "tier": "industry",
+     "type": "html",
+     "status": "http_error",
+     "count": 0
+    },
+    {
+     "id": "canyin88",
+     "name": "红餐网",
+     "tier": "industry",
+     "type": "html",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_cunka",
+     "name": "村咖 主理人",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_minsu",
+     "name": "民宿经营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_nongjia",
+     "name": "农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_banshouli",
+     "name": "伴手礼",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 2
+    },
+    {
+     "id": "search_feiyi",
+     "name": "非遗工坊",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_yanxue",
+     "name": "乡村研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_luying",
+     "name": "乡村露营",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_xiaoyuan",
+     "name": "小院经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_xiangcun",
+     "name": "乡村文旅案例",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_cunji",
+     "name": "村集村晚",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_cunwei",
+     "name": "村味美食",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_shouyi",
+     "name": "手作体验",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_yejing",
+     "name": "乡村夜经济",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_laowu",
+     "name": "老屋改造",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_zhuli",
+     "name": "返乡创业",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_techan",
+     "name": "农特电商",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_jieqing",
+     "name": "乡村节庆",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_qinzi",
+     "name": "亲子研学",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 2
+    },
+    {
+     "id": "search_kangyang",
+     "name": "乡村康养",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping",
+     "name": "乡村小店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_xhs_cun",
+     "name": "小红书·乡村种草",
+     "tier": "search",
+     "type": "gnews",
+     "status": "empty",
+     "count": 0
+    },
+    {
+     "id": "search_xhs_topic",
+     "name": "小红书·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_douyin_life",
+     "name": "抖音·乡村文旅",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_douyin_tg",
+     "name": "抖音·团购探店",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_local_life",
+     "name": "本地生活·美团民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 5
+    },
+    {
+     "id": "search_local_tandian",
+     "name": "本地生活·点评榜单",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_meituan_site",
+     "name": "美团·民宿攻略",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_meituan_njl",
+     "name": "美团·农家乐采摘",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 3
+    },
+    {
+     "id": "search_meituan_feiyi",
+     "name": "美团·非遗民宿",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 4
+    },
+    {
+     "id": "search_douyin_site",
+     "name": "抖音·民宿打卡",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_njc",
+     "name": "抖音·农家菜",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 8
+    },
+    {
+     "id": "search_douyin_ly",
+     "name": "抖音·露营地",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 6
+    },
+    {
+     "id": "search_dianping_site",
+     "name": "点评·农家乐",
+     "tier": "search",
+     "type": "gnews",
+     "status": "ok",
+     "count": 2
+    },
+    {
+     "id": "baidu_hot",
+     "name": "百度热搜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 30
+    },
+    {
+     "id": "toutiao_hot",
+     "name": "头条热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    },
+    {
+     "id": "douyin_hot",
+     "name": "抖音热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 50
+    },
+    {
+     "id": "kuaishou_hot",
+     "name": "快手热榜",
+     "tier": "platform",
+     "type": "json",
+     "status": "ok",
+     "count": 40
+    }
+   ],
+   "rawAll": 393,
+   "rawNew": 206,
+   "analyzed": 8,
+   "duplicates": 198,
+   "published": 4,
+   "held": 4,
+   "added": 8,
+   "verifyCalls": 3,
+   "verifyCacheHits": 0,
+   "byVerify": {
+    "official": 5,
+    "single_source": 3
+   },
+   "byTier": {
+    "official": 5,
+    "search": 3
+   },
+   "seconds": 406.9
   }
  ]
 }
