@@ -1,9 +1,62 @@
 {
- "updatedAt": "2027-01-01 13:05:53",
+ "updatedAt": "2027-01-01 19:02:29",
  "date": "2027-01-01",
- "count": 72,
- "archiveCount": 335,
+ "count": 73,
+ "archiveCount": 336,
  "items": [
+  {
+   "id": "n22cac62112",
+   "cat": "minsu",
+   "src": "品橙旅游",
+   "time": "19:02",
+   "date": "01-01",
+   "score": 65,
+   "pick": false,
+   "title": "途家民宿：年轻人集体“包栋”跨年",
+   "sum": "途家民宿数据显示，2026年12月31日跨年夜当晚的民宿预订量占元旦假期预订总量的六成以上",
+   "why": "涉及民宿经营的一线做法，可对照自己门店的房型、服务或获客方式参考。",
+   "quote": "途家民宿数据显示，2026年12月31日跨年夜当晚的民宿预订量占元旦假期预订总量的六成以上。",
+   "tags": [
+    "民宿改造"
+   ],
+   "body": [
+    "途家民宿数据显示，2026年12月31日跨年夜当晚的民宿预订量占元旦假期预订总量的六成以上。"
+   ],
+   "url": "https://www.pinchain.com/article/354709",
+   "source_id": "pinchain",
+   "tier": "industry",
+   "sdate": "2027-01-01",
+   "verify": "verified",
+   "evidence": [
+    {
+     "source": "pinchain.com",
+     "platform": "pinchain.com",
+     "strong": false,
+     "tier": "industry",
+     "via": "direct",
+     "url": "https://www.pinchain.com/article/354709"
+    },
+    {
+     "source": "yzwb.net",
+     "platform": "yzwb.net",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://www.yzwb.net",
+     "title": "年轻人集体“包栋”跨年，跨年夜民宿订单占元旦假期六成以上南京排前十 - 紫牛新闻"
+    },
+    {
+     "source": "m.yzwb.net",
+     "platform": "m.yzwb.net",
+     "strong": false,
+     "via": "google_news",
+     "url": "https://m.yzwb.net",
+     "title": "年轻人集体“包栋”跨年，跨年夜民宿订单占元旦假期六成以上南京排前十 - 紫牛新闻"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2027-01-01 19:02:29",
+   "published": true
+  },
   {
    "id": "ne2f16d77e7",
    "cat": "wenhua",
@@ -2996,6 +3049,18 @@
   }
  ],
  "index": [
+  {
+   "id": "n22cac62112",
+   "t": "途家民宿：年轻人集体“包栋”跨年",
+   "s": "途家民宿数据显示，2026年12月31日跨年夜当晚的民宿预订量占元旦假期预订总量的六成以上",
+   "src": "品橙旅游",
+   "cat": "minsu",
+   "pub": 1,
+   "v": "verified",
+   "sc": 65,
+   "date": "2027-01-01 19:02:29",
+   "h": "途家民宿：年轻人集体“包栋”跨年 途家民宿数据显示，2026年12月31日跨年夜当晚的民宿预订量占元旦假期预订总量的六成以上 品橙旅游 民宿改造 pinchain.com yzwb.net m.yzwb.net"
+  },
   {
    "id": "ne2f16d77e7",
    "t": "潞城区：深耕红色资源 赋能乡村振兴",
@@ -7018,7 +7083,7 @@
   }
  ],
  "log": {
-  "at": "2027-01-01 13:05:53",
+  "at": "2027-01-01 19:02:29",
   "date": "2027-01-01",
   "sources": [
    {
@@ -7106,8 +7171,8 @@
     "name": "执惠",
     "tier": "industry",
     "type": "html",
-    "status": "ok",
-    "count": 7
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "canyin88",
@@ -7242,8 +7307,8 @@
     "name": "农特电商",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 6
+    "status": "http_error",
+    "count": 0
    },
    {
     "id": "search_jieqing",
@@ -7267,7 +7332,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 6
+    "count": 5
    },
    {
     "id": "search_dianping",
@@ -7410,27 +7475,25 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 40
    }
   ],
-  "rawAll": 358,
-  "rawNew": 135,
-  "analyzed": 5,
-  "duplicates": 130,
+  "rawAll": 384,
+  "rawNew": 141,
+  "analyzed": 1,
+  "duplicates": 140,
   "published": 1,
-  "held": 4,
-  "added": 5,
-  "verifyCalls": 4,
+  "held": 0,
+  "added": 1,
+  "verifyCalls": 1,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 1,
-   "single_source": 4
+   "verified": 1
   },
   "byTier": {
-   "official": 1,
-   "social": 4
+   "industry": 1
   },
-  "seconds": 451.7
+  "seconds": 356.2
  }
 }

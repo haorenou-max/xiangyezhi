@@ -2009,5 +2009,27 @@
 "verify": "single_source",
 "evidence": [],
 "at": "2027-01-01 13:05:53"
+},
+"22cac621126f0af6": {
+"verify": "verified",
+"evidence": [
+{
+"source": "yzwb.net",
+"platform": "yzwb.net",
+"strong": false,
+"via": "google_news",
+"url": "https://www.yzwb.net",
+"title": "年轻人集体“包栋”跨年，跨年夜民宿订单占元旦假期六成以上南京排前十 - 紫牛新闻"
+},
+{
+"source": "m.yzwb.net",
+"platform": "m.yzwb.net",
+"strong": false,
+"via": "google_news",
+"url": "https://m.yzwb.net",
+"title": "年轻人集体“包栋”跨年，跨年夜民宿订单占元旦假期六成以上南京排前十 - 紫牛新闻"
+}
+],
+"at": "2027-01-01 19:02:29"
 }
 }
