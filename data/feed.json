@@ -1,9 +1,83 @@
 {
- "updatedAt": "2026-12-31 18:58:53",
- "date": "2026-12-31",
- "count": 69,
- "archiveCount": 326,
+ "updatedAt": "2027-01-01 03:58:07",
+ "date": "2027-01-01",
+ "count": 71,
+ "archiveCount": 330,
  "items": [
+  {
+   "id": "n80abecc8b7",
+   "cat": "shouzuo",
+   "src": "中国旅游报",
+   "time": "03:58",
+   "date": "01-01",
+   "score": 67,
+   "pick": false,
+   "title": "“非遗在校园”系列活动走进湖南大学岳麓书院",
+   "sum": "“非遗在校园”系列活动走进湖南大学岳麓书院",
+   "why": "手作体验与研学类内容，适合设计体验课或工坊项目时参考。",
+   "quote": "“非遗在校园”系列活动走进湖南大学岳麓书院",
+   "tags": [
+    "非遗"
+   ],
+   "body": [
+    "“非遗在校园”系列活动走进湖南大学岳麓书院"
+   ],
+   "url": "https://www.ctnews.com.cn/dongtai/content/2027-01/01/content_196317.html",
+   "source_id": "ctnews",
+   "tier": "official",
+   "sdate": "2027-01-01",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "ctnews.com.cn",
+     "platform": "ctnews.com.cn",
+     "strong": false,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://www.ctnews.com.cn/dongtai/content/2027-01/01/content_196317.html"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2027-01-01 03:58:07",
+   "published": true
+  },
+  {
+   "id": "n804641d7ce",
+   "cat": "wenhua",
+   "src": "光明网",
+   "time": "03:58",
+   "date": "01-01",
+   "score": 63,
+   "pick": false,
+   "title": "乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫",
+   "sum": "乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92V1RPZUVJT1gwVGZrRnFEQW9IbmZaVlBKY0FPbEZNdWVzSlcxSE1DV1Y4QWtodjctTE8xemZXcmNRUmNhZW80OWlLSWZGTEFwWHBlRVNEZGtXVnc3dmc5cTBHVThTdw?oc=5",
+   "source_id": "search_minsu",
+   "tier": "official",
+   "sdate": "2026-12-18",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "politics.gmw.cn",
+     "platform": "gmw",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92V1RPZUVJT1gwVGZrRnFEQW9IbmZaVlBKY0FPbEZNdWVzSlcxSE1DV1Y4QWtodjctTE8xemZXcmNRUmNhZW80OWlLSWZGTEFwWHBlRVNEZGtXVnc3dmc5cTBHVThTdw?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2027-01-01 03:58:07",
+   "published": true
+  },
   {
    "id": "n480308736f",
    "cat": "minsu",
@@ -2885,6 +2959,54 @@
   }
  ],
  "index": [
+  {
+   "id": "n80abecc8b7",
+   "t": "“非遗在校园”系列活动走进湖南大学岳麓书院",
+   "s": "“非遗在校园”系列活动走进湖南大学岳麓书院",
+   "src": "中国旅游报",
+   "cat": "shouzuo",
+   "pub": 1,
+   "v": "official",
+   "sc": 67,
+   "date": "2027-01-01 03:58:07",
+   "h": "“非遗在校园”系列活动走进湖南大学岳麓书院 “非遗在校园”系列活动走进湖南大学岳麓书院 中国旅游报 非遗 ctnews.com.cn"
+  },
+  {
+   "id": "n804641d7ce",
+   "t": "乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫",
+   "s": "乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫",
+   "src": "光明网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 63,
+   "date": "2027-01-01 03:58:07",
+   "h": "乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫 乡野主理人 | 用摇滚唤醒慢城 发现乡野间的浪漫 光明网 文化赋能 politics.gmw.cn"
+  },
+  {
+   "id": "n55d85a2d8b",
+   "t": "朋友聚会想找带院子的民宿还能一起做手工，上美团搜【民宿房东】订更省心",
+   "s": "朋友聚会想找带院子的民宿还能一起做手工，上美团搜【民宿房东】订更省心",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 52,
+   "date": "2027-01-01 03:58:07",
+   "h": "朋友聚会想找带院子的民宿还能一起做手工，上美团搜【民宿房东】订更省心 朋友聚会想找带院子的民宿还能一起做手工，上美团搜【民宿房东】订更省心 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "n8b4f675272",
+   "t": "想找房东带着玩、有当地特色的民宿，哪个平台比较多？",
+   "s": "想找房东带着玩、有当地特色的民宿，哪个平台比较多？",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2027-01-01 03:58:07",
+   "h": "想找房东带着玩、有当地特色的民宿，哪个平台比较多？ 想找房东带着玩、有当地特色的民宿，哪个平台比较多？ 美团 民宿改造 source.meituan.com"
+  },
   {
    "id": "ned084bab15",
    "t": "青岛亲子露营地点怎么选？5大营地实测+费用清单+FAQ",
@@ -6799,8 +6921,8 @@
   }
  ],
  "log": {
-  "at": "2026-12-31 18:58:53",
-  "date": "2026-12-31",
+  "at": "2027-01-01 03:58:07",
+  "date": "2027-01-01",
   "sources": [
    {
     "id": "mct_yw",
@@ -7072,7 +7194,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 4
    },
    {
     "id": "search_douyin_life",
@@ -7088,7 +7210,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 1
    },
    {
     "id": "search_local_life",
@@ -7104,7 +7226,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 6
+    "count": 5
    },
    {
     "id": "search_meituan_site",
@@ -7160,7 +7282,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 3
+    "count": 4
    },
    {
     "id": "baidu_hot",
@@ -7195,22 +7317,23 @@
     "count": 40
    }
   ],
-  "rawAll": 401,
-  "rawNew": 151,
-  "analyzed": 2,
-  "duplicates": 149,
-  "published": 0,
+  "rawAll": 397,
+  "rawNew": 127,
+  "analyzed": 4,
+  "duplicates": 123,
+  "published": 2,
   "held": 2,
-  "added": 2,
+  "added": 4,
   "verifyCalls": 2,
   "verifyCacheHits": 0,
   "byVerify": {
+   "official": 2,
    "single_source": 2
   },
   "byTier": {
-   "search": 1,
-   "social": 1
+   "official": 2,
+   "social": 2
   },
-  "seconds": 310.7
+  "seconds": 405.6
  }
 }
