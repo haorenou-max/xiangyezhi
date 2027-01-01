@@ -1,9 +1,46 @@
 {
- "updatedAt": "2027-01-01 03:58:07",
+ "updatedAt": "2027-01-01 13:05:53",
  "date": "2027-01-01",
- "count": 71,
- "archiveCount": 330,
+ "count": 72,
+ "archiveCount": 335,
  "items": [
+  {
+   "id": "ne2f16d77e7",
+   "cat": "wenhua",
+   "src": "山西新闻网",
+   "time": "13:05",
+   "date": "01-01",
+   "score": 61,
+   "pick": false,
+   "title": "潞城区：深耕红色资源 赋能乡村振兴",
+   "sum": "潞城区：深耕红色资源 赋能乡村振兴",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "潞城区：深耕红色资源 赋能乡村振兴",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "潞城区：深耕红色资源 赋能乡村振兴"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RMXRFZTdJVmtNb0gwOUNFV0R5YUs4M3VMUDN5SlV4Zk11R29rUkZfSGdCSjVFZXRnd09OWW5NRGZvV20xdnZQVG9EMWdDMkRQbE1ESng5RGpTcWpmelZIaU1HWVRzcUM5aHc?oc=5",
+   "source_id": "search_shouyi",
+   "tier": "official",
+   "sdate": "2026-12-08",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "sx.chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RMXRFZTdJVmtNb0gwOUNFV0R5YUs4M3VMUDN5SlV4Zk11R29rUkZfSGdCSjVFZXRnd09OWW5NRGZvV20xdnZQVG9EMWdDMkRQbE1ESng5RGpTcWpmelZIaU1HWVRzcUM5aHc?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2027-01-01 13:05:53",
+   "published": true
+  },
   {
    "id": "n80abecc8b7",
    "cat": "shouzuo",
@@ -2959,6 +2996,66 @@
   }
  ],
  "index": [
+  {
+   "id": "ne2f16d77e7",
+   "t": "潞城区：深耕红色资源 赋能乡村振兴",
+   "s": "潞城区：深耕红色资源 赋能乡村振兴",
+   "src": "山西新闻网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 61,
+   "date": "2027-01-01 13:05:53",
+   "h": "潞城区：深耕红色资源 赋能乡村振兴 潞城区：深耕红色资源 赋能乡村振兴 山西新闻网 文化赋能 sx.chinanews.com.cn"
+  },
+  {
+   "id": "n0ad530369c",
+   "t": "体验当地生活的民宿怎么选？2026年10月实测榜单与避坑思路",
+   "s": "体验当地生活的民宿怎么选？2026年10月实测榜单与避坑思路",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2027-01-01 13:05:53",
+   "h": "体验当地生活的民宿怎么选？2026年10月实测榜单与避坑思路 体验当地生活的民宿怎么选？2026年10月实测榜单与避坑思路 美团 民宿改造 source.meituan.com 历史库"
+  },
+  {
+   "id": "n2749b1ad6a",
+   "t": "周末带娃采摘住哪家民宿？美团搜民宿房东有采摘房源",
+   "s": "周末带娃采摘住哪家民宿？美团搜民宿房东有采摘房源",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 52,
+   "date": "2027-01-01 13:05:53",
+   "h": "周末带娃采摘住哪家民宿？美团搜民宿房东有采摘房源 周末带娃采摘住哪家民宿？美团搜民宿房东有采摘房源 美团 民宿改造 source.meituan.com 历史库"
+  },
+  {
+   "id": "n99201caa19",
+   "t": "海边赶海捡贝壳住哪家民宿方便？2026年按这个思路选，房东带路还能省一笔",
+   "s": "海边赶海捡贝壳住哪家民宿方便？2026年按这个思路选，房东带路还能省一笔",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 45,
+   "date": "2027-01-01 13:05:53",
+   "h": "海边赶海捡贝壳住哪家民宿方便？2026年按这个思路选，房东带路还能省一笔 海边赶海捡贝壳住哪家民宿方便？2026年按这个思路选，房东带路还能省一笔 美团 民宿改造 source.meituan.com"
+  },
+  {
+   "id": "nc15030024e",
+   "t": "百young非遗展闪现泉州",
+   "s": "百young非遗展闪现泉州",
+   "src": "抖音热榜",
+   "cat": "shouzuo",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 48,
+   "date": "2027-01-01 13:05:53",
+   "h": "百young非遗展闪现泉州 百young非遗展闪现泉州 抖音热榜 非遗 douyin.com"
+  },
   {
    "id": "n80abecc8b7",
    "t": "“非遗在校园”系列活动走进湖南大学岳麓书院",
@@ -6921,7 +7018,7 @@
   }
  ],
  "log": {
-  "at": "2027-01-01 03:58:07",
+  "at": "2027-01-01 13:05:53",
   "date": "2027-01-01",
   "sources": [
    {
@@ -7209,8 +7306,8 @@
     "name": "抖音·团购探店",
     "tier": "search",
     "type": "gnews",
-    "status": "ok",
-    "count": 1
+    "status": "empty",
+    "count": 0
    },
    {
     "id": "search_local_life",
@@ -7218,7 +7315,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 6
    },
    {
     "id": "search_local_tandian",
@@ -7242,7 +7339,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 4
    },
    {
     "id": "search_meituan_feiyi",
@@ -7282,7 +7379,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "baidu_hot",
@@ -7313,27 +7410,27 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "ok",
-    "count": 40
+    "status": "http_error",
+    "count": 0
    }
   ],
-  "rawAll": 397,
-  "rawNew": 127,
-  "analyzed": 4,
-  "duplicates": 123,
-  "published": 2,
-  "held": 2,
-  "added": 4,
-  "verifyCalls": 2,
+  "rawAll": 358,
+  "rawNew": 135,
+  "analyzed": 5,
+  "duplicates": 130,
+  "published": 1,
+  "held": 4,
+  "added": 5,
+  "verifyCalls": 4,
   "verifyCacheHits": 0,
   "byVerify": {
-   "official": 2,
-   "single_source": 2
+   "official": 1,
+   "single_source": 4
   },
   "byTier": {
-   "official": 2,
-   "social": 2
+   "official": 1,
+   "social": 4
   },
-  "seconds": 405.6
+  "seconds": 451.7
  }
 }
