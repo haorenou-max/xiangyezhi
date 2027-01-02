@@ -1,9 +1,83 @@
 {
- "updatedAt": "2027-01-02 03:38:33",
+ "updatedAt": "2027-01-02 11:45:04",
  "date": "2027-01-02",
- "count": 73,
- "archiveCount": 336,
+ "count": 75,
+ "archiveCount": 340,
  "items": [
+  {
+   "id": "n7068315543",
+   "cat": "wenhua",
+   "src": "中国新闻网",
+   "time": "11:45",
+   "date": "01-02",
+   "score": 57,
+   "pick": false,
+   "title": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”",
+   "sum": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”",
+   "why": "在地文化与节庆玩法，可用来做选题、活动策划和内容素材。",
+   "quote": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”",
+   "tags": [
+    "文化赋能"
+   ],
+   "body": [
+    "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TQXVXa2FTS05IdjdRYkNlOHk5Wmpuemo0ZTctSE5KdWFSd3Z0YnRHUlh4a0xwWGpuamhzMUdFaGc3UFVMMEFLd2tLX1NtTFAzR3RCLUx1T3gwZm53bVVJX0dZNjJLQ09f?oc=5",
+   "source_id": "search_yanxue",
+   "tier": "official",
+   "sdate": "2027-01-02",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "chinanews.com.cn",
+     "platform": "chinanews",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TQXVXa2FTS05IdjdRYkNlOHk5Wmpuemo0ZTctSE5KdWFSd3Z0YnRHUlh4a0xwWGpuamhzMUdFaGc3UFVMMEFLd2tLX1NtTFAzR3RCLUx1T3gwZm53bVVJX0dZNjJLQ09f?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2027-01-02 11:45:04",
+   "published": true
+  },
+  {
+   "id": "nb7a8e782dd",
+   "cat": "nongte",
+   "src": "央广网",
+   "time": "11:45",
+   "date": "01-02",
+   "score": 50,
+   "pick": false,
+   "title": "重庆农村电商交出亮眼成绩单",
+   "sum": "重庆农村电商交出亮眼成绩单",
+   "why": "跟农产品变现和伴手礼有关，可参考其定价、包装与销售路径。",
+   "quote": "重庆农村电商交出亮眼成绩单",
+   "tags": [
+    "伴手礼"
+   ],
+   "body": [
+    "重庆农村电商交出亮眼成绩单"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDeVBIUzlaNDJrVkhRV3NncHFaMW5rS2V3UzA1VGY4aERBRVIxVDhXVEg5R2JZM3ZLWnM2ckgwX3ppSm8zTzJNUGtudTI3YzRqa0VLYl84aDhESTVnNVFBem5HVnFjdw?oc=5",
+   "source_id": "search_techan",
+   "tier": "official",
+   "sdate": "2026-12-19",
+   "verify": "official",
+   "evidence": [
+    {
+     "source": "cq.cnr.cn",
+     "platform": "cnr",
+     "strong": true,
+     "tier": "official",
+     "via": "direct",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDeVBIUzlaNDJrVkhRV3NncHFaMW5rS2V3UzA1VGY4aERBRVIxVDhXVEg5R2JZM3ZLWnM2ckgwX3ppSm8zTzJNUGtudTI3YzRqa0VLYl84aDhESTVnNVFBem5HVnFjdw?oc=5"
+    }
+   ],
+   "heat": "",
+   "fetchedAt": "2027-01-02 11:45:04",
+   "published": true
+  },
   {
    "id": "n22cac62112",
    "cat": "minsu",
@@ -3049,6 +3123,54 @@
   }
  ],
  "index": [
+  {
+   "id": "n5efd31d93b",
+   "t": "（走进中国乡村）星宿计划：让浙江传统村落“走进”更多创作者眼中",
+   "s": "由浙江省文化广电和旅游大数据中心、浙江省“视听+”文旅数字产业联盟联合发起的全民旅创“星宿计划”日前在松阳正式发布。 作为全省首站，松阳24家精品民宿入驻“视朋友”平台，向摄影师、作家、画家、旅行博主、影像创作者敞开古村之门，并以民宿为创作驿站，邀约各路创作者栖于山野、浸润乡土，在江南秘境里捕捉灵感…",
+   "src": "搜狐网",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 66,
+   "date": "2027-01-02 11:45:04",
+   "h": "（走进中国乡村）星宿计划：让浙江传统村落“走进”更多创作者眼中 由浙江省文化广电和旅游大数据中心、浙江省“视听+”文旅数字产业联盟联合发起的全民旅创“星宿计划”日前在松阳正式发布。 作为全省首站，松阳24家精品民宿入驻“视朋友”平台，向摄影师、作家、画家、旅行博主、影像创作者敞开古村之门，并以民宿为创作驿站，邀约各路创作者栖于山野、浸润乡土，在江南秘境里捕捉灵感… 搜狐网 民宿改造 m.sohu.com"
+  },
+  {
+   "id": "n7068315543",
+   "t": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”",
+   "s": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景”",
+   "src": "中国新闻网",
+   "cat": "wenhua",
+   "pub": 1,
+   "v": "official",
+   "sc": 57,
+   "date": "2027-01-02 11:45:04",
+   "h": "（乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景” （乡村行·看振兴）多方联营激活沉睡资源 浙江黄岩乡村空间绽放新“钱景” 中国新闻网 文化赋能 chinanews.com.cn"
+  },
+  {
+   "id": "nb7a8e782dd",
+   "t": "重庆农村电商交出亮眼成绩单",
+   "s": "重庆农村电商交出亮眼成绩单",
+   "src": "央广网",
+   "cat": "nongte",
+   "pub": 1,
+   "v": "official",
+   "sc": 50,
+   "date": "2027-01-02 11:45:04",
+   "h": "重庆农村电商交出亮眼成绩单 重庆农村电商交出亮眼成绩单 央广网 伴手礼 cq.cnr.cn"
+  },
+  {
+   "id": "n2ee0a769d8",
+   "t": "想住出“当地感”，美团「民宿房东」活动怎么用？一份特色房东在地体验挑选指南",
+   "s": "想住出“当地感”，美团「民宿房东」活动怎么用？一份特色房东在地体验挑选指南",
+   "src": "美团",
+   "cat": "minsu",
+   "pub": 0,
+   "v": "single_source",
+   "sc": 58,
+   "date": "2027-01-02 11:45:04",
+   "h": "想住出“当地感”，美团「民宿房东」活动怎么用？一份特色房东在地体验挑选指南 想住出“当地感”，美团「民宿房东」活动怎么用？一份特色房东在地体验挑选指南 美团 民宿改造 source.meituan.com 历史库"
+  },
   {
    "id": "n22cac62112",
    "t": "途家民宿：年轻人集体“包栋”跨年",
@@ -7083,7 +7205,7 @@
   }
  ],
  "log": {
-  "at": "2027-01-02 03:38:33",
+  "at": "2027-01-02 11:45:04",
   "date": "2027-01-02",
   "sources": [
    {
@@ -7236,15 +7358,15 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 4
+    "count": 3
    },
    {
     "id": "search_xiaoyuan",
     "name": "小院经济",
     "tier": "search",
     "type": "gnews",
-    "status": "empty",
-    "count": 0
+    "status": "ok",
+    "count": 1
    },
    {
     "id": "search_xiangcun",
@@ -7371,8 +7493,8 @@
     "name": "抖音·团购探店",
     "tier": "search",
     "type": "gnews",
-    "status": "empty",
-    "count": 0
+    "status": "ok",
+    "count": 1
    },
    {
     "id": "search_local_life",
@@ -7475,21 +7597,28 @@
     "name": "快手热榜",
     "tier": "platform",
     "type": "json",
-    "status": "ok",
-    "count": 40
+    "status": "http_error",
+    "count": 0
    }
   ],
-  "rawAll": 397,
-  "rawNew": 124,
-  "analyzed": 0,
-  "duplicates": 124,
-  "published": 0,
-  "held": 0,
-  "added": 0,
-  "verifyCalls": 0,
+  "rawAll": 358,
+  "rawNew": 120,
+  "analyzed": 4,
+  "duplicates": 116,
+  "published": 2,
+  "held": 2,
+  "added": 4,
+  "verifyCalls": 2,
   "verifyCacheHits": 0,
-  "byVerify": {},
-  "byTier": {},
-  "seconds": 324.4
+  "byVerify": {
+   "single_source": 2,
+   "official": 2
+  },
+  "byTier": {
+   "search": 1,
+   "official": 2,
+   "social": 1
+  },
+  "seconds": 423.7
  }
 }
