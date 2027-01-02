@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01 19:02:29",
- "date": "2027-01-01",
+ "updatedAt": "2027-01-02 03:38:33",
+ "date": "2027-01-02",
  "count": 73,
  "archiveCount": 336,
  "items": [
@@ -7083,8 +7083,8 @@
   }
  ],
  "log": {
-  "at": "2027-01-01 19:02:29",
-  "date": "2027-01-01",
+  "at": "2027-01-02 03:38:33",
+  "date": "2027-01-02",
   "sources": [
    {
     "id": "mct_yw",
@@ -7171,8 +7171,8 @@
     "name": "执惠",
     "tier": "industry",
     "type": "html",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 7
    },
    {
     "id": "canyin88",
@@ -7212,7 +7212,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 2
+    "count": 1
    },
    {
     "id": "search_feiyi",
@@ -7307,8 +7307,8 @@
     "name": "农特电商",
     "tier": "search",
     "type": "gnews",
-    "status": "http_error",
-    "count": 0
+    "status": "ok",
+    "count": 6
    },
    {
     "id": "search_jieqing",
@@ -7332,7 +7332,7 @@
     "tier": "search",
     "type": "gnews",
     "status": "ok",
-    "count": 5
+    "count": 6
    },
    {
     "id": "search_dianping",
@@ -7479,21 +7479,17 @@
     "count": 40
    }
   ],
-  "rawAll": 384,
-  "rawNew": 141,
-  "analyzed": 1,
-  "duplicates": 140,
-  "published": 1,
+  "rawAll": 397,
+  "rawNew": 124,
+  "analyzed": 0,
+  "duplicates": 124,
+  "published": 0,
   "held": 0,
-  "added": 1,
-  "verifyCalls": 1,
+  "added": 0,
+  "verifyCalls": 0,
   "verifyCacheHits": 0,
-  "byVerify": {
-   "verified": 1
-  },
-  "byTier": {
-   "industry": 1
-  },
-  "seconds": 356.2
+  "byVerify": {},
+  "byTier": {},
+  "seconds": 324.4
  }
 }
